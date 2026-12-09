@@ -1,0 +1,55 @@
+"""The same below-bore key must fit every straight/curved rail end."""
+import unittest
+from contextlib import chdir
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import yaml
+
+from working_rail import dimensions
+from working_corner import dimensions as corner_dimensions
+from working_end_key import mating_samples
+
+
+class EndKeyTests(unittest.TestCase):
+    def test_population_keys_single_paired_and_corner_parts(self):
+        import working_oomp_populate
+        with TemporaryDirectory() as folder,chdir(folder):
+            working_oomp_populate.main()
+            paths=list(Path("parts_source").glob("*/working.yaml"))
+            self.assertEqual(len(paths),13)
+            for path in paths:
+                d=yaml.safe_load(path.read_text())["oobb_details"]
+                self.assertTrue(d["end_keys"])
+                self.assertEqual(d["key_interface"],"underside_female_start_male_finish")
+                self.assertEqual(d["key_depth"],2)
+                self.assertIs(d["run_solidcraft"],False)
+
+    def test_all_sizes_share_the_same_interface_and_clear_the_bore(self):
+        for mode in ("true","3dpr"):
+            for width,gauge in ((1,60),(4,60),(4,64)):
+                for height in (1,3,5):
+                    d=dimensions(width=width,height=height,track_spacing=gauge,mode=mode)
+                    self.assertEqual((d["key_width"],d["key_height"],d["key_depth"]),(6,2,2))
+                    self.assertEqual(d["total_length_mm"],d["length_mm"]+2)
+                    self.assertGreaterEqual(d["hole_centre_height"]-d["hole_diameter_actual"]/2-d["key_socket_top"],1)
+                    for x,y,z in mating_samples(d):
+                        self.assertLess(abs(x),d["key_socket_width"]/2)
+                        self.assertLess(y,d["key_socket_depth"])
+                        self.assertLess(z,d["key_socket_top"])
+
+    def test_corner_socket_stops_before_the_nut_pocket(self):
+        for mode in ("true","3dpr"):
+            for gauge in (60,64):
+                d=corner_dimensions(track_spacing=gauge,mode=mode)
+                self.assertGreaterEqual(d["key_to_nut_wall"],.8-1e-8)
+                self.assertEqual(d["bounds_min_xy"],[-7,-7])
+                d=corner_dimensions(track_spacing=gauge,mode=mode,mount_style="mounting_tabs")
+                self.assertEqual(d["bounds_min_xy"],[-2,0])
+
+    def test_oversized_keys_fail_before_generation_and_can_be_disabled(self):
+        for options in ({"key_width":12},{"key_height":4},{"key_depth":13}):
+            with self.assertRaises(ValueError):
+                dimensions(**options)
+        with self.assertRaisesRegex(ValueError,"nut pocket"):
+            corner_dimensions(nut_front=3,key_depth=3)
+        self.assertEqual(dimensions(end_keys=False)["total_length_mm"],14)

@@ -1,0 +1,31 @@
+[
+  {
+    "file": "oobb_plate_3x5x3.stl",
+    "source_url": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_5_height_3_depth/",
+    "source_sha256": "baf434a582400cc7034f9671641fb1a34589403e2e924cf80063c0f135dad156",
+    "creator": "oomlout",
+    "conversion": "Unchanged production mesh, millimetres.",
+    "asset_sha256": "baf434a582400cc7034f9671641fb1a34589403e2e924cf80063c0f135dad156"
+  },
+  {
+    "file": "m6_nut_display.stl",
+    "source_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/",
+    "source_sha256": "64d8c1ccfe293dc271f6eb0f5b3e80f839598e229daa58a762ce28a121a88016",
+    "creator": "oomlout",
+    "conversion": "GLB metres/Y-up to STL mm/Z-up: (x,-z,y)*1000; unchanged mesh shape.",
+    "asset_sha256": "f416a345d6def1aed14bedfee7ad7b179caceba1a1051eb137a3b1f564fe0237"
+  },
+  {
+    "file": "bambu_rsp001_working.stl",
+    "source_url": "https://github.com/oomlout/oomp_three_d_printer_version_5",
+    "source_sha256": "83da7bb33d8c527dd3e7e4b6b4b63dcbe22c010f6bdb08e60dcf4662140a4604",
+    "creator": "oomlout",
+    "manufacturer": "Bambu Lab",
+    "model": "RSP001",
+    "conversion": "Unchanged mm geometry; pose only. Source envelope 200 mm diameter x 67 mm overall width, flange centres 64 mm apart.",
+    "record_id": "three_d_printer_filament_empty_bambu_lab_rsp001",
+    "public_record_status": "Current local record is vendored here; its new per-record public path was unavailable on 2026-12-09.",
+    "manufacturer_url": "https://bambulab-eu.myshopify.com/products/bambu-reusable-spool",
+    "asset_sha256": "83da7bb33d8c527dd3e7e4b6b4b63dcbe22c010f6bdb08e60dcf4662140a4604"
+  }
+]

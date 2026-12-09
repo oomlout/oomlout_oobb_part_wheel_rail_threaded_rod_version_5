@@ -1,0 +1,54 @@
+project: R90 corner 60 mm - base plate
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: d43ed83b2dfaef89059f0bdfcb24d172589099fac7650503b2c2280044efbcd7
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate
+    name: R90 corner 60 mm - base plate
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl
+    source_sha256:
+    - d70b420b840544d4aaae979be93abe24ec38e35e158707e61c46d4dd572b5b22
+    objects:
+    - name: R90 corner 60 mm - base plate
+      filament: 2
+    printed_pieces: 1
+    notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
+      use.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/rails_p1s.3mf
+template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
+slice_validation:
+- file: working.3mf
+  sha256: d43ed83b2dfaef89059f0bdfcb24d172589099fac7650503b2c2280044efbcd7
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5301747
+    warnings: ''

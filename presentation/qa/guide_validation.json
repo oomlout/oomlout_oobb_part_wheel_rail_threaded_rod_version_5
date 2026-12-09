@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "pages": 8,
+  "printed_pieces": 9,
+  "hardware_pieces": 12,
+  "steps": 4,
+  "page_order": [
+    "cover",
+    "details",
+    "parts",
+    "instructions",
+    "summary",
+    "spacer",
+    "spacer",
+    "back"
+  ],
+  "errors": [],
+  "scope": "Digital document checks; physical build untested."
+}

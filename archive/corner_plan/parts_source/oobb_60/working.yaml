@@ -1,0 +1,77 @@
+corner_angle: 90
+corner_radius: 7
+corner_radius_candidates: &id001
+- 60
+- 75
+- 90
+- 105
+- 120
+corner_radius_inner: 90
+corner_radius_reference: inner_groove_centreline
+depth: 19.5
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+oobb_details:
+  corner_angle: 90
+  corner_radius: 7
+  corner_radius_candidates: *id001
+  corner_radius_inner: 90
+  corner_radius_reference: inner_groove_centreline
+  depth: 19.5
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  oobb_name: corner_version_1
+  oobb_type: corner_version_1
+  radius_selection_status: illustrative_not_locked
+  run_scad: false
+  run_solidcraft: false
+  status: planning
+  taxonomy_1: oopp
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: corner_version_1
+  taxonomy_7: oobb
+  taxonomy_8: 60_mm_track_spacing
+  track_family: oobb
+  track_spacing: 60
+  track_spacing_datum: groove_centre_to_groove_centre
+  web: 3
+  wheel_arrangement: single_rigid_axle
+  width: 1
+oobb_name: corner_version_1
+oobb_type: corner_version_1
+radius_selection_status: illustrative_not_locked
+run_scad: false
+run_solidcraft: false
+status: planning
+taxonomy_1: oopp
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: corner_version_1
+taxonomy_7: oobb
+taxonomy_8: 60_mm_track_spacing
+taxonomy_9: ''
+track_family: oobb
+track_spacing: 60
+track_spacing_datum: groove_centre_to_groove_centre
+web: 3
+wheel_arrangement: single_rigid_axle
+width: 1

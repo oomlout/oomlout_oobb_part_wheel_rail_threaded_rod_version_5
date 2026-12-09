@@ -1,0 +1,21 @@
+{
+  "track_spacing_mm": 64,
+  "radius_inner_mm": 90,
+  "radius_outer_mm": 154,
+  "radius_pair_midline_mm": 122.0,
+  "quarter_corner_outer_envelope_mm": 161.0,
+  "rail_edge_gap_mm": 50,
+  "inner_arc_length_mm": 141.3716694115407,
+  "outer_arc_length_mm": 241.90263432641407,
+  "outer_extra_travel_mm": 100.53096491487338,
+  "outer_inner_speed_ratio": 1.711111111111111,
+  "outer_grid_offset_mm": 4,
+  "wheel_arrangement": "single_rigid_axle",
+  "example_mean_rolling_diameter_mm": 100,
+  "example_required_rolling_radius_difference_mm": 26.229508196721312,
+  "example_wheelbase_mm": 0,
+  "example_rectangular_wheel_span_mm": 64.0,
+  "example_extra_span_mm": 0.0,
+  "example_inner_yaw_degrees": 0.0,
+  "example_outer_yaw_degrees": 0.0
+}

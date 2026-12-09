@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120">
+  <title>Rail proposal for an O-ring with 6 mm cord diameter</title>
+  <desc>Concept section of a 14 mm wide and 29 mm tall rail, with two R7 lower outside corners forming a semicircular base. A longitudinal nominal M6 bore is centred 7.5 mm above the bottom. The top groove is 6 mm deep with a proposed 3.5 mm root radius and tangent flared walls opening to 12 mm. A 6 mm diameter O-ring cord section rests at the groove floor. This circle is a local tyre section, not the overall wheel.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M7 0 L0 3.5 L7 7" fill="none" stroke="#59646b" stroke-width="1.4"/></marker>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; fill: #233a3a; }
+      .small { font-size: 16px; }
+      .note { font-size: 19px; }
+      .dim { stroke: #59646b; stroke-width: 1.4; fill: none; marker-start: url(#arrow); marker-end: url(#arrow); }
+      .ext { stroke: #a7b1ad; stroke-width: 1; fill: none; }
+      .leader { stroke: #59646b; stroke-width: 1.5; fill: none; }
+      .mono { font-family: Consolas, monospace; font-size: 15px; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <rect width="1200" height="1120" fill="#f6f3eb"/>
+  <text x="60" y="58" class="mono">WHEEL / RAIL / THREADED ROD</text>
+  <text x="60" y="110" font-size="38" font-weight="650">Rail profile — 29 mm body, R7 base</text>
+  <text x="60" y="145" class="note">End-on rail section · coloured circle is the local tyre cord section · dimensions in mm</text>
+  <rect x="60" y="181" width="674" height="775" rx="12" fill="#ffffff" stroke="#dedfd7"/>
+  <!-- Scale 20 units/mm. Groove centre x=460; top y=290; floor y=410.
+       Root circle R=70, centre (460,340). Tangencies from lips (340,290)
+       and (580,290) meet root at (402.523,379.945), (517.477,379.945).
+       The walls therefore meet the lower circular arc without a sharp corner.
+       Bottom datum y=870; total height 580 units = 29 mm.
+       Both lower corner radii are 140 units = 7 mm, meeting at (460,870).
+       Bore centre (460,720) is 150 units = 7.5 mm above the bottom. -->
+  <path d="M320 730 L320 290 L340 290 L402.523 379.945 A70 70 0 0 0 517.477 379.945 L580 290 L600 290 L600 730 A140 140 0 0 1 460 870 A140 140 0 0 1 320 730 Z
+           M520 720 A60 60 0 1 0 400 720 A60 60 0 1 0 520 720 Z"
+        fill="#a3bdb0" fill-rule="evenodd" stroke="#294f43" stroke-width="3"/>
+  <circle cx="460" cy="350" r="60" fill="#eab59c" stroke="#985436" stroke-width="2.5"/>
+  <path d="M303 290 H618 M460 273 V893 M379 720 H541 M390 350 H530" fill="none" stroke="#8c9e9a" stroke-width="1" stroke-dasharray="8 5"/>
+  <circle cx="460" cy="410" r="4" fill="#985436"/>
+  <path class="ext" d="M320 282 V223 M600 282 V223"/>
+  <path class="dim" d="M320 238 H600"/>
+  <rect x="425" y="221" width="70" height="30" fill="white"/>
+  <text x="460" y="243" text-anchor="middle" font-size="22" font-weight="600">14</text>
+  <path class="ext" d="M610 290 H690 M460 410 H690"/>
+  <path class="dim" d="M675 290 V410"/>
+  <rect x="657" y="333" width="36" height="30" fill="white"/>
+  <text x="675" y="356" text-anchor="middle" font-size="22" font-weight="600">6</text>
+  <path class="ext" d="M312 290 H95 M452 870 H95"/>
+  <path class="dim" d="M102 290 V870"/>
+  <text x="83" y="580" text-anchor="middle" font-size="21" transform="rotate(-90 83 580)">29 overall height</text>
+  <path class="leader" d="M330 290 L287 273 H119"/>
+  <text x="119" y="263" class="small">1 mm shoulder each side</text>
+  <path class="leader" d="M415 310 L289 330 H119"/>
+  <text x="119" y="320" class="note">Ø6 O-ring cord</text>
+  <path class="leader" d="M423 399 L285 420 H119"/>
+  <text x="119" y="410" class="note">R3.5 rounded root</text>
+  <path class="leader" d="M554 327 L595 323 H639"/>
+  <text x="638" y="312" text-anchor="end" class="small">Flared wall</text>
+  <path class="leader" d="M408 690 L326 660 H119"/>
+  <text x="119" y="631" class="note">M6 rod bore</text>
+  <text x="119" y="654" class="small">Ø6 nominal; fit allowance TBD</text>
+  <path class="leader" d="M460 535 H555 L622 550"/>
+  <text x="621" y="575" class="small" text-anchor="middle">12.5 mm web</text>
+  <path class="leader" d="M361.005 828.995 L275 805 H119"/>
+  <text x="119" y="795" class="note">R7 lower corners</text>
+  <path class="leader" d="M460 825 L558 900 H680"/>
+  <text x="680" y="923" class="small" text-anchor="end">4.5 mm below bore</text>
+  <path class="ext" d="M545 720 H662 M468 870 H662"/>
+  <path class="dim" d="M647 720 V870"/>
+  <rect x="626" y="780" width="42" height="29" fill="white"/>
+  <text x="647" y="802" text-anchor="middle" font-size="20">7.5</text>
+  <text x="306" y="932" class="mono" text-anchor="middle">PROFILE FOR DISCUSSION</text>
+  <text x="779" y="218" class="mono">CONFIRMED TYRE DIMENSION</text>
+  <text x="779" y="257" font-size="26" font-weight="600">6 mm cord diameter</text>
+  <text x="779" y="292" class="note">Wheel outside diameter can vary.</text>
+  <text x="779" y="341" class="mono">PROPOSED GROOVE</text>
+  <text x="779" y="378" class="note">R3 tyre in an R3.5 root.</text>
+  <text x="779" y="411" class="note">Sides flare to a 12 mm mouth.</text>
+  <text x="779" y="444" class="note">Smooth, tangent wall-to-root joins.</text>
+  <text x="779" y="477" class="note">Groove depth stays at 6 mm.</text>
+  <path d="M779 505 H1136" stroke="#c9cec7"/>
+  <text x="779" y="542" class="mono">UPDATED BODY DIMENSIONS</text>
+  <text x="779" y="581" font-size="26" font-weight="600">29 mm overall height</text>
+  <text x="779" y="621" class="note">Bore centre 7.5 mm above base.</text>
+  <text x="779" y="661" class="note">R7 on both lower outside corners.</text>
+  <text x="779" y="694" class="note">At 14 mm wide, these meet to</text>
+  <text x="779" y="724" class="note">form a semicircular bottom.</text>
+  <path d="M779 755 H1136" stroke="#c9cec7"/>
+  <text x="779" y="793" class="mono">STILL TO CHECK</text>
+  <text x="779" y="829" class="note">Wheel rim clearance at the lips.</text>
+  <text x="779" y="862" class="note">Tightest curve and wheel spacing.</text>
+  <text x="779" y="895" class="note">Freedom of the wheels to turn.</text>
+  <text x="60" y="1005" class="note">The groove is deliberately larger than the cord, with flared sides rather than a tight circular socket.</text>
+  <text x="60" y="1040" class="note">This is a guidance concept; smooth cornering still depends on the wheel and chassis arrangement.</text>
+  <text x="60" y="1086" class="mono">DISCUSSION SVG ONLY · PART IMPLEMENTATION PAUSED</text>
+</svg>

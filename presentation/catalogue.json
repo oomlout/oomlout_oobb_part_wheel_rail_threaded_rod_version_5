@@ -1,0 +1,93 @@
+[
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height",
+    "label": "Straight rail \u00b7 1 \u00d7 1",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/1_width/1_height",
+    "stl_sha256": "dd8467fee5bfac0e16aa053d63a1617cf4a12643fedb109e480510fce1e41720"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height",
+    "label": "Straight rail \u00b7 1 \u00d7 3",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/1_width/3_height",
+    "stl_sha256": "057fca457456eb91f6072bd48681b201e5eaf62e24a7ca9fea3ea73e875ede22"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height",
+    "label": "Straight rail \u00b7 1 \u00d7 5",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/1_width/5_height",
+    "stl_sha256": "af13ddea6e7705257edc4e866edc75ea737529bb6c4cc400cb50cb5a07f444f2"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height",
+    "label": "Straight rail \u00b7 4 \u00d7 1 \u00b7 60 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/1_height",
+    "stl_sha256": "29317d2623f51201998093987ca3fa0db9ac756ad6fe9b69721e9c9e6e2e02e1"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height",
+    "label": "Straight rail \u00b7 4 \u00d7 3 \u00b7 60 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/3_height",
+    "stl_sha256": "29279435c92d261b463f03e598319081aeea65dadd2343753dc5f809a519244c"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+    "label": "Straight rail \u00b7 4 \u00d7 5 \u00b7 60 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/5_height",
+    "stl_sha256": "0a25cd872a8cfb7da6d3af70197220ee09026f388878e9ae45075a8fd716e86d"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing",
+    "label": "Straight rail \u00b7 4 \u00d7 1 \u00b7 64 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/1_height/filament_reel/64_mm_track_spacing",
+    "stl_sha256": "0335fe390ae112dbb60d110d4e55d17615745ed33b1571547e0309365ef18417"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing",
+    "label": "Straight rail \u00b7 4 \u00d7 3 \u00b7 64 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/3_height/filament_reel/64_mm_track_spacing",
+    "stl_sha256": "af6d3b9bbea2b668a07822ca5d6f6b0a7e0af2e291fe5807c3eb4748552f1e5c"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+    "label": "Straight rail \u00b7 4 \u00d7 5 \u00b7 64 mm",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_length/4_width/5_height/filament_reel/64_mm_track_spacing",
+    "stl_sha256": "2fb89cca467a5fda2fe7f6cbe06e955d2152619e25738737b10c6bf339b3f37e"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate",
+    "label": "R90 corner \u00b7 64 mm \u00b7 base plate",
+    "corner": true,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/corner_version_1/filament_reel/64_mm_track_spacing/90_mm_inner_radius/90_degree/10x10/base_plate",
+    "stl_sha256": "f78ea498398e583e2e67b05fe05f217370f0b67060b7fdb73318664bb9548648"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+    "label": "R90 corner \u00b7 64 mm \u00b7 mounting tabs",
+    "corner": true,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/corner_version_1/filament_reel/64_mm_track_spacing/90_mm_inner_radius/90_degree/10x10/mounting_tabs",
+    "stl_sha256": "af1761a0266bd0cb1e911fad4098acec798fa3e920a34c1ada0a788d715e9931"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate",
+    "label": "R90 corner \u00b7 60 mm \u00b7 base plate",
+    "corner": true,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/corner_version_1/oobb/60_mm_track_spacing/90_mm_inner_radius/90_degree/10x10/base_plate",
+    "stl_sha256": "d70b420b840544d4aaae979be93abe24ec38e35e158707e61c46d4dd572b5b22"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+    "label": "R90 corner \u00b7 60 mm \u00b7 mounting tabs",
+    "corner": true,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/corner_version_1/oobb/60_mm_track_spacing/90_mm_inner_radius/90_degree/10x10/mounting_tabs",
+    "stl_sha256": "b2dec78802c450fc840140ea251d2711e0894a5e99d56da2955885a582a7e331"
+  }
+]

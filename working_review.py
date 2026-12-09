@@ -1,0 +1,108 @@
+"""Check delivered source hashes and capture README/guide layouts in a real browser."""
+import hashlib
+from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+import json
+from pathlib import Path
+from functools import partial
+from threading import Thread
+
+import markdown
+from playwright.sync_api import sync_playwright
+import yaml
+
+ROOT=Path(__file__).resolve().parent
+
+
+def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main(**kwargs):
+    root=Path(kwargs.get('root',ROOT))
+    qa=root/'presentation/qa'
+    qa.mkdir(exist_ok=True)
+    ddict_files=[]
+    indices=[root/'output/main/plates.yaml']
+    indices.extend(sorted((root/'parts').glob('*/plates.yaml')))
+    for index in indices:
+        data=yaml.safe_load(index.read_text(encoding='utf-8'))
+        proof={item['file']:item for item in data.get('slice_validation',[])}
+        for volume in data['files']:
+            digest=sha(index.parent/volume['file'])
+            assert digest==volume['sha256'],f'Changed 3MF: {index}'
+            assert proof[volume['file']]['sha256']==digest,f'Stale slice proof: {index}'
+            assert len(proof[volume['file']]['plates'])==len(volume['plates'])
+            for plate in volume['plates']:
+                for source,digest in zip(plate['source_stls'],plate['source_sha256']):
+                    assert sha(root/source)==digest,f'Stale production source: {source}'
+            ddict_files.append({'path':(index.parent/volume['file']).relative_to(root).as_posix(),
+                'sha256':volume['sha256'],'sliced_plates':len(volume['plates'])})
+    assert len(ddict_files)==15
+    for asset in json.loads((root/'source_file/presentation/provenance.json').read_text()):
+        assert sha(root/'source_file/presentation'/asset['file'])==asset.get('asset_sha256',asset['source_sha256'])
+    report={'status':'PASS','delivered_3mf_files':ddict_files,'browser':[]}
+    # Render Markdown as GitHub-style prose without a network dependency.
+    css='''body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#20252a;margin:0;background:white}
+    main{max-width:960px;margin:32px auto;padding:0 24px;overflow-wrap:anywhere}img{max-width:100%;height:auto}h1{line-height:1.25}
+    h1,h2{border-bottom:1px solid #d0d7de;padding-bottom:.3em}a{color:#0969da}table{display:block;overflow:auto;border-collapse:collapse;max-width:100%}
+    td,th{border:1px solid #d0d7de;padding:6px 13px}th{white-space:nowrap}tr:nth-child(2n){background:#f6f8fa}pre{overflow:auto;background:#f6f8fa;padding:16px}code{font-size:85%}
+    details{margin:20px 0}summary{cursor:pointer}'''
+    part=json.loads((root/'presentation/catalogue.json').read_text())[8]['id']
+    previews=[('readme',root/'README.md','../../'),('part',root/'parts'/part/'README.md',f'../../parts/{part}/')]
+    for name,path,base in previews:
+        html=markdown.markdown(path.read_text(encoding='utf-8'),extensions=['tables','fenced_code'])
+        (qa/(name+'_preview.html')).write_text('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<base href="{base}"><style>{css}</style></head><body><main>{html}</main></body></html>',encoding='utf-8')
+    class QuietHandler(SimpleHTTPRequestHandler):
+        def log_message(self,*args): pass
+    server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(root)))
+    thread=Thread(target=server.serve_forever,daemon=True)
+    thread.start()
+    base=f'http://127.0.0.1:{server.server_port}'
+    try:
+        with sync_playwright() as playwright:
+            browser=playwright.chromium.launch(channel='msedge',headless=True)
+            for label,width,height in [('desktop',1440,1000),('mobile',390,844)]:
+                page=browser.new_page(viewport={'width':width,'height':height},device_scale_factor=1)
+                failures=[]
+                page.on('pageerror',lambda error:failures.append(str(error)))
+                for name,_,_ in previews:
+                    response=page.goto(base+'/presentation/qa/'+name+'_preview.html',wait_until='networkidle')
+                    assert response.status==200
+                    assert page.evaluate('document.characterSet')=='UTF-8'
+                    broken=page.locator('img').evaluate_all('(images)=>images.filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src)')
+                    assert not broken,broken
+                    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'{name} overflows {label}'
+                    if name=='part':
+                        page.locator('summary').click()
+                        assert page.locator('details').get_attribute('open') is not None
+                        page.locator('summary').click()
+                    page.screenshot(path=str(qa/f'{name}_{label}.png'),full_page=True)
+                    report['browser'].append({'layout':label,'document':name,'images':page.locator('img').count(),'overflow':False})
+                page.goto(base+'/presentation/assembly_instructions.html',wait_until='networkidle')
+                assert page.locator('#status').inner_text()=='Page 1 / 8'
+                page.screenshot(path=str(qa/f'viewer_cover_{label}.png'))
+                page.locator('#jump').select_option('page-3')
+                assert page.locator('#status').inner_text()=='Page 3 / 8'
+                assert page.locator('#links a').count()==3
+                page.screenshot(path=str(qa/f'viewer_parts_{label}.png'))
+                page.locator('#next').click()
+                assert page.locator('#status').inner_text()=='Page 4 / 8'
+                page.locator('#zoom').click()
+                assert page.locator('#zoom').get_attribute('aria-pressed')=='true'
+                page.screenshot(path=str(qa/f'viewer_steps_zoom_{label}.png'))
+                for index in range(1,9):
+                    page.locator('#jump').select_option(f'page-{index}')
+                    assert page.locator('#page').evaluate('(i)=>i.complete&&i.naturalWidth>0')
+                assert not failures,failures
+                report['browser'].append({'layout':label,'document':'offline viewer','pages':8,'parts_links':3,
+                    'navigation_and_zoom':'PASS','console_errors':failures})
+                page.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+    (qa/'delivery_review.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+    print('PASS: 15 sliced 3MFs match production sources; desktop/mobile README and eight-page viewer checks passed.')
+
+
+if __name__=='__main__': main()

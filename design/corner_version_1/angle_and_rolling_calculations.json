@@ -1,0 +1,388 @@
+{
+  "layouts": [
+    {
+      "spacing_mm": 60,
+      "cases": [
+        {
+          "radius_inner_mm": 90,
+          "radius_outer_mm": 150,
+          "radius_midline_mm": 120.0,
+          "spacing_mm": 60,
+          "angle_degrees": 90,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 0,
+          "tangent_out_mm": 0,
+          "bounds_mm": [
+            0,
+            -37.0,
+            157.0,
+            120.0
+          ],
+          "footprint_mm": [
+            157.0,
+            157.0
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": false,
+          "extra_outer_arc_travel_mm": 94.24777960769379,
+          "outer_inner_speed_ratio": 1.6666666666666667,
+          "per_tyre_midline_mismatch": 0.25,
+          "required_rolling_radius_difference_mm": 25.0,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 570,
+          "target_midline_radius_after_rounding_mm": 600.0,
+          "exit_heading_on_square_grid": true
+        },
+        {
+          "radius_inner_mm": 90,
+          "radius_outer_mm": 150,
+          "radius_midline_mm": 120.0,
+          "spacing_mm": 60,
+          "angle_degrees": 22.5,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 0,
+          "tangent_out_mm": 0,
+          "bounds_mm": [
+            0,
+            -37.0,
+            60.08129888131909,
+            43.317998801563206
+          ],
+          "footprint_mm": [
+            60.08129888131909,
+            80.3179988015632
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": true,
+          "extra_outer_arc_travel_mm": 23.561944901923447,
+          "outer_inner_speed_ratio": 1.6666666666666667,
+          "per_tyre_midline_mismatch": 0.25,
+          "required_rolling_radius_difference_mm": 25.0,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 570,
+          "target_midline_radius_after_rounding_mm": 600.0,
+          "exit_heading_on_square_grid": false
+        },
+        {
+          "radius_inner_mm": 240,
+          "radius_outer_mm": 300,
+          "radius_midline_mm": 270.0,
+          "spacing_mm": 60,
+          "angle_degrees": 22.5,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 15,
+          "tangent_out_mm": 15,
+          "bounds_mm": [
+            -15,
+            -37.0,
+            131.34200672375187,
+            60.47632041034653
+          ],
+          "footprint_mm": [
+            146.34200672375187,
+            97.47632041034653
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": true,
+          "extra_outer_arc_travel_mm": 23.561944901923447,
+          "outer_inner_speed_ratio": 1.25,
+          "per_tyre_midline_mismatch": 0.1111111111111111,
+          "required_rolling_radius_difference_mm": 11.11111111111111,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 570,
+          "target_midline_radius_after_rounding_mm": 600.0,
+          "exit_heading_on_square_grid": false
+        }
+      ]
+    },
+    {
+      "spacing_mm": 64,
+      "cases": [
+        {
+          "radius_inner_mm": 90,
+          "radius_outer_mm": 154,
+          "radius_midline_mm": 122.0,
+          "spacing_mm": 64,
+          "angle_degrees": 90,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 0,
+          "tangent_out_mm": 0,
+          "bounds_mm": [
+            0,
+            -39.0,
+            161.0,
+            122.0
+          ],
+          "footprint_mm": [
+            161.0,
+            161.0
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": false,
+          "extra_outer_arc_travel_mm": 100.53096491487338,
+          "outer_inner_speed_ratio": 1.711111111111111,
+          "per_tyre_midline_mismatch": 0.26229508196721313,
+          "required_rolling_radius_difference_mm": 26.229508196721312,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 615,
+          "target_midline_radius_after_rounding_mm": 647.0,
+          "exit_heading_on_square_grid": true
+        },
+        {
+          "radius_inner_mm": 90,
+          "radius_outer_mm": 154,
+          "radius_midline_mm": 122.0,
+          "spacing_mm": 64,
+          "angle_degrees": 22.5,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 0,
+          "tangent_out_mm": 0,
+          "bounds_mm": [
+            0,
+            -39.0,
+            61.61203261077946,
+            45.317998801563206
+          ],
+          "footprint_mm": [
+            61.61203261077946,
+            84.3179988015632
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": true,
+          "extra_outer_arc_travel_mm": 25.132741228718345,
+          "outer_inner_speed_ratio": 1.711111111111111,
+          "per_tyre_midline_mismatch": 0.26229508196721313,
+          "required_rolling_radius_difference_mm": 26.229508196721312,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 615,
+          "target_midline_radius_after_rounding_mm": 647.0,
+          "exit_heading_on_square_grid": false
+        },
+        {
+          "radius_inner_mm": 240,
+          "radius_outer_mm": 304,
+          "radius_midline_mm": 272.0,
+          "spacing_mm": 64,
+          "angle_degrees": 22.5,
+          "rail_width_mm": 14,
+          "tangent_in_mm": 15,
+          "tangent_out_mm": 15,
+          "bounds_mm": [
+            -15,
+            -39.0,
+            132.87274045321223,
+            62.47632041034653
+          ],
+          "footprint_mm": [
+            147.87274045321223,
+            101.47632041034653
+          ],
+          "plate_mm": 149,
+          "fits_outline_only": true,
+          "extra_outer_arc_travel_mm": 25.132741228718345,
+          "outer_inner_speed_ratio": 1.2666666666666666,
+          "per_tyre_midline_mismatch": 0.11764705882352941,
+          "required_rolling_radius_difference_mm": 11.764705882352942,
+          "example_mean_rolling_diameter_mm": 100,
+          "target_mismatch": 0.05,
+          "target_inner_radius_rounded_to_grid_mm": 615,
+          "target_midline_radius_after_rounding_mm": 647.0,
+          "exit_heading_on_square_grid": false
+        }
+      ]
+    }
+  ],
+  "illustrative_scrub_budgets": [
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 150,
+      "radius_midline_mm": 120.0,
+      "spacing_mm": 60,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -37.0,
+        60.08129888131909,
+        43.317998801563206
+      ],
+      "footprint_mm": [
+        60.08129888131909,
+        80.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 23.561944901923447,
+      "outer_inner_speed_ratio": 1.6666666666666667,
+      "per_tyre_midline_mismatch": 0.25,
+      "required_rolling_radius_difference_mm": 25.0,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.1,
+      "target_inner_radius_rounded_to_grid_mm": 270,
+      "target_midline_radius_after_rounding_mm": 300.0,
+      "exit_heading_on_square_grid": false
+    },
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 154,
+      "radius_midline_mm": 122.0,
+      "spacing_mm": 64,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -39.0,
+        61.61203261077946,
+        45.317998801563206
+      ],
+      "footprint_mm": [
+        61.61203261077946,
+        84.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 25.132741228718345,
+      "outer_inner_speed_ratio": 1.711111111111111,
+      "per_tyre_midline_mismatch": 0.26229508196721313,
+      "required_rolling_radius_difference_mm": 26.229508196721312,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.1,
+      "target_inner_radius_rounded_to_grid_mm": 300,
+      "target_midline_radius_after_rounding_mm": 332.0,
+      "exit_heading_on_square_grid": false
+    },
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 150,
+      "radius_midline_mm": 120.0,
+      "spacing_mm": 60,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -37.0,
+        60.08129888131909,
+        43.317998801563206
+      ],
+      "footprint_mm": [
+        60.08129888131909,
+        80.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 23.561944901923447,
+      "outer_inner_speed_ratio": 1.6666666666666667,
+      "per_tyre_midline_mismatch": 0.25,
+      "required_rolling_radius_difference_mm": 25.0,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.05,
+      "target_inner_radius_rounded_to_grid_mm": 570,
+      "target_midline_radius_after_rounding_mm": 600.0,
+      "exit_heading_on_square_grid": false
+    },
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 154,
+      "radius_midline_mm": 122.0,
+      "spacing_mm": 64,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -39.0,
+        61.61203261077946,
+        45.317998801563206
+      ],
+      "footprint_mm": [
+        61.61203261077946,
+        84.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 25.132741228718345,
+      "outer_inner_speed_ratio": 1.711111111111111,
+      "per_tyre_midline_mismatch": 0.26229508196721313,
+      "required_rolling_radius_difference_mm": 26.229508196721312,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.05,
+      "target_inner_radius_rounded_to_grid_mm": 615,
+      "target_midline_radius_after_rounding_mm": 647.0,
+      "exit_heading_on_square_grid": false
+    },
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 150,
+      "radius_midline_mm": 120.0,
+      "spacing_mm": 60,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -37.0,
+        60.08129888131909,
+        43.317998801563206
+      ],
+      "footprint_mm": [
+        60.08129888131909,
+        80.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 23.561944901923447,
+      "outer_inner_speed_ratio": 1.6666666666666667,
+      "per_tyre_midline_mismatch": 0.25,
+      "required_rolling_radius_difference_mm": 25.0,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.02,
+      "target_inner_radius_rounded_to_grid_mm": 1470,
+      "target_midline_radius_after_rounding_mm": 1500.0,
+      "exit_heading_on_square_grid": false
+    },
+    {
+      "radius_inner_mm": 90,
+      "radius_outer_mm": 154,
+      "radius_midline_mm": 122.0,
+      "spacing_mm": 64,
+      "angle_degrees": 22.5,
+      "rail_width_mm": 14,
+      "tangent_in_mm": 0,
+      "tangent_out_mm": 0,
+      "bounds_mm": [
+        0,
+        -39.0,
+        61.61203261077946,
+        45.317998801563206
+      ],
+      "footprint_mm": [
+        61.61203261077946,
+        84.3179988015632
+      ],
+      "plate_mm": 149,
+      "fits_outline_only": true,
+      "extra_outer_arc_travel_mm": 25.132741228718345,
+      "outer_inner_speed_ratio": 1.711111111111111,
+      "per_tyre_midline_mismatch": 0.26229508196721313,
+      "required_rolling_radius_difference_mm": 26.229508196721312,
+      "example_mean_rolling_diameter_mm": 100,
+      "target_mismatch": 0.02,
+      "target_inner_radius_rounded_to_grid_mm": 1575,
+      "target_midline_radius_after_rounding_mm": 1607.0,
+      "exit_heading_on_square_grid": false
+    }
+  ]
+}

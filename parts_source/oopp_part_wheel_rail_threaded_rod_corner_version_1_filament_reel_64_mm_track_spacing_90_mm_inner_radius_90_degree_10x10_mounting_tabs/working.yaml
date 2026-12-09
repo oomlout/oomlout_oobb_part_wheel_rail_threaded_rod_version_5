@@ -1,0 +1,157 @@
+base_depth: 3
+base_units: 10
+corner_angle: 90
+corner_radius: 7
+corner_radius_candidates: &id001
+- 60
+- 75
+- 90
+- 105
+- 120
+corner_radius_inner: 90
+corner_radius_reference: inner_groove_centreline
+depth: 19.5
+end_keys: true
+full_plate_pattern: 10x10_m6
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+height: 10
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+inside_tabs: true
+join_height: 13
+join_length: 30
+join_width: 18
+key_anchor: 2
+key_bottom: 1
+key_depth: 2
+key_height: 2
+key_interface: underside_female_start_male_finish
+key_print_clearance: 0.2
+key_width: 6
+m3_edge_wall: 3
+m3_hole_ligament: 2
+middle_brace_angles: &id002
+- 30
+- 60
+mount_level: rail_lips
+mount_style: mounting_tabs
+native_export_status: disabled_curved_boolean_failure
+nut_access: outside
+nut_depth_extra: 1
+nut_front: 15
+nut_loading_length: 24
+nut_overhang: true
+nut_rear_wall: 3
+oobb_details:
+  base_depth: 3
+  base_units: 10
+  corner_angle: 90
+  corner_radius: 7
+  corner_radius_candidates: *id001
+  corner_radius_inner: 90
+  corner_radius_reference: inner_groove_centreline
+  depth: 19.5
+  end_keys: true
+  full_plate_pattern: 10x10_m6
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  height: 10
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  inside_tabs: true
+  join_height: 13
+  join_length: 30
+  join_width: 18
+  key_anchor: 2
+  key_bottom: 1
+  key_depth: 2
+  key_height: 2
+  key_interface: underside_female_start_male_finish
+  key_print_clearance: 0.2
+  key_width: 6
+  m3_edge_wall: 3
+  m3_hole_ligament: 2
+  middle_brace_angles: *id002
+  mount_level: rail_lips
+  mount_style: mounting_tabs
+  native_export_status: disabled_curved_boolean_failure
+  nut_access: outside
+  nut_depth_extra: 1
+  nut_front: 15
+  nut_loading_length: 24
+  nut_overhang: true
+  nut_rear_wall: 3
+  oobb_name: corner_version_1
+  oobb_type: corner_version_1
+  outside_tabs: true
+  print_orientation: track_face_down
+  radius_selection_status: r90_locked
+  run_scad: true
+  run_solidcraft: false
+  side_holes: true
+  socket_depth: 60
+  status: prototype
+  tab_corner_radius: 7
+  tab_end_overlap: 1
+  tab_grouping: collinear_oobb_plates
+  tab_reach: 15
+  tab_width: 29
+  taxonomy_1: oopp
+  taxonomy_10: 90_degree
+  taxonomy_11: 10x10
+  taxonomy_12: mounting_tabs
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: corner_version_1
+  taxonomy_7: filament_reel
+  taxonomy_8: 64_mm_track_spacing
+  taxonomy_9: 90_mm_inner_radius
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  web: 3
+  wheel_arrangement: single_rigid_axle
+  width: 10
+oobb_name: corner_version_1
+oobb_type: corner_version_1
+outside_tabs: true
+print_orientation: track_face_down
+radius_selection_status: r90_locked
+run_scad: true
+run_solidcraft: false
+side_holes: true
+socket_depth: 60
+status: prototype
+tab_corner_radius: 7
+tab_end_overlap: 1
+tab_grouping: collinear_oobb_plates
+tab_reach: 15
+tab_width: 29
+taxonomy_1: oopp
+taxonomy_10: 90_degree
+taxonomy_11: 10x10
+taxonomy_12: mounting_tabs
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: corner_version_1
+taxonomy_7: filament_reel
+taxonomy_8: 64_mm_track_spacing
+taxonomy_9: 90_mm_inner_radius
+track_family: filament_reel
+track_spacing: 64
+track_spacing_datum: groove_centre_to_groove_centre
+web: 3
+wheel_arrangement: single_rigid_axle
+width: 10

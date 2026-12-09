@@ -1,0 +1,6 @@
+ref,kind,name,quantity,oomp_id,source_or_url,notes
+P1,printed,"64 mm straight, length 5",8,oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing,parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl,
+P2,printed,"64 mm R90 corner, mounting tabs",1,oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs,parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl,
+H1,hardware,M6 × 1000 mm threaded rod stock,2,hardware_threaded_rod_m6_1000_mm_length,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/,Cut to 400 mm for the five-section straight approach.
+H2,hardware,M6 × 300 mm threaded rod stock,2,hardware_threaded_rod_m6_300_mm_length,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/,Cut to 250 mm for the three-section exit and nut overrun.
+H3,hardware,M6 hex nut,8,hardware_nut_m6,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/,Four captive nuts in the corner and four retaining nuts at the free ends.

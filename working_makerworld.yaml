@@ -1,0 +1,12 @@
+design_type: Original
+description: A modular 3D-printable two-track system for O-ring wheels, filament reels
+  and small OOBB vehicles, joined with M6 threaded rod.
+credits: 'Design brief: Martin McDoozle. OOBB and OOMP foundations: oomlout.'
+tags:
+- OOBB
+- rail
+- M6
+- threaded rod
+- filament reel
+notes: Current keyed rails are prototypes. Illustration reel/car are excluded from
+  the printable catalogue.

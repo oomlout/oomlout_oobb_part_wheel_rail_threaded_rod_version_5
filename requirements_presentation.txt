@@ -1,0 +1,7 @@
+# Additional presentation and review dependencies; CAD/OOMP use the project base.
+-r components/print_profiles/requirements.txt
+Pillow>=10
+reportlab>=4
+PyMuPDF>=1.24
+Markdown>=3.6
+playwright>=1.48

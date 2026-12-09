@@ -1,0 +1,30 @@
+{
+  "status": "VERIFIED",
+  "records": [
+    {
+      "id": "hardware_threaded_rod_m6_1000_mm_length",
+      "record_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/",
+      "working_yaml_git_blob_sha": "429d5a6694c0d065952d5145d30fc8924995bc78",
+      "md5_6_alpha": "3clht",
+      "checked_on": "2026-12-09",
+      "method": "GitHub connected source fetch"
+    },
+    {
+      "id": "hardware_threaded_rod_m6_300_mm_length",
+      "record_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/",
+      "working_yaml_git_blob_sha": "963e4f1d574b0156d7f1498f7b2c385b29c3c326",
+      "md5_6_alpha": "4c6jt",
+      "checked_on": "2026-12-09",
+      "method": "GitHub connected source fetch"
+    },
+    {
+      "id": "hardware_nut_m6",
+      "record_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/",
+      "working_yaml_git_blob_sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c",
+      "md5_6_alpha": "hcps",
+      "checked_on": "2026-12-09",
+      "method": "GitHub connected source fetch"
+    }
+  ],
+  "note": "Canonical record links are used in the documentation. Short redirects are omitted because their target verification was not completed."
+}

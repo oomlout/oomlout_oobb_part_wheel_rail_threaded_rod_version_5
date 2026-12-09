@@ -1,0 +1,597 @@
+{
+  "status": "PASS",
+  "scenes": {
+    "hero_reel": {
+      "name": "hero_reel",
+      "counts": {
+        "printed_track": 9,
+        "hardware_nut": 8,
+        "hardware_rod": 4,
+        "thread_detail": 4,
+        "catalogue_reel": 1,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -228.0,
+          -376.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          213.92735290527344
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "hero_car": {
+      "name": "hero_car",
+      "counts": {
+        "printed_track": 5,
+        "hardware_rod": 2,
+        "thread_detail": 2,
+        "hardware_nut": 4,
+        "illustrative_car": 5,
+        "illustrative_wheel": 8,
+        "index": 4,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -37.0,
+          -191.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          37.0,
+          191.0,
+          49.75
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "60 mm straight 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl"
+        },
+        {
+          "name": "60 mm straight 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl"
+        },
+        {
+          "name": "60 mm straight 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl"
+        },
+        {
+          "name": "60 mm straight 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl"
+        },
+        {
+          "name": "60 mm straight 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl"
+        }
+      ]
+    },
+    "printed_details": {
+      "name": "printed_details",
+      "counts": {
+        "printed_track": 9,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -224.0,
+          -370.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "step_1_prepare": {
+      "name": "step_1_prepare",
+      "counts": {
+        "printed_track": 9,
+        "hardware_rod": 4,
+        "thread_detail": 4,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -278.0,
+          -450.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "step_2_nuts": {
+      "name": "step_2_nuts",
+      "counts": {
+        "printed_track": 9,
+        "hardware_nut": 4,
+        "hardware_rod": 4,
+        "thread_detail": 4,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -278.0,
+          -450.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "step_3_join": {
+      "name": "step_3_join",
+      "counts": {
+        "printed_track": 9,
+        "hardware_nut": 4,
+        "hardware_rod": 4,
+        "thread_detail": 4,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -228.0,
+          -376.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "step_4_finished": {
+      "name": "step_4_finished",
+      "counts": {
+        "printed_track": 9,
+        "hardware_nut": 8,
+        "hardware_rod": 4,
+        "thread_detail": 4,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -228.0,
+          -376.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "R90 64 mm corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 4",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach rail 5",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Exit rail 3",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "part_rail": {
+      "name": "part_rail",
+      "counts": {
+        "printed_track": 1
+      },
+      "bounds_mm": [
+        [
+          -39.0,
+          -37.0,
+          -2.6273269213561434e-06
+        ],
+        [
+          39.0,
+          39.0,
+          19.750003814697266
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "64 mm straight",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "part_corner": {
+      "name": "part_corner",
+      "counts": {
+        "printed_track": 1
+      },
+      "bounds_mm": [
+        [
+          -2.0,
+          -1.726599862195144e-06,
+          0.0
+        ],
+        [
+          172.0,
+          172.0,
+          19.750015258789062
+        ]
+      ],
+      "production_objects": [
+        {
+          "name": "64 mm R90 corner",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl"
+        }
+      ]
+    },
+    "part_rod1000": {
+      "name": "part_rod1000",
+      "counts": {
+        "hardware_rod": 1,
+        "thread_detail": 1
+      },
+      "bounds_mm": [
+        [
+          -2.640000581741333,
+          -1.9931445649490342e-07,
+          -2.640038251876831
+        ],
+        [
+          2.640000581741333,
+          1000.0,
+          2.640038251876831
+        ]
+      ],
+      "production_objects": []
+    },
+    "part_rod300": {
+      "name": "part_rod300",
+      "counts": {
+        "hardware_rod": 1,
+        "thread_detail": 1
+      },
+      "bounds_mm": [
+        [
+          -2.640000581741333,
+          -1.9931445649490342e-07,
+          -2.640011787414551
+        ],
+        [
+          2.640000581741333,
+          300.0,
+          2.640011787414551
+        ]
+      ],
+      "production_objects": []
+    },
+    "part_nut": {
+      "name": "part_nut",
+      "counts": {
+        "hardware_nut": 1
+      },
+      "bounds_mm": [
+        [
+          -5.773502826690674,
+          -2.18556948539117e-07,
+          -5.0
+        ],
+        [
+          5.773502826690674,
+          5.199999809265137,
+          5.0
+        ]
+      ],
+      "production_objects": []
+    }
+  },
+  "contacts": {
+    "reel_groove_centres_x_mm": [
+      90,
+      154
+    ],
+    "car_groove_centres_x_mm": [
+      -30,
+      30
+    ],
+    "groove_floor_mm": 13.75,
+    "reel_axle_z_mm": 113.92735045483278,
+    "reel_source_width_mm": 67,
+    "reel_flat_contact_width_mm": 2.2,
+    "car_axle_z_mm": 31.75,
+    "car_wheel_centres_y_mm": [
+      -30,
+      30
+    ]
+  },
+  "scope": "Production rail meshes and unchanged OOMP Bambu RSP001 model; illustrative car. No physical rolling or cornering test."
+}

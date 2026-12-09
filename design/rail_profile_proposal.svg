@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+  <title>Threaded rod rail — proposed cross-section</title>
+  <desc>Discussion drawing. A 14 mm wide, provisionally 18 mm tall rail has a semicircular top groove of radius and depth 6 mm, 1 mm top shoulders, and a nominal diameter 6 mm longitudinal bore with its centre 5 mm above the bottom. The bore leaves 2 mm below it and 4 mm between its top and the groove floor.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M7 0 L0 3.5 L7 7" fill="none" stroke="#59646b" stroke-width="1.4"/></marker>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; fill: #233a3a; }
+      .small { font-size: 16px; }
+      .note { font-size: 19px; }
+      .dim { stroke: #59646b; stroke-width: 1.4; fill: none; marker-start: url(#arrow); marker-end: url(#arrow); }
+      .ext { stroke: #a7b1ad; stroke-width: 1; fill: none; }
+      .leader { stroke: #59646b; stroke-width: 1.5; fill: none; }
+      .mono { font-family: Consolas, monospace; font-size: 15px; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <rect width="1200" height="860" fill="#f6f3eb"/>
+  <text x="60" y="58" class="mono">WHEEL / RAIL / THREADED ROD</text>
+  <text x="60" y="110" font-size="38" font-weight="650">Rail profile — first proposal</text>
+  <text x="60" y="145" class="note">End-on section · rail and rod run into the page · all dimensions in mm</text>
+  <rect x="60" y="181" width="674" height="555" rx="12" fill="#ffffff" stroke="#dedfd7"/>
+  <!-- Geometry is drawn at 20 SVG units per millimetre. Bottom z=0 is y=650. -->
+  <path d="M320 650 L320 290 L340 290 A120 120 0 0 0 580 290 L600 290 L600 650 Z
+           M520 550 A60 60 0 1 0 400 550 A60 60 0 1 0 520 550 Z"
+        fill="#a3bdb0" fill-rule="evenodd" stroke="#294f43" stroke-width="3"/>
+  <!-- Shared top datum and longitudinal bore centre lines. -->
+  <path d="M303 290 H618 M460 273 V671 M379 550 H541" fill="none" stroke="#8c9e9a" stroke-width="1" stroke-dasharray="8 5"/>
+  <!-- Width. -->
+  <path class="ext" d="M320 282 V223 M600 282 V223"/>
+  <path class="dim" d="M320 238 H600"/>
+  <rect x="425" y="221" width="70" height="30" fill="white"/>
+  <text x="460" y="243" text-anchor="middle" font-size="22" font-weight="600">14</text>
+  <!-- Groove depth. -->
+  <path class="ext" d="M610 290 H690 M460 410 H690"/>
+  <path class="dim" d="M675 290 V410"/>
+  <rect x="657" y="333" width="36" height="30" fill="white"/>
+  <text x="675" y="356" text-anchor="middle" font-size="22" font-weight="600">6</text>
+  <!-- Overall depth, explicitly provisional. -->
+  <path class="ext" d="M312 290 H95 M312 650 H95"/>
+  <path class="dim" d="M102 290 V650"/>
+  <text x="83" y="470" text-anchor="middle" font-size="19" transform="rotate(-90 83 470)">18 proposed overall height</text>
+  <!-- Radius and shoulder callouts. -->
+  <path class="leader" d="M356 350 L309 372 H109"/>
+  <text x="109" y="363" class="note">R6 circular groove</text>
+  <path class="leader" d="M330 290 L287 273 H109"/>
+  <text x="109" y="263" class="small">1 mm shoulder each side</text>
+  <!-- Bore and wall callouts. -->
+  <path class="leader" d="M408 520 L326 490 H109"/>
+  <text x="109" y="461" class="note">M6 rod bore</text>
+  <text x="109" y="484" class="small">Ø6 nominal; fit allowance TBD</text>
+  <path class="leader" d="M460 450 H555 L622 465"/>
+  <text x="621" y="490" class="small" text-anchor="middle">4 mm web</text>
+  <path class="leader" d="M460 630 L558 680 H650"/>
+  <text x="650" y="703" class="small" text-anchor="end">2 mm below bore</text>
+  <path class="ext" d="M608 550 H652 M608 650 H652"/>
+  <path class="dim" d="M637 550 V650"/>
+  <rect x="625" y="585" width="24" height="29" fill="white"/>
+  <text x="637" y="607" text-anchor="middle" font-size="20">5</text>
+  <text x="397" y="715" class="mono" text-anchor="middle">CROSS-SECTION · PROPOSED</text>
+  <text x="779" y="218" class="mono">YOUR FIXED DIMENSIONS</text>
+  <text x="779" y="257" font-size="25" font-weight="600">14 mm body width</text>
+  <text x="779" y="292" class="note">One OOBB block wide.</text>
+  <text x="779" y="340" font-size="25" font-weight="600">6 mm groove depth</text>
+  <text x="779" y="375" class="note">A named, editable parameter.</text>
+  <text x="779" y="423" font-size="25" font-weight="600">M6 hole at the bottom</text>
+  <text x="779" y="458" class="note">Shown running along the rail.</text>
+  <path d="M779 486 H1136" stroke="#c9cec7"/>
+  <text x="779" y="522" class="mono">ASSUMPTIONS TO DISCUSS</text>
+  <text x="779" y="558" class="note">• Rounded, semicircular groove.</text>
+  <text x="779" y="595" class="note">• 18 mm overall body height.</text>
+  <text x="779" y="632" class="note">• Bore centre 5 mm from the base.</text>
+  <text x="779" y="669" class="note">• Plain bore for a threaded rod.</text>
+  <text x="60" y="786" class="note">Changing groove depth can change its radius; keep these separate parameters if the wheel needs a fixed radius.</text>
+  <text x="60" y="824" class="mono">DISCUSSION SVG ONLY · PART IMPLEMENTATION PAUSED</text>
+</svg>

@@ -1,0 +1,128 @@
+{
+  "configuration_title": "64 mm example track",
+  "page_plan": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "summary_inventory": {
+    "printed": [
+      {
+        "ref": "P1",
+        "name": "64 mm straight, length 5",
+        "quantity": 8,
+        "key": "rail",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+        "stl": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl"
+      },
+      {
+        "ref": "P2",
+        "name": "64 mm R90 corner, mounting tabs",
+        "quantity": 1,
+        "key": "corner",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+        "stl": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_threaded_rod_m6_1000_mm_length",
+        "name": "M6 \u00d7 1000 mm threaded rod stock",
+        "quantity": 2,
+        "use": "Cut to 400 mm for the five-section straight approach.",
+        "ref": "H1",
+        "oomp_id": "hardware_threaded_rod_m6_1000_mm_length",
+        "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/",
+        "key": "rod1000"
+      },
+      {
+        "id": "hardware_threaded_rod_m6_300_mm_length",
+        "name": "M6 \u00d7 300 mm threaded rod stock",
+        "quantity": 2,
+        "use": "Cut to 250 mm for the three-section exit and nut overrun.",
+        "ref": "H2",
+        "oomp_id": "hardware_threaded_rod_m6_300_mm_length",
+        "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/",
+        "key": "rod300"
+      },
+      {
+        "id": "hardware_nut_m6",
+        "name": "M6 hex nut",
+        "quantity": 8,
+        "use": "Four captive nuts in the corner and four retaining nuts at the free ends.",
+        "ref": "H3",
+        "oomp_id": "hardware_nut_m6",
+        "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/",
+        "key": "nut"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prepare",
+      "action": "Print eight straight sections and one corner in their supplied orientations. Cut and deburr two rods to 400 mm and two to 250 mm.",
+      "image": "step_1_prepare"
+    },
+    {
+      "id": "nuts",
+      "action": "Slide four M6 nuts into the corner's outside-loading pockets, 15 mm behind the join faces.",
+      "image": "step_2_nuts"
+    },
+    {
+      "id": "join",
+      "action": "Seat the matching underside keys. Pass the rods through the straight bores and into the captive corner nuts.",
+      "image": "step_3_join"
+    },
+    {
+      "id": "retain",
+      "action": "Fit the four retaining nuts at the free ends. Check the joints and try the chosen reel or wheels by hand.",
+      "image": "step_4_finished"
+    }
+  ],
+  "physical_printed_pieces": 9,
+  "physical_hardware_pieces": 12,
+  "revision": "2026-12-09",
+  "scope": "Example track only. The illustrative reel and car are excluded from the printable BOM.",
+  "step_inventory": [
+    {
+      "P1": 8,
+      "P2": 1,
+      "H1": 2,
+      "H2": 2
+    },
+    {
+      "H3": 4
+    },
+    {},
+    {
+      "H3": 4
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+beam_depth: 3
+beam_end: negative_y
+beam_layout: single_end
+beam_width: 14
+corner_radius: 7
+depth: 19.5
+end_keys: true
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+height: 5
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+key_anchor: 2
+key_bottom: 1
+key_depth: 2
+key_height: 2
+key_interface: underside_female_start_male_finish
+key_print_clearance: 0.2
+key_width: 6
+native_export_status: disabled_keyed_foot_boolean_failure
+oobb_details:
+  beam_depth: 3
+  beam_end: negative_y
+  beam_layout: single_end
+  beam_width: 14
+  corner_radius: 7
+  depth: 19.5
+  end_keys: true
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  height: 5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_anchor: 2
+  key_bottom: 1
+  key_depth: 2
+  key_height: 2
+  key_interface: underside_female_start_male_finish
+  key_print_clearance: 0.2
+  key_width: 6
+  native_export_status: disabled_keyed_foot_boolean_failure
+  oobb_name: rail_length
+  oobb_type: rail_length
+  print_orientation: end_on_bed
+  run_scad: true
+  run_solidcraft: false
+  side_holes: true
+  taxonomy_1: oopp
+  taxonomy_10: 64_mm_track_spacing
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_length
+  taxonomy_7: 4_width
+  taxonomy_8: 5_height
+  taxonomy_9: filament_reel
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  web: 3
+  width: 4
+oobb_name: rail_length
+oobb_type: rail_length
+print_orientation: end_on_bed
+run_scad: true
+run_solidcraft: false
+side_holes: true
+taxonomy_1: oopp
+taxonomy_10: 64_mm_track_spacing
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: rail_length
+taxonomy_7: 4_width
+taxonomy_8: 5_height
+taxonomy_9: filament_reel
+track_family: filament_reel
+track_spacing: 64
+track_spacing_datum: groove_centre_to_groove_centre
+web: 3
+width: 4
