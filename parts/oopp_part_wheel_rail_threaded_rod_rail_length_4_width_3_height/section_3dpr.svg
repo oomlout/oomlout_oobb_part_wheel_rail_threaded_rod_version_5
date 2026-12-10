@@ -11,5 +11,5 @@
 <text x="555" y="370" font-size="22">Ø6.5 mm rod bore</text>
 <text x="555" y="410" font-size="22">Hole centre 7.5 mm from base</text>
 <text x="555" y="450" font-size="22">R7 lower corners</text>
-<text x="40" y="600" font-size="19">Assembled section of one rail, away from a transverse hole. See rail_plan.svg for layout.</text>
+<text x="40" y="600" font-size="19">Cross holes: 1 per rail at Z=7.5 mm. See rail_plan.svg.</text>
 <text x="40" y="642" font-size="16">AI-generated section drawing. Errors possible.</text></svg>

@@ -1,8 +1,8 @@
 {
   "status": "PASS",
-  "canonical_parts": 13,
-  "readmes_checked": 51,
-  "local_links_checked": 515,
+  "canonical_parts": 25,
+  "readmes_checked": 79,
+  "local_links_checked": 919,
   "navigation_hashes_match": true,
   "errors": []
 }

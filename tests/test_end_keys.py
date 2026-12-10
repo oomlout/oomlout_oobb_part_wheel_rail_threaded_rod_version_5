@@ -16,7 +16,7 @@ class EndKeyTests(unittest.TestCase):
         with TemporaryDirectory() as folder,chdir(folder):
             working_oomp_populate.main()
             paths=list(Path("parts_source").glob("*/working.yaml"))
-            self.assertEqual(len(paths),13)
+            self.assertEqual(len(paths),25)
             for path in paths:
                 d=yaml.safe_load(path.read_text())["oobb_details"]
                 self.assertTrue(d["end_keys"])
@@ -45,6 +45,25 @@ class EndKeyTests(unittest.TestCase):
                 self.assertEqual(d["bounds_min_xy"],[-7,-7])
                 d=corner_dimensions(track_spacing=gauge,mode=mode,mount_style="mounting_tabs")
                 self.assertEqual(d["bounds_min_xy"],[-2,0])
+
+    def test_taller_keys_match_standard_when_the_running_grooves_are_level(self):
+        for mode in ('true','3dpr'):
+            for width,gauge in ((1,60),(4,60),(4,64)):
+                for height in (1,3,5):
+                    standard=dimensions(mode=mode,width=width,height=height,track_spacing=gauge)
+                    taller=dimensions(mode=mode,width=width,height=height,track_spacing=gauge,
+                        hole_centre_height=22.5,cross_hole_centre_height=7.5,side_hole_layout='all',key_z_offset=15)
+                    lift=taller['groove_floor']-standard['groove_floor']
+                    self.assertEqual(lift,15)
+                    self.assertEqual(taller['key_bottom_height'],standard['key_bottom_height']+lift)
+                    self.assertEqual(taller['key_socket_floor'],standard['key_socket_floor']+lift)
+                    self.assertEqual(taller['key_socket_top_height'],standard['key_socket_top_height']+lift)
+                    self.assertEqual(taller['hole_centre_height'],standard['hole_centre_height']+lift)
+                    for standard_point,taller_point in zip(mating_samples(standard),mating_samples(taller)):
+                        self.assertEqual(standard_point[:2],taller_point[:2])
+                        self.assertAlmostEqual(standard_point[2]+lift,taller_point[2])
+                    self.assertEqual(taller['key_z_offset'],15)
+                    self.assertEqual(standard['key_z_offset'],0)
 
     def test_oversized_keys_fail_before_generation_and_can_be_disabled(self):
         for options in ({"key_width":12},{"key_height":4},{"key_depth":13}):

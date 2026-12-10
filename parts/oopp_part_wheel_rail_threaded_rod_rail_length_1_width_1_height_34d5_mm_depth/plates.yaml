@@ -1,0 +1,53 @@
+project: Straight 1 x 1 - 34.5 mm deep
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 9bf45c112dbfd821a97a861247ed5dd4262f26631a1d9ecf329ea30094d9f2e8
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth
+    name: Straight 1 x 1 - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - b6e60cf1512414776a68a73cc26c22e5fbbb80d6433abab3730df839e69775a6
+    objects:
+    - name: Straight 1 x 1 - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/rails_p1s.3mf
+template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
+slice_validation:
+- file: working.3mf
+  sha256: 9bf45c112dbfd821a97a861247ed5dd4262f26631a1d9ecf329ea30094d9f2e8
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 465372
+    warnings: ''

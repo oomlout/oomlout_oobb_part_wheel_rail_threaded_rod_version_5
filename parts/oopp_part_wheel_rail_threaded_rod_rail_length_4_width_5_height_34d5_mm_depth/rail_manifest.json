@@ -1,0 +1,249 @@
+{
+  "id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth",
+  "nominal": {
+    "beam_depth": 3,
+    "beam_end": "negative_y",
+    "beam_layout": "single_end",
+    "beam_width": 14,
+    "corner_radius": 7,
+    "cross_hole_centre_height": 7.5,
+    "depth": 34.5,
+    "end_keys": true,
+    "groove_depth": 6,
+    "groove_mouth": 12,
+    "groove_radius": 3.5,
+    "height": 5,
+    "hole_centre_height": 22.5,
+    "hole_diameter": 6,
+    "hole_diameter_print": null,
+    "key_alignment_datum": "running_groove_and_longitudinal_bore",
+    "key_anchor": 2,
+    "key_bottom": 1,
+    "key_depth": 2,
+    "key_height": 2,
+    "key_interface": "underside_female_start_male_finish",
+    "key_print_clearance": 0.2,
+    "key_width": 6,
+    "key_z_offset": 15,
+    "native_export_status": "disabled_keyed_foot_boolean_failure",
+    "oobb_name": "rail_length",
+    "oobb_type": "rail_length",
+    "print_orientation": "end_on_bed",
+    "run_scad": true,
+    "run_solidcraft": false,
+    "side_hole_layout": "all",
+    "side_holes": true,
+    "taxonomy_1": "oopp",
+    "taxonomy_2": "part",
+    "taxonomy_3": "wheel",
+    "taxonomy_4": "rail",
+    "taxonomy_5": "threaded_rod",
+    "taxonomy_6": "rail_length",
+    "taxonomy_7": "4_width",
+    "taxonomy_8": "5_height",
+    "taxonomy_9": "34d5_mm_depth",
+    "track_family": "oobb",
+    "track_spacing": 60,
+    "track_spacing_datum": "groove_centre_to_groove_centre",
+    "web": 3,
+    "width": 4,
+    "width_mm": 74,
+    "length_mm": 74,
+    "body_height": 34.5,
+    "key_clearance_actual": 0,
+    "key_socket_width": 6,
+    "key_socket_depth": 2,
+    "key_socket_top": 3,
+    "key_min_web": 1,
+    "total_length_mm": 76,
+    "mode": "true",
+    "key_bottom_height": 16,
+    "key_socket_floor": 15,
+    "key_socket_top_height": 18,
+    "rail_width_mm": 14,
+    "rail_centres": [
+      -30.0,
+      30.0
+    ],
+    "beam_rows": [
+      -30.0
+    ],
+    "beam_holes": [
+      [
+        -15,
+        -30.0
+      ],
+      [
+        0,
+        -30.0
+      ],
+      [
+        15,
+        -30.0
+      ]
+    ],
+    "beam_bond": 0.25,
+    "side_hole_rows": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "groove_enabled": true,
+    "cross_holes": [
+      {
+        "y": -30.0,
+        "z": 7.5
+      },
+      {
+        "y": -15.0,
+        "z": 7.5
+      },
+      {
+        "y": 0.0,
+        "z": 7.5
+      },
+      {
+        "y": 15.0,
+        "z": 7.5
+      },
+      {
+        "y": 30.0,
+        "z": 7.5
+      }
+    ],
+    "longitudinal_hole_heights": [
+      22.5
+    ],
+    "groove_floor": 28.5,
+    "groove_centre": 32.0,
+    "tangent_x": 2.873981627969279,
+    "tangent_z": 30.00244409287373,
+    "hole_diameter_actual": 6
+  },
+  "printable": {
+    "beam_depth": 3,
+    "beam_end": "negative_y",
+    "beam_layout": "single_end",
+    "beam_width": 14,
+    "corner_radius": 7,
+    "cross_hole_centre_height": 7.5,
+    "depth": 34.5,
+    "end_keys": true,
+    "groove_depth": 6,
+    "groove_mouth": 12,
+    "groove_radius": 3.5,
+    "height": 5,
+    "hole_centre_height": 22.5,
+    "hole_diameter": 6,
+    "hole_diameter_print": null,
+    "key_alignment_datum": "running_groove_and_longitudinal_bore",
+    "key_anchor": 2,
+    "key_bottom": 1,
+    "key_depth": 2,
+    "key_height": 2,
+    "key_interface": "underside_female_start_male_finish",
+    "key_print_clearance": 0.2,
+    "key_width": 6,
+    "key_z_offset": 15,
+    "native_export_status": "disabled_keyed_foot_boolean_failure",
+    "oobb_name": "rail_length",
+    "oobb_type": "rail_length",
+    "print_orientation": "end_on_bed",
+    "run_scad": true,
+    "run_solidcraft": false,
+    "side_hole_layout": "all",
+    "side_holes": true,
+    "taxonomy_1": "oopp",
+    "taxonomy_2": "part",
+    "taxonomy_3": "wheel",
+    "taxonomy_4": "rail",
+    "taxonomy_5": "threaded_rod",
+    "taxonomy_6": "rail_length",
+    "taxonomy_7": "4_width",
+    "taxonomy_8": "5_height",
+    "taxonomy_9": "34d5_mm_depth",
+    "track_family": "oobb",
+    "track_spacing": 60,
+    "track_spacing_datum": "groove_centre_to_groove_centre",
+    "web": 3,
+    "width": 4,
+    "mode": "3dpr",
+    "width_mm": 74,
+    "length_mm": 74,
+    "body_height": 34.75,
+    "key_clearance_actual": 0.2,
+    "key_socket_width": 6.4,
+    "key_socket_depth": 2.2,
+    "key_socket_top": 3.2,
+    "key_min_web": 1,
+    "total_length_mm": 76,
+    "key_bottom_height": 16,
+    "key_socket_floor": 15,
+    "key_socket_top_height": 18.2,
+    "rail_width_mm": 14,
+    "rail_centres": [
+      -30.0,
+      30.0
+    ],
+    "beam_rows": [
+      -30.0
+    ],
+    "beam_holes": [
+      [
+        -15,
+        -30.0
+      ],
+      [
+        0,
+        -30.0
+      ],
+      [
+        15,
+        -30.0
+      ]
+    ],
+    "beam_bond": 0.25,
+    "side_hole_rows": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "groove_enabled": true,
+    "cross_holes": [
+      {
+        "y": -30.0,
+        "z": 7.5
+      },
+      {
+        "y": -15.0,
+        "z": 7.5
+      },
+      {
+        "y": 0.0,
+        "z": 7.5
+      },
+      {
+        "y": 15.0,
+        "z": 7.5
+      },
+      {
+        "y": 30.0,
+        "z": 7.5
+      }
+    ],
+    "longitudinal_hole_heights": [
+      22.5
+    ],
+    "groove_floor": 28.75,
+    "groove_centre": 32.25,
+    "tangent_x": 2.873981627969279,
+    "tangent_z": 30.25244409287373,
+    "hole_diameter_actual": 6.5
+  },
+  "style_source": "C:\\gh\\oomlout_oobb_version_5\\presentation\\scripts\\render_catalogue.py",
+  "source_sha256": "35939a17ac02e0d6647d30208d98e7d3b30ecbe001518d88b662c2ea8ac34939"
+}

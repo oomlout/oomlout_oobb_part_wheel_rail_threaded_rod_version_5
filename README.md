@@ -21,11 +21,15 @@ The 60 mm example shows an OOBB plate car with four black O-ring tyres and yello
 
 Straight rails come in lengths **1, 3 and 5**: 14, 44 and 74 mm body lengths. Choose a single 14 mm rail, or a paired section at **60 mm (`oobb`)** or **64 mm (`filament_reel`)** groove-centre spacing. Paired sections have one connecting beam at the female end. Lengths 3 and 5 have one and three transverse M6 holes per rail.
 
+**Taller tracks** are available in all nine straight sizes. Their nominal depth is **34.5 mm** (34.75 mm printable), 15 mm above the original. The sole longitudinal M6 passage is at **22.5 mm** from the bottom. Cross-holes at **7.5 mm** cover **every 15 mm position**, including the first and last: 1, 3 or 5 per rail. There are no upper cross-holes or lower longitudinal passage. Standard-height tracks keep their existing hole pattern.
+
+**Solid-topped end stops** have the same standard rail envelope, foot, M6 passage and keys, with the groove filled in to stop the wheel. They are one unit long, in width 1 and width 4 at both 60 and 64 mm spacing. Raise standard rails, corners or stops by 15 mm when joining taller rails so their running grooves, bores and keys line up.
+
 The running groove is **6 mm deep**, with an R3.5 root and 12 mm mouth, for wheels using **6 mm O-ring cord**. The M6 passage centre is 7.5 mm from the bottom; the web above the bore is 3 mm. Shared OOBB print clearance gives a Ø6.5 mm bore and 19.75 mm rail height. Lower corners and added mounting plates use R7 rounds.
 
 Both gauges have an **R90 inner-radius 90° corner**, with either a full 10 × 10 OOBB plate or mounting tabs and internal braces. Tab M6 holes follow the 15 mm grid. Four outside-loading nut pockets start **15 mm behind the join faces**; their 60 mm rod-clearance passages continue beyond the nuts.
 
-All rails share underside female/male keys with 2 mm projection and 0.2 mm print-pocket allowance. The keyed lengths are 16, 46 and 76 mm; mounting-grid positions are unchanged. The straight sections print female/joined end down; corners print track-face-down.
+All rails share female/male keys aligned to the running groove, with 2 mm projection and 0.2 mm print-pocket allowance. Taller rails translate the complete key interface up 15 mm: the tongue starts 16 mm above their bottom and the pocket spans Z=15–18.2 mm. Material below the raised pocket is retained. The keyed lengths are 16, 46 and 76 mm; mounting-grid positions are unchanged. Straight sections print female/joined end down; corners print track-face-down.
 
 The reel is shown on the straight approach. Smooth R90 cornering of a rigid reel, physical fits and load capacity remain to be tested.
 
@@ -35,7 +39,7 @@ Design brief: **Martin McDoozle**. CAD foundations, palette and presentation gui
 
 ## Parts
 
-[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). Thirteen designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
+[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). 25 designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
 
 [![Paired straight rail, length 5](presentation/images/thumbnails/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing.png)](parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/)
 
@@ -52,7 +56,7 @@ Hardware links point to **[oomp_hardware_bolt](https://github.com/oomlout/oomp_h
 
 ## 3D Print
 
-[**Open the printer-project catalogue**](output/main/). All 13 designs have individual `working.3mf` files; the combined catalogue is split into **9-plate** and **4-plate** files. Each plate contains one selectable physical printed piece; print the example quantities above separately.
+[**Open the printer-project catalogue**](output/main/). All 25 designs have individual `working.3mf` files; the combined catalogue has **3 files with 9, 9, 7 plates**. Each plate contains one selectable physical printed piece; print the example quantities above separately.
 
 Bambu Lab P1S · 0.4 mm nozzle · teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. The supplied STL orientation is retained. Every delivered 3MF has passed Bambu Studio slicing. Inspect bridge quality and trial-fit the rod, nut pockets and keys.
 

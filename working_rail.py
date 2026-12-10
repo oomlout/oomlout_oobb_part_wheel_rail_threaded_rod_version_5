@@ -20,6 +20,9 @@ def dimensions(**kwargs):
     beam_width = kwargs.get("beam_width", 14)
     beam_bond = kwargs.get("beam_bond", .25)
     side_holes = kwargs.get("side_holes", True)
+    groove_enabled = kwargs.get("groove_enabled", True)
+    side_hole_layout = kwargs.get("side_hole_layout", "interior")
+    cross_hole_centre_height = kwargs.get("cross_hole_centre_height", hole_centre_height)
     end_keys = kwargs.get("end_keys", True)
     key_width = kwargs.get("key_width", 6)
     key_height = kwargs.get("key_height", 2)
@@ -28,6 +31,7 @@ def dimensions(**kwargs):
     key_anchor = kwargs.get("key_anchor", 2)
     key_print_clearance = kwargs.get("key_print_clearance", .2)
     key_min_web = kwargs.get("key_min_web", 1)
+    key_z_offset = kwargs.get("key_z_offset", 0)
     mode = kwargs.get("mode", "true")
 
     if mode == "3dpr":
@@ -49,17 +53,27 @@ def dimensions(**kwargs):
     rail_centres = [-track_spacing/2,track_spacing/2] if width==4 else [0]
     width_mm = rail_width_mm+(track_spacing if width==4 else 0)
     length_mm = height * pitch - pitch_minus
+    if side_hole_layout not in ("interior","all"):
+        raise ValueError("Cross-hole layout must be interior or all grid positions")
+    if not math.isfinite(cross_hole_centre_height) or cross_hole_centre_height<diameter/2:
+        raise ValueError("Cross holes must fit above the rail bottom")
     floor = hole_centre_height + diameter / 2 + web
     body_height = floor + groove_depth
     key_clearance = key_print_clearance if mode=="3dpr" else 0
     key_socket_top = key_bottom+key_height+key_clearance
+    if not math.isfinite(key_z_offset) or key_z_offset<0:
+        raise ValueError("Key datum offset must be finite and non-negative")
+    key_bottom_height=key_z_offset+key_bottom
+    key_socket_top_height=key_z_offset+key_socket_top
     if end_keys:
         if any(not math.isfinite(value) or value<=0 for value in
                 (key_width,key_height,key_bottom,key_depth,key_anchor,key_min_web)) or key_print_clearance<0:
             raise ValueError("Key dimensions must be positive; clearance must be non-negative")
-        if key_bottom>=corner_radius or (key_width/2)**2+(corner_radius-key_bottom)**2>=corner_radius**2:
+        if key_width+2*key_clearance>=rail_width_mm:
+            raise ValueError("Key must fit inside the rail width")
+        if key_bottom_height<corner_radius and (key_width/2)**2+(corner_radius-key_bottom_height)**2>=corner_radius**2:
             raise ValueError("Key must fit inside the rounded rail foot")
-        if key_socket_top>hole_centre_height-diameter/2-key_min_web:
+        if key_socket_top_height>hole_centre_height-diameter/2-key_min_web:
             raise ValueError("Key socket leaves too little material below the M6 bore")
         if key_depth+key_clearance+key_anchor>=length_mm:
             raise ValueError("Key socket and tongue root overlap on this rail length")
@@ -67,7 +81,7 @@ def dimensions(**kwargs):
         raise ValueError("Groove mouth must fit inside the rail width")
     if not math.isclose(2 * corner_radius, rail_width_mm):
         raise ValueError("This rail uses two R7 lower corners meeting in a semicircular base; corner_radius must equal half the body width")
-    if diameter / 2 >= corner_radius - abs(hole_centre_height - corner_radius):
+    if diameter / 2 >= corner_radius - max(0,corner_radius-hole_centre_height):
         raise ValueError("Rod bore must remain inside the rounded base")
     px = groove_mouth / 2
     pz = groove_depth - groove_radius
@@ -83,8 +97,13 @@ def dimensions(**kwargs):
     result.update(kwargs)
     side_hole_rows=[]
     if side_holes:
-        for index in range(1,int(height)-1):
+        indices=range(int(height)) if side_hole_layout=="all" else range(1,int(height)-1)
+        for index in indices:
             side_hole_rows.append((index-(height-1)/2)*pitch)
+    ddict_cross_holes=[]
+    for row in side_hole_rows:
+        ddict_cross_holes.append({"y":row,"z":cross_hole_centre_height})
+    longitudinal_hole_heights=[hole_centre_height]
     beam_rows=[]
     beam_holes=[]
     if width==4:
@@ -101,11 +120,16 @@ def dimensions(**kwargs):
                   key_socket_width=key_width+2*key_clearance,
                   key_socket_depth=key_depth+key_clearance,key_socket_top=key_socket_top,
                   key_min_web=key_min_web,total_length_mm=length_mm+(key_depth if end_keys else 0),mode=mode,
+                  key_z_offset=key_z_offset,key_bottom_height=key_bottom_height,
+                  key_socket_floor=key_z_offset,key_socket_top_height=key_socket_top_height,
                   rail_width_mm=rail_width_mm,rail_centres=rail_centres,
                   track_spacing=track_spacing if width==4 else None,
                   beam_rows=beam_rows,beam_holes=beam_holes,beam_width=beam_width,
                   beam_depth=beam_depth,beam_bond=beam_bond,
                   side_hole_rows=side_hole_rows,
+                  groove_enabled=groove_enabled,side_hole_layout=side_hole_layout,
+                  cross_hole_centre_height=cross_hole_centre_height,cross_holes=ddict_cross_holes,
+                  longitudinal_hole_heights=longitudinal_hole_heights,
                   groove_floor=floor, groove_centre=floor + groove_radius,
                   tangent_x=tangent_x, tangent_z=floor + groove_radius + tangent_z,
                   hole_diameter_actual=diameter, hole_centre_height=hole_centre_height,
@@ -121,15 +145,16 @@ def outline(**kwargs):
     points = []
     points.append([-half, d["corner_radius"]])
     points.append([-half, d["body_height"]])
-    points.append([-d["groove_mouth"] / 2, d["body_height"]])
-    points.append([-d["tangent_x"], d["tangent_z"]])
-    start = math.atan2(d["tangent_z"] - d["groove_centre"], -d["tangent_x"])
-    finish = math.atan2(d["tangent_z"] - d["groove_centre"], d["tangent_x"])
-    for index in range(1, arc_segments + 1):
-        angle = start + (finish - start) * index / arc_segments
-        points.append([d["groove_radius"] * math.cos(angle),
-                       d["groove_centre"] + d["groove_radius"] * math.sin(angle)])
-    points.append([d["groove_mouth"] / 2, d["body_height"]])
+    if d["groove_enabled"]:
+        points.append([-d["groove_mouth"] / 2, d["body_height"]])
+        points.append([-d["tangent_x"], d["tangent_z"]])
+        start = math.atan2(d["tangent_z"] - d["groove_centre"], -d["tangent_x"])
+        finish = math.atan2(d["tangent_z"] - d["groove_centre"], d["tangent_x"])
+        for index in range(1, arc_segments + 1):
+            angle = start + (finish - start) * index / arc_segments
+            points.append([d["groove_radius"] * math.cos(angle),
+                           d["groove_centre"] + d["groove_radius"] * math.sin(angle)])
+        points.append([d["groove_mouth"] / 2, d["body_height"]])
     points.append([half, d["body_height"]])
     points.append([half, d["corner_radius"]])
     for index in range(1, arc_segments * 2 + 1):

@@ -219,6 +219,14 @@ def get_corner_version_1(thing, **kwargs):
         thing["components"].append(placement)
 
 
+def get_rail_end(thing, **kwargs):
+    """One-unit solid-topped stop with the same foot, bore and keys as the rail."""
+    groove_enabled = kwargs.get("groove_enabled", False)
+    options = copy.deepcopy(kwargs)
+    options["groove_enabled"] = groove_enabled
+    get_rail_length(thing, **options)
+
+
 def get_rail_length(thing, **kwargs):
     """Single rails or a 60/64 mm pair joined only at the end on the bed."""
     modes = kwargs.get("rail_modes", ["true","3dpr"])
@@ -314,55 +322,57 @@ def get_rail_single(thing, **kwargs):
         p3["inclusion"] = mode
         oobb.append_full(local, **p3)
 
-        # Root cylinder and tangent trapezoid form the open running groove.
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "negative"
-        p3["shape"] = "cylinder"
-        p3["r"] = d["groove_radius"]
-        p3["h"] = length + 2 * overcut
-        p3["pos"] = [0, length / 2 + overcut, d["groove_centre"]]
-        p3["rot"] = [90, 0, 0]
-        p3["inclusion"] = mode
-        oobb.append_full(local, **p3)
+        if d["groove_enabled"]:
+            # Root cylinder and tangent trapezoid form the open running groove.
+            p3 = copy.deepcopy(kwargs)
+            p3["type"] = "negative"
+            p3["shape"] = "cylinder"
+            p3["r"] = d["groove_radius"]
+            p3["h"] = length + 2 * overcut
+            p3["pos"] = [0, length / 2 + overcut, d["groove_centre"]]
+            p3["rot"] = [90, 0, 0]
+            p3["inclusion"] = mode
+            oobb.append_full(local, **p3)
 
-        top_z = d["body_height"] + overcut
-        top_x = d["groove_mouth"] / 2 + overcut * (
-            d["groove_mouth"] / 2 - d["tangent_x"]
-        ) / (d["body_height"] - d["tangent_z"])
-        points = []
-        points.append([-d["tangent_x"], d["tangent_z"]])
-        points.append([d["tangent_x"], d["tangent_z"]])
-        points.append([top_x, top_z])
-        points.append([-top_x, top_z])
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "negative"
-        p3["shape"] = "polygon"
-        p3["points"] = points
-        p3["height"] = length + 2 * overcut  # Polygon uses height, not the taxonomy height.
-        p3["pos"] = [0, length / 2 + overcut, 0]
-        p3["rot"] = [90, 0, 0]
-        p3["inclusion"] = mode
-        oobb.append_full(local, **p3)
+            top_z = d["body_height"] + overcut
+            top_x = d["groove_mouth"] / 2 + overcut * (
+                d["groove_mouth"] / 2 - d["tangent_x"]
+            ) / (d["body_height"] - d["tangent_z"])
+            points = []
+            points.append([-d["tangent_x"], d["tangent_z"]])
+            points.append([d["tangent_x"], d["tangent_z"]])
+            points.append([top_x, top_z])
+            points.append([-top_x, top_z])
+            p3 = copy.deepcopy(kwargs)
+            p3["type"] = "negative"
+            p3["shape"] = "polygon"
+            p3["points"] = points
+            p3["height"] = length + 2 * overcut  # Polygon uses height, not the taxonomy height.
+            p3["pos"] = [0, length / 2 + overcut, 0]
+            p3["rot"] = [90, 0, 0]
+            p3["inclusion"] = mode
+            oobb.append_full(local, **p3)
 
-        # Plain through bore for M6 threaded rod; allowances come from OOBB.
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "negative"
-        p3["shape"] = "cylinder"
-        p3["r"] = d["hole_diameter_actual"] / 2
-        p3["h"] = length + 2 * overcut
-        p3["pos"] = [0, length / 2 + overcut, d["hole_centre_height"]]
-        p3["rot"] = [90, 0, 0]
-        p3["inclusion"] = mode
-        oobb.append_full(local, **p3)
+        for hole_z in d["longitudinal_hole_heights"]:
+            # Plain through bore for M6 threaded rod; allowances come from OOBB.
+            p3 = copy.deepcopy(kwargs)
+            p3["type"] = "negative"
+            p3["shape"] = "cylinder"
+            p3["r"] = d["hole_diameter_actual"] / 2
+            p3["h"] = length + 2 * overcut
+            p3["pos"] = [0, length / 2 + overcut, hole_z]
+            p3["rot"] = [90, 0, 0]
+            p3["inclusion"] = mode
+            oobb.append_full(local, **p3)
 
-        # Skip the first and last 15 mm rows: 3 long has one, 5 long three.
-        for row in d["side_hole_rows"]:
+        # Explicit row coordinates distinguish the lower and upper hole levels.
+        for cross_hole in d["cross_holes"]:
             p3=copy.deepcopy(kwargs)
             p3["type"]="negative"
             p3["shape"]="cylinder"
             p3["r"]=oobb.gv("hole_radius_m6",mode)
             p3["h"]=d["rail_width_mm"]+2*overcut
-            p3["pos"]=[-half_width-overcut,row,d["hole_centre_height"]]
+            p3["pos"]=[-half_width-overcut,cross_hole["y"],cross_hole["z"]]
             p3["rot"]=[0,90,0]
             p3["inclusion"]=mode
             oobb.append_full(local,**p3)

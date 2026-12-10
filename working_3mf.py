@@ -29,9 +29,11 @@ def main(**kwargs):
         if mesh.body_count != 1:
             raise ValueError(f"Map the separate physical pieces and quantities for {part_id} in working_3mf.py")
         details=yaml.safe_load((ROOT / "parts" / part_id / "working.yaml").read_text(encoding="utf-8"))["oobb_details"]
-        if details["oobb_type"]=="rail_length":
+        if details["oobb_type"] in ("rail_length","rail_end"):
             gauge=f" - {details['track_spacing']} mm" if details['width']==4 else ""
-            name=f"Straight {details['width']} x {details['height']}{gauge}"
+            family="End stop" if details['oobb_type']=='rail_end' else "Straight"
+            depth=f" - {details['depth']:g} mm deep" if details.get('side_hole_layout')=='all' else ""
+            name=f"{family} {details['width']} x {details['height']}{gauge}{depth}"
             note="Female/joined end down; male keys at the top. One connected printed piece."
         else:
             name=f"R90 corner {details['track_spacing']} mm - {details['mount_style'].replace('_',' ')}"
@@ -49,7 +51,16 @@ def main(**kwargs):
         template=rail_template(), full_catalogue=not kwargs["filter"],
     )
     if kwargs["slice_profiles"]:
-        slice_print_projects(indexes)
+        # Reuse matching proofs for unchanged projects; every new or changed
+        # project is still sliced before delivery.
+        pending=[]
+        for index in indexes:
+            data=yaml.safe_load(index.read_text(encoding='utf-8'))
+            proofs={item['file']:item for item in data.get('slice_validation',[])}
+            if any(proofs.get(volume['file'],{}).get('sha256')!=volume['sha256'] for volume in data['files']):
+                pending.append(index)
+        if pending:
+            slice_print_projects(pending)
     if update_readmes:
         update_print_links(ROOT, indexes)
     return indexes

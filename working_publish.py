@@ -23,7 +23,7 @@ def rail_parts(**kwargs):
     ddict_parts = []
     for path in sorted((project / "parts").glob("*/working.yaml")):
         part = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if part.get("oobb_details", {}).get("oobb_type") == "rail_length":
+        if part.get("oobb_details", {}).get("oobb_type") in ("rail_length","rail_end"):
             ddict_parts.append({"folder": path.parent, "part": part})
     return ddict_parts
 
@@ -38,12 +38,13 @@ def write_sections(**kwargs):
             options["mode"] = mode
             d = dimensions(**options)
             points = outline(**options)
+            drawing_scale=min(scale,420/d["body_height"])
             def x(value):
-                return 360 + value * scale
+                return 360 + value * drawing_scale
             def y(value):
-                return 550 - value * scale
+                return 550 - value * drawing_scale
             path = "M" + " L".join(f"{x(a):.4f},{y(b):.4f}" for a, b in points) + " Z"
-            h = d["hole_diameter_actual"] * scale / 2
+            h = d["hole_diameter_actual"] * drawing_scale / 2
             cx, cy = x(0), y(d["hole_centre_height"])
             path += f" M{cx+h},{cy} A{h},{h} 0 1 0 {cx-h},{cy} A{h},{h} 0 1 0 {cx+h},{cy} Z"
             text = f'''<svg xmlns="http://www.w3.org/2000/svg" width="920" height="680" viewBox="0 0 920 680">
@@ -67,6 +68,12 @@ def write_sections(**kwargs):
             text = text.replace("3 mm web above bore", f"{d['web']:g} mm web above bore")
             text = text.replace("Hole centre 7.5 mm from base", f"Hole centre {d['hole_centre_height']:g} mm from base")
             text = text.replace("R7 lower corners", f"R{d['corner_radius']:g} lower corners")
+            if not d["groove_enabled"]:
+                text=text.replace(f"{d['groove_depth']:g} mm groove depth","Solid top: no running groove")
+                text=text.replace(f"R{d['groove_radius']:g} groove; {d['groove_mouth']:g} mm mouth","Same outer profile as the track")
+            if d["side_hole_rows"]:
+                text=text.replace('Assembled section of one rail, away from a transverse hole. See rail_plan.svg for layout.',
+                    f"Cross holes: {len(d['side_hole_rows'])} per rail at Z={d['cross_hole_centre_height']:g} mm. See rail_plan.svg.")
             (folder / f"section_{mode}.svg").write_text(text, encoding="utf-8")
         write_plan(folder,**details)
         from working_end_key import write_drawing
@@ -87,7 +94,8 @@ def write_plan(folder,**kwargs):
         svg+=f'<rect x="{x(-span/2)}" y="{y(row+d["beam_width"]/2)}" width="{span*scale}" height="{d["beam_width"]*scale}" fill="#00B1B7"/>'
     for centre in d["rail_centres"]:
         svg+=f'<rect x="{x(centre-7)}" y="{y(d["length_mm"]/2)}" width="{14*scale}" height="{d["length_mm"]*scale}" fill="#00B1B7"/>'
-        svg+=f'<rect x="{x(centre-6)}" y="{y(d["length_mm"]/2)}" width="{12*scale}" height="{d["length_mm"]*scale}" fill="#f6f4ef"/>'
+        if d["groove_enabled"]:
+            svg+=f'<rect x="{x(centre-6)}" y="{y(d["length_mm"]/2)}" width="{12*scale}" height="{d["length_mm"]*scale}" fill="#f6f4ef"/>'
         svg+=f'<path d="M{x(centre)},{y(-d["length_mm"]/2)} V{y(d["length_mm"]/2)}" stroke="#914e7d" stroke-dasharray="5 4" fill="none"/>'
         for row in d["side_hole_rows"]:
             svg+=f'<path d="M{x(centre-7)},{y(row)} H{x(centre+7)}" stroke="#914e7d" stroke-width="{6*scale}" stroke-dasharray="4 3" opacity=".5"/>'
@@ -100,8 +108,11 @@ def write_plan(folder,**kwargs):
     notes.append(f"Length {d['length_mm']:g} mm; overall width {d['width_mm']:g} mm")
     notes.append("15 mm OOBB grid; purple = hidden bores")
     notes.append(f"{len(d['side_hole_rows'])} transverse M6 holes per rail")
-    notes.append("Side holes intersect the front-to-back bore")
-    notes.append("First and last grid rows have no side holes")
+    notes.append(f"Cross-hole centre height {d['cross_hole_centre_height']:g} mm")
+    notes.append(f"Longitudinal bore height {d['hole_centre_height']:g} mm")
+    notes.append("All grid positions drilled" if d['side_hole_layout']=='all' else "First and last grid rows have no side holes")
+    if not d['groove_enabled']:
+        notes.append("Solid-topped end stop; no running groove")
     if len(d["rail_centres"])==2:
         notes.append(f"Groove centres {d['track_spacing']:g} mm apart")
         notes.append(f"{len(d['beam_rows'])} lip-level beams; {d['beam_depth']:g} mm thick")
@@ -177,11 +188,11 @@ def verify_mesh(path, **kwargs):
         for circle,row in zip(circles,d["side_hole_rows"]):
             ymin,zmin,ymax,zmax=circle.bounds
             if not np.allclose([(ymin+ymax)/2,(zmin+zmax)/2,ymax-ymin,zmax-zmin],
-                    [row,d["hole_centre_height"],2*radius,2*radius],atol=tolerance,rtol=0):
+                    [row,d["cross_hole_centre_height"],2*radius,2*radius],atol=tolerance,rtol=0):
                 raise ValueError(f"Incorrect side-hole centres or diameter: {path}")
     upper=expected_section.area*d["length_mm"]*len(d["rail_centres"])
     if d["end_keys"]:
-        removed=expected_section.intersection(box(-d["key_socket_width"]/2,-1,d["key_socket_width"]/2,d["key_socket_top"])).area*d["key_socket_depth"]
+        removed=expected_section.intersection(box(-d["key_socket_width"]/2,d['key_socket_floor'],d["key_socket_width"]/2,d["key_socket_top_height"])).area*d["key_socket_depth"]
         added=d["key_width"]*d["key_height"]*d["key_depth"]/2
         upper+=(added-removed)*len(d["rail_centres"])
     if paired:
@@ -198,12 +209,16 @@ def verify_mesh(path, **kwargs):
             from working_end_key import mating_samples
             low=-d["length_mm"]/2
             high=d["length_mm"]/2
-            key_z=d["key_bottom"]+d["key_height"]/4
+            key_z=d["key_bottom_height"]+d["key_height"]/4
             probe("female_key_socket",[centre,low+d["key_depth"]/2,key_z],False)
             probe("key_socket_closed_rear",[centre,low+d["key_socket_depth"]+.4,key_z],True)
-            probe("key_socket_retained_roof",[centre,low+d["key_depth"]/2,d["key_socket_top"]+.4],True)
+            probe("key_socket_retained_roof",[centre,low+d["key_depth"]/2,d["key_socket_top_height"]+.4],True)
             probe("projecting_key",[centre,high+d["key_depth"]/2,key_z],True)
-            probe("key_exposed_above",[centre,high+d["key_depth"]/2,d["key_bottom"]+d["key_height"]+.3],False)
+            probe("key_exposed_above",[centre,high+d["key_depth"]/2,d["key_bottom_height"]+d["key_height"]+.3],False)
+            if d['key_z_offset']:
+                probe('key_socket_retained_floor',[centre,low+d['key_depth']/2,d['key_socket_floor']-.3],True)
+                probe('no_old_lower_female_key',[centre,low+d['key_depth']/2,d['key_bottom']],True)
+                probe('no_old_lower_male_key',[centre,high+d['key_depth']/2,d['key_bottom']],False)
             probe("no_reversed_female_key",[centre,low-d["key_depth"]/2,key_z],False)
             for x,along,z in mating_samples(d):
                 probe("mating_tongue_material",[centre+x,high+along,z],True)
@@ -211,13 +226,18 @@ def verify_mesh(path, **kwargs):
         for y in np.linspace(-d["length_mm"]/2+.5,d["length_mm"]/2-.5,11):
             probe("longitudinal_bore",[centre,y,d["hole_centre_height"]],False)
             probe("groove_floor",[centre,y,d["groove_floor"]-.25],True)
-            probe("open_groove",[centre,y,d["groove_floor"]+.25],False)
+            probe("open_groove" if d["groove_enabled"] else "solid_stop_top",[centre,y,d["groove_floor"]+.25],not d["groove_enabled"])
         for row in d["side_hole_rows"]:
             for dx in (-6,-4,0,4,6):
-                probe("intersecting_side_bore",[centre+dx,row,d["hole_centre_height"]],False)
-            probe("side_bore_retained_crown",[centre+5,row,d["hole_centre_height"]+radius+.5],True)
-        for row in (-(kwargs.get("height",1)-1)*15/2,(kwargs.get("height",1)-1)*15/2):
-            probe("skipped_end_side_row",[centre+5,row,d["hole_centre_height"]],True)
+                probe("transverse_bore",[centre+dx,row,d["cross_hole_centre_height"]],False)
+            probe("side_bore_retained_crown",[centre+5,row,d["cross_hole_centre_height"]+radius+.5],True)
+            if d['cross_hole_centre_height']!=d['hole_centre_height']:
+                probe("no_upper_cross_hole",[centre+5,row,d['hole_centre_height']],True)
+        if d['side_hole_layout']=='interior':
+            for row in (-(kwargs.get("height",1)-1)*15/2,(kwargs.get("height",1)-1)*15/2):
+                probe("skipped_end_side_row",[centre+5,row,d["cross_hole_centre_height"]],True)
+        elif d['cross_hole_centre_height']!=d['hole_centre_height']:
+            probe('no_lower_longitudinal_bore',[centre,sample_y,d['cross_hole_centre_height']],True)
     for x,y in d["beam_holes"]:
         probe("beam_m6_grid_hole",[x,y,d["body_height"]-d["beam_depth"]/2],False)
     for row in d["beam_rows"]:
@@ -236,7 +256,10 @@ def verify_mesh(path, **kwargs):
             "web_mm":d["web"],"groove_depth_mm":d["groove_depth"],"volume_mm3":float(mesh.volume),
             "rail_centres_x_mm":d["rail_centres"],"track_spacing_mm":d["track_spacing"],
             "side_hole_rows_y_mm":d["side_hole_rows"],"side_holes_per_rail":len(d["side_hole_rows"]),
+            "cross_hole_centre_height_mm":d['cross_hole_centre_height'],
+            "groove_enabled":d['groove_enabled'],
             "key_projection_mm":d["key_depth"] if d["end_keys"] else 0,
+            "key_z_offset_mm":d['key_z_offset'],"key_tongue_bottom_mm":d['key_bottom_height'],
             "geometry_probes_passed":len(ddict_probes)}
 
 
@@ -254,7 +277,65 @@ def verify_all(**kwargs):
     report = PROJECT / "build/rail_validation.json"
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text(json.dumps(ddict_results, indent=2), encoding="utf-8")
+    verify_mixed_height_joins(**kwargs)
     return ddict_results
+
+
+def verify_mixed_height_joins(**kwargs):
+    """Probe both actual-STL mating directions with running grooves level."""
+    from working_end_key import mating_samples
+    project=Path(kwargs.get('project',PROJECT))
+    ddict_results=[]
+    entries=rail_parts(**kwargs)
+    standard={}
+    for entry in entries:
+        details=entry['part']['oobb_details']
+        if details['oobb_type']=='rail_length' and details.get('key_z_offset',0)==0:
+            standard[(details['width'],details.get('track_spacing'),details['height'])]=entry
+    for tall in entries:
+        td=tall['part']['oobb_details']
+        if td['oobb_type']!='rail_length' or td.get('side_hole_layout')!='all': continue
+        base=standard[(td['width'],td.get('track_spacing'),td['height'])]
+        for mode in ('true','3dpr'):
+            sd=dimensions(**{**base['part']['oobb_details'],'mode':mode})
+            d=dimensions(**{**td,'mode':mode})
+            lift=d['groove_floor']-sd['groove_floor']
+            if not math.isclose(sd['hole_centre_height']+lift,d['hole_centre_height']):
+                raise ValueError('Mixed-height rail bores do not align')
+            meshes=[]
+            for entry,profile in ((base,sd),(tall,d)):
+                mesh=trimesh.load_mesh(entry['folder']/f'{mode}.stl')
+                if mode=='3dpr':
+                    placement=trimesh.transformations.rotation_matrix(math.pi/2,[1,0,0])
+                    placement[2,3]=profile['length_mm']/2
+                    mesh.apply_transform(np.linalg.inv(placement))
+                meshes.append(mesh)
+            for male_index in (0,1):
+                profiles=(sd,d)
+                lifts=(lift,0)
+                female_index=1-male_index
+                male=profiles[male_index]
+                female=profiles[female_index]
+                male_points=[]
+                female_points=[]
+                for centre in male['rail_centres']:
+                    for x,along,z in mating_samples(male):
+                        male_points.append([centre+x,male['length_mm']/2+along,z])
+                        female_points.append([centre+x,-female['length_mm']/2+along,z+lifts[male_index]-lifts[female_index]])
+                if not meshes[male_index].contains(np.array(male_points)).all():
+                    raise ValueError('Missing male key in mixed-height join')
+                if meshes[female_index].contains(np.array(female_points)).any():
+                    raise ValueError('Key collision in mixed-height join')
+                ddict_results.append({'standard_id':base['part']['id'],'taller_id':tall['part']['id'],
+                    'mode':mode,'male':'standard' if male_index==0 else 'taller',
+                    'standard_lift_mm':lift,'tongue_samples':len(male_points),
+                    'grooves_and_bores_aligned':True,'tongue_present':True,'socket_clear':True})
+    report={'status':'PASS','joins_checked':len(ddict_results),'checks':ddict_results,
+        'scope':'Exported mesh probes; physical fit remains untested.'}
+    path=project/'build/key_alignment_validation.json'
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(json.dumps(report,indent=2),encoding='utf-8')
+    return report
 
 
 def main(**kwargs):
@@ -292,7 +373,9 @@ def main(**kwargs):
         printed = dimensions(**print_options)
         paired=len(true["rail_centres"])==2
         gauge_label=f" — {true['track_spacing']:g} mm {details.get('track_family','oobb')}" if paired else ""
-        label=f"Rail length — {details['width']} × {details['height']} OOBB{gauge_label}"
+        family_label="End stop" if details['oobb_type']=='rail_end' else "Rail length"
+        depth_label=f" — {true['body_height']:g} mm depth" if true['hole_centre_height']>7.5 else ""
+        label=f"{family_label} — {details['width']} × {details['height']} OOBB{gauge_label}{depth_label}"
         arrangement=f"Two straight rails at {true['track_spacing']:g} mm groove-centre spacing, {true['width_mm']:g} mm overall width" if paired else f"One straight rail, {true['width_mm']:g} mm wide"
         print_orientation="Joined end on bed; rails along Z" if paired else "One end on bed; rail along Z"
         print_instruction="Print the supplied STL upright on the joined end. Both rails and the single end joiner start on Z=0; no upper joining beam is present. Its longitudinal bores and grooves run vertically in the print file." if paired else "Print the supplied STL upright on its flat end. Its longitudinal bore and groove run vertically in the print file."

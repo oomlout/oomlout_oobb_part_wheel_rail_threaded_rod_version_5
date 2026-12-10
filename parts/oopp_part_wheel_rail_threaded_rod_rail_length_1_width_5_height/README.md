@@ -17,9 +17,10 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](.)/ · [Taxonomy
 | Groove / bore | 6 mm deep · R3.5 root · 12 mm mouth / Ø6.5 mm print clearance |
 | Rail height / bore axis | 19.75 mm / 7.5 mm from bottom |
 | Keys | Female at start, male at finish · 2 mm projection · 0.2 mm pocket clearance |
+| Key position | Tongue bottom Z=1 mm · pocket Z=0 to 3.2 mm · aligned to running groove |
 | Body / keyed length | 74 mm / 76 mm |
 | Width / track spacing | 14 mm / single rail |
-| Side M6 holes per rail | 3 · Y = [-15.0, 0.0, 15.0] mm · cross the longitudinal bore |
+| Side M6 holes per rail | 3 · Y = [-15.0, 0.0, 15.0] mm · Z = 7.5 mm · intersect the longitudinal bore |
 | Connecting beam | None |
 
 [Mounting and joins SVG](rail_plan.svg). Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and 19.5 mm rail height. Groove depth is configurable in populate.
@@ -28,6 +29,7 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](.)/ · [Taxonomy
 <summary>All original part metadata (YAML)</summary>
 
 ```yaml
+adopt_completed_render: true
 bip_39_2_word_array:
 - source
 - seed
@@ -82,6 +84,7 @@ key_interface: underside_female_start_male_finish
 key_print_clearance: 0.2
 key_width: 6
 kwargs:
+  adopt_completed_render: true
   corner_radius: 7
   depth: 19.5
   end_keys: true
@@ -111,6 +114,7 @@ kwargs:
   overwrite: true
   print_orientation: end_on_bed
   side_holes: true
+  slice_profiles: true
   taxonomy_1: oopp
   taxonomy_2: part
   taxonomy_3: wheel
@@ -281,6 +285,7 @@ project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 taxonomy_1: oopp
 taxonomy_10: ''
 taxonomy_11: ''

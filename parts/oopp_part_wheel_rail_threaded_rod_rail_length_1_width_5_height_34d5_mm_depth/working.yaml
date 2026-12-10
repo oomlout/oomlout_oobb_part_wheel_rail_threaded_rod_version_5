@@ -1,0 +1,433 @@
+adopt_completed_render: true
+bip_39_2_word_array:
+- satoshi
+- peace
+bip_39_2_word_no_space: satoshipeace
+bip_39_2_word_space: satoshi peace
+bip_39_2_word_underscore: satoshi_peace
+bip_39_3_word_array:
+- satoshi
+- peace
+- club
+bip_39_3_word_no_space: satoshipeaceclub
+bip_39_3_word_space: satoshi peace club
+bip_39_3_word_underscore: satoshi_peace_club
+bip_39_full_array:
+- satoshi
+- peace
+- club
+- under
+- inflict
+- veteran
+- target
+- mix
+- beauty
+- rose
+- among
+- ketchup
+bip_39_full_no_space: satoshipeaceclubunderinflictveterantargetmixbeautyroseamongketchup
+bip_39_full_space: satoshi peace club under inflict veteran target mix beauty rose
+  among ketchup
+bip_39_full_underscore: satoshi_peace_club_under_inflict_veteran_target_mix_beauty_rose_among_ketchup
+corner_radius: 7
+cross_hole_centre_height: 7.5
+depth: 34.5
+directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+end_keys: true
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+height: 5
+hole_centre_height: 22.5
+hole_diameter: 6
+hole_diameter_print: null
+id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+id_no_class: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+id_no_size: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+id_no_type: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+id_oobb: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+key_alignment_datum: running_groove_and_longitudinal_bore
+key_anchor: 2
+key_bottom: 1
+key_depth: 2
+key_height: 2
+key_interface: underside_female_start_male_finish
+key_print_clearance: 0.2
+key_width: 6
+key_z_offset: 15
+kwargs:
+  adopt_completed_render: true
+  corner_radius: 7
+  cross_hole_centre_height: 7.5
+  depth: 34.5
+  end_keys: true
+  filter: ''
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  height: 5
+  hole_centre_height: 22.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_alignment_datum: running_groove_and_longitudinal_bore
+  key_anchor: 2
+  key_bottom: 1
+  key_depth: 2
+  key_height: 2
+  key_interface: underside_female_start_male_finish
+  key_print_clearance: 0.2
+  key_width: 6
+  key_z_offset: 15
+  modes:
+  - 'true'
+  - 3dpr
+  native_export_status: disabled_keyed_foot_boolean_failure
+  navigation: true
+  oobb_name: rail_length
+  oomp_mode: project
+  oomp_run: true
+  overwrite: true
+  print_orientation: end_on_bed
+  side_hole_layout: all
+  side_holes: true
+  slice_profiles: true
+  taxonomy_1: oopp
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_length
+  taxonomy_7: 1_width
+  taxonomy_8: 5_height
+  taxonomy_9: 34d5_mm_depth
+  typ: all
+  web: 3
+  width: 1
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+md5: bf7438b0f66737e6777c7013b7801fbc
+md5_10: bf7438b0f6
+md5_10_upper: BF7438B0F6
+md5_5: bf743
+md5_5_upper: BF743
+md5_6: bf7438
+md5_6_alpha: 7gxfc
+md5_6_alpha_upper: 7GXFC
+md5_6_upper: BF7438
+name: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height 34D5 Mm Depth
+name_no_class: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height 34D5
+  Mm Depth
+name_no_size: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height 34D5
+  Mm Depth
+name_no_type: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height 34D5
+  Mm Depth
+name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height 34D5 Mm
+  Depth
+name_space: oopp part wheel rail threaded rod rail length 1 width 5 height 34d5 mm
+  depth
+name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 1 WIDTH 5 HEIGHT 34D5 MM
+  DEPTH
+native_export_status: disabled_keyed_foot_boolean_failure
+oobb_details:
+  corner_radius: 7
+  cross_hole_centre_height: 7.5
+  depth: 34.5
+  end_keys: true
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  height: 5
+  hole_centre_height: 22.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_alignment_datum: running_groove_and_longitudinal_bore
+  key_anchor: 2
+  key_bottom: 1
+  key_depth: 2
+  key_height: 2
+  key_interface: underside_female_start_male_finish
+  key_print_clearance: 0.2
+  key_width: 6
+  key_z_offset: 15
+  native_export_status: disabled_keyed_foot_boolean_failure
+  oobb_name: rail_length
+  oobb_type: rail_length
+  print_orientation: end_on_bed
+  run_scad: true
+  run_solidcraft: false
+  side_hole_layout: all
+  side_holes: true
+  taxonomy_1: oopp
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_length
+  taxonomy_7: 1_width
+  taxonomy_8: 5_height
+  taxonomy_9: 34d5_mm_depth
+  web: 3
+  width: 1
+oobb_name: rail_length
+oobb_type: rail_length
+oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      corner_radius: 7
+      cross_hole_centre_height: 7.5
+      depth: 34.5
+      directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+      end_keys: true
+      groove_depth: 6
+      groove_mouth: 12
+      groove_radius: 3.5
+      height: 5
+      hole_centre_height: 22.5
+      hole_diameter: 6
+      hole_diameter_print: null
+      key_alignment_datum: running_groove_and_longitudinal_bore
+      key_anchor: 2
+      key_bottom: 1
+      key_depth: 2
+      key_height: 2
+      key_interface: underside_female_start_male_finish
+      key_print_clearance: 0.2
+      key_width: 6
+      key_z_offset: 15
+      name: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+      name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 5 Height
+        34D5 Mm Depth
+      name_space: oopp part wheel rail threaded rod rail length 1 width 5 height 34d5
+        mm depth
+      name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 1 WIDTH 5 HEIGHT 34D5
+        MM DEPTH
+      native_export_status: disabled_keyed_foot_boolean_failure
+      oobb_details:
+        corner_radius: 7
+        cross_hole_centre_height: 7.5
+        depth: 34.5
+        end_keys: true
+        groove_depth: 6
+        groove_mouth: 12
+        groove_radius: 3.5
+        height: 5
+        hole_centre_height: 22.5
+        hole_diameter: 6
+        hole_diameter_print: null
+        key_alignment_datum: running_groove_and_longitudinal_bore
+        key_anchor: 2
+        key_bottom: 1
+        key_depth: 2
+        key_height: 2
+        key_interface: underside_female_start_male_finish
+        key_print_clearance: 0.2
+        key_width: 6
+        key_z_offset: 15
+        native_export_status: disabled_keyed_foot_boolean_failure
+        oobb_name: rail_length
+        oobb_type: rail_length
+        print_orientation: end_on_bed
+        run_scad: true
+        run_solidcraft: false
+        side_hole_layout: all
+        side_holes: true
+        taxonomy_1: oopp
+        taxonomy_2: part
+        taxonomy_3: wheel
+        taxonomy_4: rail
+        taxonomy_5: threaded_rod
+        taxonomy_6: rail_length
+        taxonomy_7: 1_width
+        taxonomy_8: 5_height
+        taxonomy_9: 34d5_mm_depth
+        web: 3
+        width: 1
+      oobb_name: rail_length
+      oobb_type: rail_length
+      print_orientation: end_on_bed
+      run_scad: true
+      run_solidcraft: false
+      side_hole_layout: all
+      side_holes: true
+      taxonomy_1: oopp
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: wheel
+      taxonomy_4: rail
+      taxonomy_5: threaded_rod
+      taxonomy_6: rail_length
+      taxonomy_7: 1_width
+      taxonomy_8: 5_height
+      taxonomy_9: 34d5_mm_depth
+      url_chat: ''
+      web: 3
+      width: 1
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+print_orientation: end_on_bed
+project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
+run_scad: true
+run_solidcraft: false
+side_hole_layout: all
+side_holes: true
+slice_profiles: true
+taxonomy_1: oopp
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oopp
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oop
+taxonomy_1_length_4: oopp
+taxonomy_1_length_5: oopp
+taxonomy_1_upper: OOPP
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOP
+taxonomy_1_upper_length_4: OOPP
+taxonomy_1_upper_length_5: OOPP
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: wheel
+taxonomy_3_capital: Wheel
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wh
+taxonomy_3_length_3: whe
+taxonomy_3_length_4: whee
+taxonomy_3_length_5: wheel
+taxonomy_3_upper: WHEEL
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WH
+taxonomy_3_upper_length_3: WHE
+taxonomy_3_upper_length_4: WHEE
+taxonomy_3_upper_length_5: WHEEL
+taxonomy_4: rail
+taxonomy_4_capital: Rail
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: ra
+taxonomy_4_length_3: rai
+taxonomy_4_length_4: rail
+taxonomy_4_length_5: rail
+taxonomy_4_upper: RAIL
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RA
+taxonomy_4_upper_length_3: RAI
+taxonomy_4_upper_length_4: RAIL
+taxonomy_4_upper_length_5: RAIL
+taxonomy_5: threaded_rod
+taxonomy_5_capital: Threaded Rod
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: thr
+taxonomy_5_length_4: thre
+taxonomy_5_length_5: threa
+taxonomy_5_upper: THREADED_ROD
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THR
+taxonomy_5_upper_length_4: THRE
+taxonomy_5_upper_length_5: THREA
+taxonomy_6: rail_length
+taxonomy_6_capital: Rail Length
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ra
+taxonomy_6_length_3: rai
+taxonomy_6_length_4: rail
+taxonomy_6_length_5: rail_
+taxonomy_6_upper: RAIL_LENGTH
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RA
+taxonomy_6_upper_length_3: RAI
+taxonomy_6_upper_length_4: RAIL
+taxonomy_6_upper_length_5: RAIL_
+taxonomy_7: 1_width
+taxonomy_7_capital: 1 Width
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '1_'
+taxonomy_7_length_3: 1_w
+taxonomy_7_length_4: 1_wi
+taxonomy_7_length_5: 1_wid
+taxonomy_7_upper: 1_WIDTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '1_'
+taxonomy_7_upper_length_3: 1_W
+taxonomy_7_upper_length_4: 1_WI
+taxonomy_7_upper_length_5: 1_WID
+taxonomy_8: 5_height
+taxonomy_8_capital: 5 Height
+taxonomy_8_first_letter: '5'
+taxonomy_8_first_letter_upper: '5'
+taxonomy_8_length_1: '5'
+taxonomy_8_length_2: '5_'
+taxonomy_8_length_3: 5_h
+taxonomy_8_length_4: 5_he
+taxonomy_8_length_5: 5_hei
+taxonomy_8_upper: 5_HEIGHT
+taxonomy_8_upper_length_1: '5'
+taxonomy_8_upper_length_2: '5_'
+taxonomy_8_upper_length_3: 5_H
+taxonomy_8_upper_length_4: 5_HE
+taxonomy_8_upper_length_5: 5_HEI
+taxonomy_9: 34d5_mm_depth
+taxonomy_9_capital: 34D5 mm Depth
+taxonomy_9_first_letter: '3'
+taxonomy_9_first_letter_upper: '3'
+taxonomy_9_length_1: '3'
+taxonomy_9_length_2: '34'
+taxonomy_9_length_3: 34d
+taxonomy_9_length_4: 34d5
+taxonomy_9_length_5: 34d5_
+taxonomy_9_upper: 34D5_MM_DEPTH
+taxonomy_9_upper_length_1: '3'
+taxonomy_9_upper_length_2: '34'
+taxonomy_9_upper_length_3: 34D
+taxonomy_9_upper_length_4: 34D5
+taxonomy_9_upper_length_5: 34D5_
+url_chat: ''
+web: 3
+width: 1

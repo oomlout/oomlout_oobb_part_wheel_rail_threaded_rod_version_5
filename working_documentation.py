@@ -52,8 +52,10 @@ def collect(**kwargs):
         if corner:
             label=f"R90 corner · {details['track_spacing']} mm · {details['mount_style'].replace('_',' ')}"
         else:
-            label=f"Straight rail · {details['width']} × {details['height']}"
+            family='End stop' if details['oobb_type']=='rail_end' else 'Straight rail'
+            label=f"{family} · {details['width']} × {details['height']}"
             if details['width']==4: label+=f" · {details['track_spacing']} mm"
+            if d['hole_centre_height']>7.5: label+=f" · {d['body_height']:g} mm depth"
         ddict_records.append({'id':part_id,'label':label,'part':part,'corner':corner,'dimensions':d,
             'navigation':leaf_path(part).as_posix(),
             'stl_sha256':hashlib.sha256((folder/'3dpr.stl').read_bytes()).hexdigest()})
@@ -71,9 +73,12 @@ def part_readme(record,folder):
     thumb=ROOT/'presentation/images/thumbnails'/f"{record['id']}.png"
     rows=[]
     rows.append(('Full OOMP ID',f"`{record['id']}`"))
-    rows.append(('Groove / bore','6 mm deep · R3.5 root · 12 mm mouth / Ø6.5 mm print clearance'))
-    rows.append(('Rail height / bore axis','19.75 mm / 7.5 mm from bottom'))
+    groove=(f"{d['groove_depth']:g} mm deep · R{d['groove_radius']:g} root · {d['groove_mouth']:g} mm mouth" if d.get('groove_enabled',True) else 'Solid flat top; no running groove')
+    rows.append(('Groove / bore',groove+f" / Ø{d['hole_diameter_actual']:g} mm print clearance"))
+    rows.append(('Rail height / bore axis',f"{d['body_height']:g} mm / {d['hole_centre_height']:g} mm from bottom"))
     rows.append(('Keys','Female at start, male at finish · 2 mm projection · 0.2 mm pocket clearance'))
+    if not record['corner']:
+        rows.append(('Key position',f"Tongue bottom Z={d['key_bottom_height']:g} mm · pocket Z={d['key_socket_floor']:g} to {d['key_socket_top_height']:g} mm · aligned to running groove"))
     if record['corner']:
         rows.append(('Groove spacing / radii',f"{d['track_spacing']:g} mm / R90 inner, R{d['radius_outer']:g} outer"))
         rows.append(('Mounting',details['mount_style'].replace('_',' ')+' · R7 added plates · 15 mm M6 grid'))
@@ -84,11 +89,16 @@ def part_readme(record,folder):
     else:
         rows.append(('Body / keyed length',f"{d['length_mm']:g} mm / {d['total_length_mm']:g} mm"))
         rows.append(('Width / track spacing',f"{d['width_mm']:g} mm / "+(f"{d['track_spacing']:g} mm between groove centres" if details['width']==4 else 'single rail')))
-        rows.append(('Side M6 holes per rail',f"{len(d['side_hole_rows'])} · Y = {d['side_hole_rows']} mm · cross the longitudinal bore"))
+        relation='intersect the longitudinal bore' if d['cross_hole_centre_height']==d['hole_centre_height'] else 'perpendicular to, and below, the longitudinal bore'
+        rows.append(('Side M6 holes per rail',f"{len(d['side_hole_rows'])} · Y = {d['side_hole_rows']} mm · Z = {d['cross_hole_centre_height']:g} mm · {relation}"))
         rows.append(('Connecting beam','One end only, at the female end' if details['width']==4 else 'None'))
         orientation='Female end down, with the male key at the top.'
         if details['width']==4: orientation+=' The joined end is on the bed; the opposite end is open.'
         assembly='Seat the male underside key in the next female pocket. Pass M6 threaded rod through each plain longitudinal bore. At a corner, screw the rod into its captive nut and fit a retaining nut at the free end.'
+        if details['oobb_type']=='rail_end':
+            assembly='Fit the stop at the end of a standard-height rail, seat the underside keys and secure it on the M6 threaded rod. The filled-in groove provides the wheel stop.'
+        elif d['hole_centre_height']>7.5:
+            assembly='The taller keys are raised 15 mm from their standard positions. Lift a standard-height rail, corner or stop by 15 mm to align its running groove, M6 passage and keys with this part. Either male/female mating direction is compatible. The lower cross-holes remain at Z=7.5 mm; the sole longitudinal passage remains at Z=22.5 mm.'
     table='| Property | Value |\n| --- | --- |\n'+'\n'.join(f'| {k} | {v} |' for k,v in rows)
     downloads=' · '.join(link(label,canonical/name) for label,name in (
         ('Printable STL','3dpr.stl'),('Print SCAD','3dpr.scad'),('Nominal STL','true.stl'),('Nominal SCAD','true.scad'),('Metadata','working.yaml'),('Key SVG','end_key.svg')))
@@ -108,7 +118,7 @@ Modular rail for M6 threaded-rod joins. {link('Canonical part folder',canonical)
 
 {table}
 
-{drawings}. Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and 19.5 mm rail height. Groove depth is configurable in populate.
+{drawings}. Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and {details['depth']:g} mm rail height. Groove depth is configurable in populate.
 
 <details>
 <summary>All original part metadata (YAML)</summary>
@@ -142,6 +152,10 @@ def root_readme(data,records):
     def shot(name,alt): return f'[![{alt}]({p}/thumbnails/{name}.png)]({p}/{name}.png)'
     representative=next(x for x in records if x['id']==data['printed_parts'][0]['oomp_id'])
     part='parts/'+representative['id']
+    index=yaml.safe_load((ROOT/'output/main/plates.yaml').read_text(encoding='utf-8'))
+    plate_split=', '.join(str(len(item['plates'])) for item in index['files'])
+    sliced=all(any(proof['file']==volume['file'] and proof['sha256']==volume['sha256'] for proof in index.get('slice_validation',[])) for volume in index['files'])
+    slice_note='Every delivered 3MF has passed Bambu Studio slicing.' if sliced else 'Slicing results are recorded beside each file; repeat slicing after geometry changes.'
     hardware='| Hardware | Quantity | Preparation |\n| --- | --- | --- |\n'
     for item in data['hardware']:
         hardware+=f"| [{item['name']}]({item['url']}) | {item['quantity']} | {item['use']} |\n"
@@ -167,11 +181,15 @@ The 60 mm example shows an OOBB plate car with four black O-ring tyres and yello
 
 Straight rails come in lengths **1, 3 and 5**: 14, 44 and 74 mm body lengths. Choose a single 14 mm rail, or a paired section at **60 mm (`oobb`)** or **64 mm (`filament_reel`)** groove-centre spacing. Paired sections have one connecting beam at the female end. Lengths 3 and 5 have one and three transverse M6 holes per rail.
 
+**Taller tracks** are available in all nine straight sizes. Their nominal depth is **34.5 mm** (34.75 mm printable), 15 mm above the original. The sole longitudinal M6 passage is at **22.5 mm** from the bottom. Cross-holes at **7.5 mm** cover **every 15 mm position**, including the first and last: 1, 3 or 5 per rail. There are no upper cross-holes or lower longitudinal passage. Standard-height tracks keep their existing hole pattern.
+
+**Solid-topped end stops** have the same standard rail envelope, foot, M6 passage and keys, with the groove filled in to stop the wheel. They are one unit long, in width 1 and width 4 at both 60 and 64 mm spacing. Raise standard rails, corners or stops by 15 mm when joining taller rails so their running grooves, bores and keys line up.
+
 The running groove is **6 mm deep**, with an R3.5 root and 12 mm mouth, for wheels using **6 mm O-ring cord**. The M6 passage centre is 7.5 mm from the bottom; the web above the bore is 3 mm. Shared OOBB print clearance gives a Ø6.5 mm bore and 19.75 mm rail height. Lower corners and added mounting plates use R7 rounds.
 
 Both gauges have an **R90 inner-radius 90° corner**, with either a full 10 × 10 OOBB plate or mounting tabs and internal braces. Tab M6 holes follow the 15 mm grid. Four outside-loading nut pockets start **15 mm behind the join faces**; their 60 mm rod-clearance passages continue beyond the nuts.
 
-All rails share underside female/male keys with 2 mm projection and 0.2 mm print-pocket allowance. The keyed lengths are 16, 46 and 76 mm; mounting-grid positions are unchanged. The straight sections print female/joined end down; corners print track-face-down.
+All rails share female/male keys aligned to the running groove, with 2 mm projection and 0.2 mm print-pocket allowance. Taller rails translate the complete key interface up 15 mm: the tongue starts 16 mm above their bottom and the pocket spans Z=15–18.2 mm. Material below the raised pocket is retained. The keyed lengths are 16, 46 and 76 mm; mounting-grid positions are unchanged. Straight sections print female/joined end down; corners print track-face-down.
 
 The reel is shown on the straight approach. Smooth R90 cornering of a rigid reel, physical fits and load capacity remain to be tested.
 
@@ -181,7 +199,7 @@ Design brief: **Martin McDoozle**. CAD foundations, palette and presentation gui
 
 ## Parts
 
-[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). Thirteen designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
+[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). {len(records)} designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
 
 [![Paired straight rail, length 5]({p}/thumbnails/{representative['id']}.png)]({part}/)
 
@@ -193,9 +211,9 @@ Hardware links point to **[oomp_hardware_bolt](https://github.com/oomlout/oomp_h
 
 ## 3D Print
 
-[**Open the printer-project catalogue**](output/main/). All 13 designs have individual `working.3mf` files; the combined catalogue is split into **9-plate** and **4-plate** files. Each plate contains one selectable physical printed piece; print the example quantities above separately.
+[**Open the printer-project catalogue**](output/main/). All {len(records)} designs have individual `working.3mf` files; the combined catalogue has **{len(index['files'])} files with {plate_split} plates**. Each plate contains one selectable physical printed piece; print the example quantities above separately.
 
-Bambu Lab P1S · 0.4 mm nozzle · teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. The supplied STL orientation is retained. Every delivered 3MF has passed Bambu Studio slicing. Inspect bridge quality and trial-fit the rod, nut pockets and keys.
+Bambu Lab P1S · 0.4 mm nozzle · teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. The supplied STL orientation is retained. {slice_note} Inspect bridge quality and trial-fit the rod, nut pockets and keys.
 
 [Plate/source/slicing records](output/main/plates.yaml) · [MakerWorld draft metadata](output/main/makerworld.yaml). Individual STL, SCAD, SVG and 3MF files are published in the part folders. Native STEP exports are currently disabled for the keyed geometry; prior native exports are historical.
 
@@ -285,9 +303,10 @@ The reel is on the straight approach. Cornering, physical fit and load capacity 
 
 '''+ '\n\n'.join(step_text)+'\n'
     write_generated(root/'presentation/README.md',example,root=root)
-    (root/'presentation/QA.md').write_text('''# Digital validation and review
+    catalogue_count=len(data['part_ids'])
+    (root/'presentation/QA.md').write_text(f'''# Digital validation and review
 
-The catalogue contains 13 printable designs. The illustrated 64 mm example uses eight paired straight pieces and one tabbed R90 corner, with four M6 rods and eight nuts. Four nuts are captive in the corner; four retain the free ends.
+The catalogue contains {catalogue_count} printable designs. The illustrated 64 mm example uses eight paired straight pieces and one tabbed R90 corner, with four M6 rods and eight nuts. Four nuts are captive in the corner; four retain the free ends.
 
 - [Scene inventory and contact positions](qa/scene_validation.json)
 - [Guide page order, text bounds and BOM totals](qa/guide_validation.json)
@@ -297,6 +316,7 @@ The catalogue contains 13 printable designs. The illustrated 64 mm example uses 
 - [Desktop/mobile review and delivered-file hashes](qa/delivery_review.json)
 - [Printer profiles, production source hashes and per-file slicing results](../output/main/plates.yaml)
 - [Nominal and printable straight mesh probes](../build/rail_validation.json)
+- [Mixed-height key mating checks in both directions](../build/key_alignment_validation.json)
 - [Nominal and printable corner mesh probes](../build/corner_validation.json)
 
 Run `python -m unittest discover -s tests`, then `python action_make_all.py`. After changing geometry or print profiles, repeat `python working_3mf.py --slice`. Run `python working_review.py` for file/hash checks and desktop/mobile browser review captures.

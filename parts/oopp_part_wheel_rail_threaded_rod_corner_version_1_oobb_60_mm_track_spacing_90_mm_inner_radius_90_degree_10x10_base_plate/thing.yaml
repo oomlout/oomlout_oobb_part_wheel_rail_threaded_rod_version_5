@@ -1,3 +1,4 @@
+adopt_completed_render: true
 base_depth: 3
 base_units: 10
 bip_39_2_word_array:
@@ -68,6 +69,7 @@ key_interface: underside_female_start_male_finish
 key_print_clearance: 0.2
 key_width: 6
 kwargs:
+  adopt_completed_render: true
   base_depth: 3
   base_units: 10
   corner_angle: 90
@@ -128,6 +130,7 @@ kwargs:
   print_orientation: track_face_down
   radius_selection_status: r90_locked
   side_holes: true
+  slice_profiles: true
   socket_depth: 60
   status: prototype
   tab_corner_radius: 7
@@ -458,6 +461,7 @@ radius_selection_status: r90_locked
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 socket_depth: 60
 status: prototype
 tab_corner_radius: 7
@@ -649,6 +653,7 @@ taxonomy_9_upper_length_3: '90_'
 taxonomy_9_upper_length_4: 90_M
 taxonomy_9_upper_length_5: 90_MM
 thing:
+  adopt_completed_render: true
   base_depth: 3
   base_units: 10
   bip_39_2_word_array:
@@ -9725,6 +9730,7 @@ thing:
   key_print_clearance: 0.2
   key_width: 6
   kwargs:
+    adopt_completed_render: true
     base_depth: 3
     base_units: 10
     corner_angle: 90
@@ -9786,6 +9792,7 @@ thing:
     radius_selection_status: r90_locked
     save_type: all
     side_holes: true
+    slice_profiles: true
     socket_depth: 60
     status: prototype
     tab_corner_radius: 7
@@ -10121,6 +10128,7 @@ thing:
   short_name: ''
   side_holes: true
   size: default_corner_version_1
+  slice_profiles: true
   socket_depth: 60
   status: prototype
   tab_corner_radius: 7

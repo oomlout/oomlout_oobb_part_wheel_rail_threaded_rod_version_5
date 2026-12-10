@@ -27,6 +27,7 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](../../../../../.
 <summary>All original part metadata (YAML)</summary>
 
 ```yaml
+adopt_completed_render: true
 base_depth: 3
 base_units: 10
 bip_39_2_word_array:
@@ -97,6 +98,7 @@ key_interface: underside_female_start_male_finish
 key_print_clearance: 0.2
 key_width: 6
 kwargs:
+  adopt_completed_render: true
   base_depth: 3
   base_units: 10
   corner_angle: 90
@@ -157,6 +159,7 @@ kwargs:
   print_orientation: track_face_down
   radius_selection_status: r90_locked
   side_holes: true
+  slice_profiles: true
   socket_depth: 60
   status: prototype
   tab_corner_radius: 7
@@ -487,6 +490,7 @@ radius_selection_status: r90_locked
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 socket_depth: 60
 status: prototype
 tab_corner_radius: 7

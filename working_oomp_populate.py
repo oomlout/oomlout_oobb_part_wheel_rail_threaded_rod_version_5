@@ -72,6 +72,10 @@ def main(**kwargs):
     key_anchor = kwargs.get("key_anchor", 2)
     key_print_clearance = kwargs.get("key_print_clearance", .2)
     native_keyed_rails = kwargs.get("native_keyed_rails", False)
+    tall_track_increment = kwargs.get("tall_track_increment", 15)
+    tall_cross_hole_height = kwargs.get("tall_cross_hole_height", 7.5)
+    tall_key_z_offset = kwargs.get("tall_key_z_offset", tall_track_increment)
+    end_length_units = kwargs.get("end_length_units", 1)
 
     from working_rail import dimensions
 
@@ -138,6 +142,52 @@ def main(**kwargs):
     ddict_parts.append({**paired_filament_reel,"height":1,"taxonomy_8":"1_height"})
     ddict_parts.append({**paired_filament_reel,**complex_native,"height":3,"taxonomy_8":"3_height"})
     ddict_parts.append({**paired_filament_reel,**complex_native,"height":5,"taxonomy_8":"5_height"})
+
+    # All nine straight sizes get a second, taller family. Only the upper row
+    # runs lengthwise; the complete lower grid runs across each rail.
+    tall = dict(common)
+    tall["hole_centre_height"] = hole_centre_height+tall_track_increment
+    tall["cross_hole_centre_height"] = tall_cross_hole_height
+    tall["key_z_offset"] = tall_key_z_offset
+    tall["key_alignment_datum"] = "running_groove_and_longitudinal_bore"
+    tall["side_hole_layout"] = "all"
+    tall["side_holes"] = True
+    tall["run_solidcraft"] = False
+    tall["depth"] = dimensions(**tall)["body_height"]
+    tall["taxonomy_9"] = f"{tall['depth']:g}_mm_depth".replace('.','d')
+    ddict_parts.append({**tall,"height":1,"taxonomy_8":"1_height"})
+    ddict_parts.append({**tall,"height":3,"taxonomy_8":"3_height"})
+    ddict_parts.append({**tall,"height":5,"taxonomy_8":"5_height"})
+    tall_paired = {**paired,**{key:value for key,value in tall.items() if key not in ('width','taxonomy_7')}}
+    ddict_parts.append({**tall_paired,"height":1,"taxonomy_8":"1_height"})
+    ddict_parts.append({**tall_paired,"height":3,"taxonomy_8":"3_height"})
+    ddict_parts.append({**tall_paired,"height":5,"taxonomy_8":"5_height"})
+    tall_filament = dict(tall_paired)
+    tall_filament["track_spacing"] = rail_track_spacing_filament_reel
+    tall_filament["track_family"] = "filament_reel"
+    tall_filament["taxonomy_9"] = "filament_reel"
+    tall_filament["taxonomy_10"] = f"{rail_track_spacing_filament_reel:g}_mm_track_spacing"
+    tall_filament["taxonomy_11"] = tall["taxonomy_9"]
+    ddict_parts.append({**tall_filament,"height":1,"taxonomy_8":"1_height"})
+    ddict_parts.append({**tall_filament,"height":3,"taxonomy_8":"3_height"})
+    ddict_parts.append({**tall_filament,"height":5,"taxonomy_8":"5_height"})
+
+    # End stops keep the existing section envelope but have a flat, solid top.
+    end = dict(common)
+    end["oobb_type"] = "rail_end"
+    end["oobb_name"] = "rail_end"
+    end["taxonomy_6"] = "rail_end"
+    end["height"] = end_length_units
+    end["taxonomy_8"] = f"{end_length_units:g}_height"
+    end["groove_enabled"] = False
+    end["side_holes"] = False
+    end["run_solidcraft"] = False
+    ddict_parts.append(dict(end))
+    end_paired = {**paired,**{key:value for key,value in end.items() if key not in ('width','taxonomy_7')}}
+    ddict_parts.append(dict(end_paired))
+    ddict_parts.append({**end_paired,"track_spacing":rail_track_spacing_filament_reel,
+        "track_family":"filament_reel","taxonomy_9":"filament_reel",
+        "taxonomy_10":f"{rail_track_spacing_filament_reel:g}_mm_track_spacing"})
 
     # Four printable R90 corners, with either a full deck or two mounting bridges.
     corner = dict(common)
@@ -219,7 +269,7 @@ def write_presentation_config(parts,**kwargs):
     import json
     ids=[]
     for part in parts:
-        if part.get("oobb_type") in ("rail_length","corner_version_1"):
+        if part.get("oobb_type") in ("rail_length","rail_end","corner_version_1"):
             ids.append(build_oomp_id(dict(part)))
     ddict_hardware=[]
     ddict_hardware.append({"id":"hardware_threaded_rod_m6_1000_mm_length","name":"M6 × 1000 mm threaded rod stock","quantity":2,"use":"Cut to 400 mm for the five-section straight approach."})

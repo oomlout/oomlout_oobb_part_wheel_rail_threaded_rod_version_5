@@ -49,11 +49,11 @@ class RailTests(unittest.TestCase):
             wall_z = d["body_height"] - d["tangent_z"]
             self.assertAlmostEqual(dx * wall_x + dz * wall_z, 0)
 
-    def test_population_regenerates_nine_full_ids_and_custom_depth(self):
+    def test_population_regenerates_standard_and_taller_full_ids_and_custom_depth(self):
         with TemporaryDirectory() as temporary, chdir(temporary):
             working_oomp_populate.main(groove_depth=4)
             files = sorted(Path("parts_source").glob("*rail_length*/working.yaml"))
-            self.assertEqual(len(files), 9)
+            self.assertEqual(len(files), 18)
             filament_lengths=[]
             for path in files:
                 import yaml
@@ -63,10 +63,11 @@ class RailTests(unittest.TestCase):
                 if details.get("track_family")=="filament_reel":
                     expected+="_filament_reel_64_mm_track_spacing"
                     self.assertEqual(details["track_spacing"],64)
-                    filament_lengths.append(height)
+                    if details.get("side_hole_layout")!="all": filament_lengths.append(height)
+                if details.get("side_hole_layout")=="all": expected+="_32d5_mm_depth"
                 self.assertEqual(path.parent.name,expected)
                 self.assertEqual(details["groove_depth"], 4)
-                self.assertEqual(details["depth"], 17.5)
+                self.assertEqual(details["depth"], 32.5 if details.get("side_hole_layout")=="all" else 17.5)
                 self.assertEqual(details["oobb_name"], "rail_length")
             self.assertEqual(sorted(filament_lengths),[1,3,5])
 

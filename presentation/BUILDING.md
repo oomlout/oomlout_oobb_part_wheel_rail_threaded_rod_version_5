@@ -27,4 +27,4 @@ python working_review.py
 
 The review verifies source/3MF hashes against slicing proofs and captures desktop/mobile README, part and guide layouts. Run `python -m unittest discover -s tests` for geometry, build-contract and presentation-inventory tests. See [review notes](QA.md).
 
-Hardware is excluded from the printable catalogue. The combined 3MFs are one sample of each of the 13 designs, split into nine and four plates. Build the example by printing the quantities in [parts.csv](parts.csv), then cut the specified rod stock. No AI service or network request is needed to regenerate the supplied outputs.
+Hardware is excluded from the printable catalogue. The combined 3MFs contain one sample of each active design, in files of at most nine plates. Build the example by printing the quantities in [parts.csv](parts.csv), then cut the specified rod stock. No AI service or network request is needed to regenerate the supplied outputs.

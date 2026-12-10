@@ -45,6 +45,10 @@
     "key_min_web": 1,
     "total_length_mm": 76,
     "mode": "true",
+    "key_z_offset": 0,
+    "key_bottom_height": 1,
+    "key_socket_floor": 0,
+    "key_socket_top_height": 3,
     "rail_width_mm": 14,
     "rail_centres": [
       0
@@ -59,6 +63,26 @@
       -15.0,
       0.0,
       15.0
+    ],
+    "groove_enabled": true,
+    "side_hole_layout": "interior",
+    "cross_hole_centre_height": 7.5,
+    "cross_holes": [
+      {
+        "y": -15.0,
+        "z": 7.5
+      },
+      {
+        "y": 0.0,
+        "z": 7.5
+      },
+      {
+        "y": 15.0,
+        "z": 7.5
+      }
+    ],
+    "longitudinal_hole_heights": [
+      7.5
     ],
     "groove_floor": 13.5,
     "groove_centre": 17.0,
@@ -111,6 +135,10 @@
     "key_socket_top": 3.2,
     "key_min_web": 1,
     "total_length_mm": 76,
+    "key_z_offset": 0,
+    "key_bottom_height": 1,
+    "key_socket_floor": 0,
+    "key_socket_top_height": 3.2,
     "rail_width_mm": 14,
     "rail_centres": [
       0
@@ -125,6 +153,26 @@
       -15.0,
       0.0,
       15.0
+    ],
+    "groove_enabled": true,
+    "side_hole_layout": "interior",
+    "cross_hole_centre_height": 7.5,
+    "cross_holes": [
+      {
+        "y": -15.0,
+        "z": 7.5
+      },
+      {
+        "y": 0.0,
+        "z": 7.5
+      },
+      {
+        "y": 15.0,
+        "z": 7.5
+      }
+    ],
+    "longitudinal_hole_heights": [
+      7.5
     ],
     "groove_floor": 13.75,
     "groove_centre": 17.25,
