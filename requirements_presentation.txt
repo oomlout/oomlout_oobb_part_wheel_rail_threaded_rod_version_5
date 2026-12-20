@@ -5,3 +5,4 @@ reportlab>=4
 PyMuPDF>=1.24
 Markdown>=3.6
 playwright>=1.48
+matplotlib>=3.8

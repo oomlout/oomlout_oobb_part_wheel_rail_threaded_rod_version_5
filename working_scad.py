@@ -5,6 +5,14 @@ import os
 import scad_help
 
 
+def get_rail_turn_up(thing, **kwargs):
+    """Sweep the common groove in the vertical plane and fit two keyed ends."""
+    modes = kwargs.get("turn_modes", ["true", "3dpr"])
+    from working_turn_up import build
+    for mode in modes:
+        build(thing, **{**kwargs,"mode":mode})
+
+
 def get_corner_version_1(thing, **kwargs):
     """Two swept rails, grid supports and tangent M6 rod/nut connections."""
     modes = kwargs.get("corner_modes", ["true", "3dpr"])
@@ -13,6 +21,7 @@ def get_corner_version_1(thing, **kwargs):
     hole_diameter = kwargs.get("hole_diameter", 6)
     hole_diameter_print = kwargs.get("hole_diameter_print", None)
 
+    from working_corner_edges import append_plate, append_brace, append_join
     from working_corner import dimensions, profile, solid_profile, register_scad
     register_scad(oobb)
     if hole_diameter_print is None:
@@ -44,42 +53,15 @@ def get_corner_version_1(thing, **kwargs):
             local["components"].append({"type": "rotation", "typetype": "positive", "rot": [0,0,0], "pos": [0,0,0], "objects": swept["components"], "inclusion": mode})
 
         if d["mount_style"] == "base_plate":
-            p3 = copy.deepcopy(kwargs)
-            p3["type"] = "positive"
-            p3["shape"] = "oobb_plate"
-            p3["width"] = d["base_units"]
-            p3["height"] = d["base_units"]
-            p3["depth"] = d["base_depth"]
-            p3["holes"] = False
-            p3["pos"] = [d["base_centre"], d["base_centre"], d["body_height"]-d["base_depth"]]
-            p3["rot"] = [0,0,0]
-            p3["inclusion"] = mode
-            oobb.append_full(local, **p3)
-
-        # Trestles are clipped to the gap and bonded only into the rail sidewalls.
-        for brace in d["braces"]:
-            p3 = copy.deepcopy(kwargs)
-            p3["type"] = "positive"
-            p3["shape"] = "polygon"
-            p3["points"] = brace["points"]
-            p3["height"] = d["base_depth"]
-            p3["pos"] = [0,0,d["body_height"]-d["base_depth"]]
-            p3["rot"] = [0,0,0]
-            p3["inclusion"] = mode
-            oobb.append_full(local,**p3)
-        for tab in d["tabs"]:
-            p3 = copy.deepcopy(kwargs)
-            p3["type"] = "positive"
-            p3["shape"] = "oobb_plate"
-            p3["width"] = tab["width_units"]
-            p3["height"] = tab["height_units"]
-            p3["depth"] = d["base_depth"]
-            p3["holes"] = False
-            p3["r"] = tab["corner_radius"]
-            p3["pos"] = [*tab["centre"],d["body_height"]-d["base_depth"]]
-            p3["rot"] = [0,0,tab["angle"]]
-            p3["inclusion"] = mode
-            oobb.append_full(local,**p3)
+            append_plate(local,size=[d['base_mm'],d['base_mm'],d['base_depth']],
+                radius=d['tab_corner_radius'],edge_radius=d['edge_radius'],
+                pos=[d['base_centre'],d['base_centre'],d['body_height']-d['base_depth']],mode=mode)
+        for brace in d['braces']:
+            append_brace(local,d,brace,mode=mode,overcut=overcut)
+        for tab in d['tabs']:
+            append_plate(local,size=[tab['length'],tab['width'],d['base_depth']],
+                radius=tab['corner_radius'],edge_radius=d['edge_radius'],
+                pos=[*tab['centre'],d['body_height']-d['base_depth']],rot=[0,0,tab['angle']],mode=mode)
         # Drill the COMPLETE standard 10x10 plate before joining the rail solids.
         # A rail can cover a grid hole; no mounting cutter damages the running lips.
         support={"components":local["components"][2:],"components_objects":[],"components_string":[]}
@@ -123,14 +105,32 @@ def get_corner_version_1(thing, **kwargs):
         local["components"]=[{"type":"rotation","typetype":"positive","rot":[0,0,0],"pos":[0,0,0],"objects":support["components"],"inclusion":mode}]+rails
         for join in d["joins"]:
             connector = {"components": [], "components_objects": [], "components_string": []}
-            p3 = copy.deepcopy(kwargs)
-            p3["type"] = "positive"
-            p3["shape"] = "cube"
-            p3["size"] = [d["join_width"], d["join_length"], d["join_height"]]
-            p3["pos"] = [-d["join_width"]/2, 0, 0]
-            p3["rot"] = [0,0,0]
-            p3["inclusion"] = mode
-            oobb.append_full(connector, **p3)
+            append_join(connector,d,join,mode=mode,overcut=overcut)
+            # Preserve the selected mounting holes where the longer block passes below them.
+            import math
+            angle=math.radians(join['rotation_z'])
+            ddict_drills=[]
+            ddict_drills.append({'points':d['mounting_holes'],'radius':oobb.gv('hole_radius_m6',mode)})
+            ddict_drills.append({'points':d['m3_holes'],'radius':oobb.gv('hole_radius_m3',mode)})
+            for drill in ddict_drills:
+                for hx,hy in drill['points']:
+                    dx,dy=hx-join['position'][0],hy-join['position'][1]
+                    a=dx*math.cos(angle)+dy*math.sin(angle)
+                    b=-dx*math.sin(angle)+dy*math.cos(angle)
+                    radius=drill['radius']
+                    if abs(a)>d['join_width']/2+radius or not -radius<b<join['total_length']+radius:
+                        continue
+                    if abs(b-join['total_length'])<radius+d['rear_face_clearance']:
+                        raise ValueError('A mounting hole interrupts the rear nut bearing face')
+                    p3=copy.deepcopy(kwargs)
+                    p3['type']='negative'
+                    p3['shape']='cylinder'
+                    p3['r']=radius
+                    p3['h']=d['join_height']+2*overcut
+                    p3['pos']=[a,b,-overcut]
+                    p3['rot']=[0,0,0]
+                    p3['inclusion']=mode
+                    oobb.append_full(connector,**p3)
             # Each boss is unioned with the rail before its holes are removed.
             local["components"].append({"type": "rotation", "typetype": "positive", "rot": [0,0,join["rotation_z"]], "pos": join["position"], "objects": connector["components"], "inclusion": mode})
             cutters = {"components": [], "components_objects": [], "components_string": []}
@@ -138,7 +138,7 @@ def get_corner_version_1(thing, **kwargs):
             p3["type"] = "positive"
             p3["shape"] = "cylinder"
             p3["r"] = d["hole_diameter_actual"]/2
-            p3["h"] = d["socket_depth"]+overcut
+            p3["h"] = join["socket_depth"]+overcut
             p3["pos"] = [0,-overcut,d["hole_centre_height"]]
             p3["rot"] = [-90,0,0]
             p3["inclusion"] = mode
@@ -187,6 +187,31 @@ def get_corner_version_1(thing, **kwargs):
             p3["inclusion"] = mode
             oobb.append_full(voids, **p3)
         local["components"].append({"type":"rotation", "typetype":"negative", "rot":[0,0,0], "pos":[0,0,0], "objects":voids["components"], "inclusion":mode})
+
+        # Crosswise ribs close first; two nested recesses then close at
+        # successive layers with their short bridge axes turned 90 degrees.
+        if d['groove_relief_enabled']:
+            import math
+            from working_corner import groove_relief_cells
+            for radius in (d['radius_inner'],d['radius_outer']):
+                for cell in groove_relief_cells(d,radius):
+                    relief={"components":[],"components_objects":[],"components_string":[]}
+                    steps=[]
+                    steps.append((d['groove_relief_width'],d['groove_relief_pitch']-d['groove_relief_land'],d['groove_relief_step_height']))
+                    steps.append((d['groove_relief_cross_width'],d['groove_relief_cross_length'],d['groove_relief_depth']))
+                    for index,(across,along,depth) in enumerate(steps,1):
+                        p3=copy.deepcopy(kwargs)
+                        p3['shape']='cube'
+                        p3['type']='positive'
+                        p3['size']=[across,along,d['body_height']-d['groove_floor']+depth+overcut]
+                        p3['pos']=[-across/2,-along/2,d['groove_floor']-depth]
+                        p3['rot']=[0,0,0]
+                        p3['inclusion']=mode
+                        p3['comment']=f'cross_path_bridge_step_{index}'
+                        oobb.append_full(relief,**p3)
+                    local['components'].append({'type':'rotation','typetype':'negative',
+                        'rot':[0,0,math.degrees(cell['angle'])],'pos':cell['position'],
+                        'objects':relief['components'],'inclusion':mode})
 
         # Notch any plate projecting ahead of a join, leaving the straight rail clear.
         for join in d["joins"]:

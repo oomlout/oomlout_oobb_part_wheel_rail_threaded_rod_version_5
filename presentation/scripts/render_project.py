@@ -21,6 +21,22 @@ CORNER=PREFIX+'corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_ra
 OBJECTS=[]
 
 
+def configure_render_device(scene,**kwargs):
+    render_device=kwargs.get('render_device','OPTIX')
+    scene.cycles.device='CPU'
+    try:
+        preferences=bpy.context.preferences.addons['cycles'].preferences
+        preferences.compute_device_type=render_device
+        preferences.get_devices()
+        for device in preferences.devices:
+            device.use=device.type==render_device
+        if any(device.use for device in preferences.devices):
+            scene.cycles.device='GPU'
+    except Exception as error:
+        print('GPU selection unavailable; using CPU:',error,flush=True)
+    print('Scene render device:',scene.cycles.device,flush=True)
+
+
 def material(name,hexcolour,metallic=0,roughness=.4):
     rgb=[int(hexcolour[i:i+2],16)/255 for i in (1,3,5)]
     rgb=[v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in rgb]
@@ -155,6 +171,24 @@ def reel():
     obj.rotation_euler[1]=math.pi/2
     obj.location=(122-33.5,P['reel_position_y_mm'],13.75+100+lift)
     obj['oomp_id']='three_d_printer_filament_empty_bambu_lab_rsp001'
+    return obj
+
+
+def upturn(part_id,**kwargs):
+    run=kwargs.get('straight_count',2)
+    folder=ROOT/'parts'/part_id
+    d=json.loads((folder/'rail_manifest.json').read_text())['printable']
+    bend=mesh(folder/'3dpr.stl','Upturn',TEAL,'printed_track')
+    bend['part_id']=part_id
+    length=json.loads((ROOT/'parts'/STRAIGHT64/'rail_manifest.json').read_text())['printable']['length_mm']
+    for i in range(run):
+        production(STRAIGHT64,f'Approach {i+1}',(0,-(i+.5)*length,0))
+    for x in d['rail_centres']:
+        h=d['hole_centre_height']
+        nut(f'Captive nut {x:g}',(x,d['nut_front']+.4,h))
+        nut(f'Retaining nut {x:g}',(x,-length*run-5.2,h))
+        rod(f'M6 rod {x:g}',(x,-length*run-7,h),(0,1,0),length*run+7+d['nut_front']+d['nut_depth']+2)
+    reel().location=(-33.5,d['turn_tangent'],d['axis_height'])
 
 
 def ring(name,inner,outer,width,centre,mat):
@@ -229,6 +263,7 @@ def finish(name,inventory=False,**kwargs):
     scene.render.engine='CYCLES'
     scene.cycles.samples=20 if inventory else 40
     scene.cycles.use_denoising=True
+    configure_render_device(scene)
     scene.render.resolution_x=900 if inventory else 1800
     scene.render.resolution_y=900 if inventory else 1250
     scene.render.resolution_percentage=100
@@ -259,6 +294,8 @@ def finish(name,inventory=False,**kwargs):
     scene.collection.objects.link(cam)
     scene.camera=cam
     view=(1.5,-2.2,1.5) if name=='hero_reel' else (1.35,-1.7,1.8)
+    if name.startswith('reel_upturn_'):
+        view=(3,-1.25,1.12)
     cam.location=midpoint+Vector(view)*span
     aim(cam,midpoint)
     bpy.context.view_layer.update()
@@ -279,6 +316,8 @@ def finish(name,inventory=False,**kwargs):
         if obj.get('role')=='printed_track':
             ddict_production_objects.append({'name':obj.name,'part_id':obj.get('part_id'),'source':obj.get('source')})
     manifest={'name':name,'counts':counts,'bounds_mm':[list(low),list(high)],
+        'render_settings':{'device':scene.cycles.device,'samples':scene.cycles.samples,
+            'resolution':[scene.render.resolution_x,scene.render.resolution_y]},
         'production_objects':ddict_production_objects}
     (RAW/f'{name}.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
     scene.render.filepath=str(RAW/f'{name}.png')
@@ -290,12 +329,15 @@ def finish(name,inventory=False,**kwargs):
 def main():
     jobs=['hero_reel','hero_car','printed_details','step_1_prepare','step_2_nuts','step_3_join','step_4_finished',
           'part_rail','part_corner','part_rod1000','part_rod300','part_nut']
+    turns=DATA.get('turn_examples',{})
+    jobs.extend(turns)
     if '--' in sys.argv:
         requested=sys.argv[sys.argv.index('--')+1:]
         if requested: jobs=requested
     for name in jobs:
         setup()
         if name=='hero_car': car()
+        elif name in turns: upturn(turns[name])
         elif name=='hero_reel': track();hardware();reel()
         elif name=='printed_details': track()
         elif name=='step_1_prepare': track(True);hardware(False,True,False,True)

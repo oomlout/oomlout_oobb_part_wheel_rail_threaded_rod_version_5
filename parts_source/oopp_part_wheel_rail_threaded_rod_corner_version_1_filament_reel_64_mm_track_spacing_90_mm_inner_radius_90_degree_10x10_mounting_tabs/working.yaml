@@ -1,6 +1,7 @@
 base_depth: 3
 base_units: 10
 corner_angle: 90
+corner_groove_relief: true
 corner_radius: 7
 corner_radius_candidates: &id001
 - 60
@@ -11,26 +12,37 @@ corner_radius_candidates: &id001
 corner_radius_inner: 90
 corner_radius_reference: inner_groove_centreline
 depth: 19.5
+edge_radius: 1.5
 end_keys: true
 full_plate_pattern: 10x10_m6
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
+groove_relief_cross_length: 1.4
+groove_relief_cross_width: 0.8
+groove_relief_depth: 0.4
+groove_relief_end_margin: 30
+groove_relief_land: 1.2
+groove_relief_pitch: 3.0
+groove_relief_step_height: 0.2
+groove_relief_width: 4.8
 height: 10
 hole_centre_height: 7.5
 hole_diameter: 6
 hole_diameter_print: null
 inside_tabs: true
-join_height: 13
-join_length: 30
+join_height: null
+join_length: 75
+join_length_inner: 60
 join_width: 18
 key_anchor: 2
-key_bottom: 1
-key_depth: 2
-key_height: 2
-key_interface: underside_female_start_male_finish
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
 key_print_clearance: 0.2
-key_width: 6
+key_tip_height: 1
+key_width: 14
 m3_edge_wall: 3
 m3_hole_ligament: 2
 middle_brace_angles: &id002
@@ -49,31 +61,43 @@ oobb_details:
   base_depth: 3
   base_units: 10
   corner_angle: 90
+  corner_groove_relief: true
   corner_radius: 7
   corner_radius_candidates: *id001
   corner_radius_inner: 90
   corner_radius_reference: inner_groove_centreline
   depth: 19.5
+  edge_radius: 1.5
   end_keys: true
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
+  groove_relief_cross_length: 1.4
+  groove_relief_cross_width: 0.8
+  groove_relief_depth: 0.4
+  groove_relief_end_margin: 30
+  groove_relief_land: 1.2
+  groove_relief_pitch: 3.0
+  groove_relief_step_height: 0.2
+  groove_relief_width: 4.8
   height: 10
   hole_centre_height: 7.5
   hole_diameter: 6
   hole_diameter_print: null
   inside_tabs: true
-  join_height: 13
-  join_length: 30
+  join_height: null
+  join_length: 75
+  join_length_inner: 60
   join_width: 18
   key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
   key_print_clearance: 0.2
-  key_width: 6
+  key_tip_height: 1
+  key_width: 14
   m3_edge_wall: 3
   m3_hole_ligament: 2
   middle_brace_angles: *id002
@@ -91,13 +115,16 @@ oobb_details:
   outside_tabs: true
   print_orientation: track_face_down
   radius_selection_status: r90_locked
+  rear_bearing_depth: 5
+  rear_face_clearance: 1
   run_scad: true
   run_solidcraft: false
   side_holes: true
-  socket_depth: 60
+  socket_depth: 90
+  socket_depth_inner: 75
   status: prototype
   tab_corner_radius: 7
-  tab_end_overlap: 1
+  tab_end_overlap: 2.5
   tab_grouping: collinear_oobb_plates
   tab_reach: 15
   tab_width: 29
@@ -124,13 +151,16 @@ oobb_type: corner_version_1
 outside_tabs: true
 print_orientation: track_face_down
 radius_selection_status: r90_locked
+rear_bearing_depth: 5
+rear_face_clearance: 1
 run_scad: true
 run_solidcraft: false
 side_holes: true
-socket_depth: 60
+socket_depth: 90
+socket_depth_inner: 75
 status: prototype
 tab_corner_radius: 7
-tab_end_overlap: 1
+tab_end_overlap: 2.5
 tab_grouping: collinear_oobb_plates
 tab_reach: 15
 tab_width: 29

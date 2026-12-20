@@ -1,0 +1,418 @@
+# Straight rail · 1 × 10
+
+AI-generated CAD images and instructions. Errors possible.
+
+## Summary
+
+[![CAD views of this printable part](../../../../../../../../../presentation/images/thumbnails/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height.png)](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/rail_presentation.png)
+
+Modular rail for M6 threaded-rod joins. [Canonical part folder](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height)/ · [Taxonomy navigation](.)/ · [Project](../../../../../../../../../README.md)
+
+## Details
+
+| Property | Value |
+| --- | --- |
+| Full OOMP ID | `oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height` |
+| Groove / bore | 6 mm deep · R3.5 root · 12 mm mouth / Ø6.5 mm print clearance |
+| Rail height / bore axis | 19.75 mm / 7.5 mm from bottom |
+| Keys | Female at start, male at finish · R7 rounded-foot tongue · 3.5 mm projection · full-width open notch · 0.2 mm notch clearance |
+| Key position | Tongue bottom Z=0 mm · notch Z=-0.2 to 3.2 mm · aligned to running groove |
+| Body / keyed length | 149 mm / 152.5 mm |
+| Width / track spacing | 14 mm / single rail |
+| Side M6 holes per rail | 8 · Y = [-52.5, -37.5, -22.5, -7.5, 7.5, 22.5, 37.5, 52.5] mm · Z = 7.5 mm · intersect the longitudinal bore |
+| Connecting beam | None |
+
+[Mounting and joins SVG](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/rail_plan.svg). Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and 19.5 mm rail height. Groove depth is configurable in populate.
+
+<details>
+<summary>All original part metadata (YAML)</summary>
+
+```yaml
+bip_39_2_word_array:
+- alert
+- february
+bip_39_2_word_no_space: alertfebruary
+bip_39_2_word_space: alert february
+bip_39_2_word_underscore: alert_february
+bip_39_3_word_array:
+- alert
+- february
+- argue
+bip_39_3_word_no_space: alertfebruaryargue
+bip_39_3_word_space: alert february argue
+bip_39_3_word_underscore: alert_february_argue
+bip_39_4_word_array:
+- alert
+- february
+- argue
+- alien
+bip_39_4_word_no_space: alertfebruaryarguealien
+bip_39_4_word_space: alert february argue alien
+bip_39_4_word_underscore: alert_february_argue_alien
+bip_39_full_array:
+- alert
+- february
+- argue
+- alien
+- grace
+- nut
+- one
+- skill
+- hole
+- egg
+- portion
+- together
+bip_39_full_no_space: alertfebruaryarguealiengracenutoneskillholeeggportiontogether
+bip_39_full_space: alert february argue alien grace nut one skill hole egg portion
+    together
+bip_39_full_underscore: alert_february_argue_alien_grace_nut_one_skill_hole_egg_portion_together
+corner_radius: 7
+depth: 19.5
+directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+end_keys: true
+filter: corner_version_1
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+height: 10
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+id_no_class: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+id_no_size: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+id_no_type: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+key_anchor: 2
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
+key_print_clearance: 0.2
+key_tip_height: 1
+key_width: 14
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+md5: 062a882e0326572f66ae536ca8daa171
+md5_10: 062a882e03
+md5_10_upper: 062A882E03
+md5_5: 062a8
+md5_5_upper: 062A8
+md5_6: 062a88
+md5_6_alpha: 8nt4fm
+md5_6_alpha_legacy: 8nt4
+md5_6_alpha_upper: 8NT4FM
+md5_6_upper: 062A88
+name: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10 Height
+name_no_class: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10 Height
+name_no_size: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10 Height
+name_no_type: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10 Height
+name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10 Height
+name_space: oopp part wheel rail threaded rod rail length 1 width 10 height
+name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 1 WIDTH 10 HEIGHT
+native_export_status: disabled_keyed_foot_boolean_failure
+oobb_details:
+    corner_radius: 7
+    depth: 19.5
+    end_keys: true
+    groove_depth: 6
+    groove_mouth: 12
+    groove_radius: 3.5
+    height: 10
+    hole_centre_height: 7.5
+    hole_diameter: 6
+    hole_diameter_print: null
+    key_anchor: 2
+    key_bottom: 0
+    key_depth: 3.5
+    key_height: 3
+    key_interface: rounded_foot_notch_female_start_male_finish
+    key_print_clearance: 0.2
+    key_tip_height: 1
+    key_width: 14
+    native_export_status: disabled_keyed_foot_boolean_failure
+    oobb_name: rail_length
+    oobb_type: rail_length
+    print_orientation: end_on_bed
+    run_scad: true
+    run_solidcraft: false
+    side_holes: true
+    taxonomy_1: oopp
+    taxonomy_2: part
+    taxonomy_3: wheel
+    taxonomy_4: rail
+    taxonomy_5: threaded_rod
+    taxonomy_6: rail_length
+    taxonomy_7: 1_width
+    taxonomy_8: 10_height
+    web: 3
+    width: 1
+oobb_name: rail_length
+oobb_type: rail_length
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            corner_radius: 7
+            depth: 19.5
+            directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+            end_keys: true
+            groove_depth: 6
+            groove_mouth: 12
+            groove_radius: 3.5
+            height: 10
+            hole_centre_height: 7.5
+            hole_diameter: 6
+            hole_diameter_print: null
+            key_anchor: 2
+            key_bottom: 0
+            key_depth: 3.5
+            key_height: 3
+            key_interface: rounded_foot_notch_female_start_male_finish
+            key_print_clearance: 0.2
+            key_tip_height: 1
+            key_width: 14
+            name: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+            name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 1 Width 10
+                Height
+            name_space: oopp part wheel rail threaded rod rail length 1 width 10 height
+            name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 1 WIDTH 10 HEIGHT
+            native_export_status: disabled_keyed_foot_boolean_failure
+            oobb_details:
+                corner_radius: 7
+                depth: 19.5
+                end_keys: true
+                groove_depth: 6
+                groove_mouth: 12
+                groove_radius: 3.5
+                height: 10
+                hole_centre_height: 7.5
+                hole_diameter: 6
+                hole_diameter_print: null
+                key_anchor: 2
+                key_bottom: 0
+                key_depth: 3.5
+                key_height: 3
+                key_interface: rounded_foot_notch_female_start_male_finish
+                key_print_clearance: 0.2
+                key_tip_height: 1
+                key_width: 14
+                native_export_status: disabled_keyed_foot_boolean_failure
+                oobb_name: rail_length
+                oobb_type: rail_length
+                print_orientation: end_on_bed
+                run_scad: true
+                run_solidcraft: false
+                side_holes: true
+                taxonomy_1: oopp
+                taxonomy_2: part
+                taxonomy_3: wheel
+                taxonomy_4: rail
+                taxonomy_5: threaded_rod
+                taxonomy_6: rail_length
+                taxonomy_7: 1_width
+                taxonomy_8: 10_height
+                web: 3
+                width: 1
+            oobb_name: rail_length
+            oobb_type: rail_length
+            print_orientation: end_on_bed
+            run_scad: true
+            run_solidcraft: false
+            side_holes: true
+            taxonomy_1: oopp
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: wheel
+            taxonomy_4: rail
+            taxonomy_5: threaded_rod
+            taxonomy_6: rail_length
+            taxonomy_7: 1_width
+            taxonomy_8: 10_height
+            taxonomy_9: ''
+            url_chat: ''
+            web: 3
+            width: 1
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+print_orientation: end_on_bed
+run_scad: true
+run_solidcraft: false
+side_holes: true
+taxonomy_1: oopp
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oopp
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oop
+taxonomy_1_length_4: oopp
+taxonomy_1_length_5: oopp
+taxonomy_1_upper: OOPP
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOP
+taxonomy_1_upper_length_4: OOPP
+taxonomy_1_upper_length_5: OOPP
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: wheel
+taxonomy_3_capital: Wheel
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wh
+taxonomy_3_length_3: whe
+taxonomy_3_length_4: whee
+taxonomy_3_length_5: wheel
+taxonomy_3_upper: WHEEL
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WH
+taxonomy_3_upper_length_3: WHE
+taxonomy_3_upper_length_4: WHEE
+taxonomy_3_upper_length_5: WHEEL
+taxonomy_4: rail
+taxonomy_4_capital: Rail
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: ra
+taxonomy_4_length_3: rai
+taxonomy_4_length_4: rail
+taxonomy_4_length_5: rail
+taxonomy_4_upper: RAIL
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RA
+taxonomy_4_upper_length_3: RAI
+taxonomy_4_upper_length_4: RAIL
+taxonomy_4_upper_length_5: RAIL
+taxonomy_5: threaded_rod
+taxonomy_5_capital: Threaded Rod
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: thr
+taxonomy_5_length_4: thre
+taxonomy_5_length_5: threa
+taxonomy_5_upper: THREADED_ROD
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THR
+taxonomy_5_upper_length_4: THRE
+taxonomy_5_upper_length_5: THREA
+taxonomy_6: rail_length
+taxonomy_6_capital: Rail Length
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ra
+taxonomy_6_length_3: rai
+taxonomy_6_length_4: rail
+taxonomy_6_length_5: rail_
+taxonomy_6_upper: RAIL_LENGTH
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RA
+taxonomy_6_upper_length_3: RAI
+taxonomy_6_upper_length_4: RAIL
+taxonomy_6_upper_length_5: RAIL_
+taxonomy_7: 1_width
+taxonomy_7_capital: 1 Width
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '1_'
+taxonomy_7_length_3: 1_w
+taxonomy_7_length_4: 1_wi
+taxonomy_7_length_5: 1_wid
+taxonomy_7_upper: 1_WIDTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '1_'
+taxonomy_7_upper_length_3: 1_W
+taxonomy_7_upper_length_4: 1_WI
+taxonomy_7_upper_length_5: 1_WID
+taxonomy_8: 10_height
+taxonomy_8_capital: 10 Height
+taxonomy_8_first_letter: '1'
+taxonomy_8_first_letter_upper: '1'
+taxonomy_8_length_1: '1'
+taxonomy_8_length_2: '10'
+taxonomy_8_length_3: '10_'
+taxonomy_8_length_4: 10_h
+taxonomy_8_length_5: 10_he
+taxonomy_8_upper: 10_HEIGHT
+taxonomy_8_upper_length_1: '1'
+taxonomy_8_upper_length_2: '10'
+taxonomy_8_upper_length_3: '10_'
+taxonomy_8_upper_length_4: 10_H
+taxonomy_8_upper_length_5: 10_HE
+taxonomy_9: ''
+url_chat: ''
+web: 3
+width: 1
+```
+
+</details>
+
+## Parts
+
+One connected printed piece. [Printable STL](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/3dpr.stl) · [Print SCAD](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/3dpr.scad) · [Nominal STL](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/true.stl) · [Nominal SCAD](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/true.scad) · [Metadata](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/working.yaml) · [Key SVG](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/end_key.svg)
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Straight 1 x 10 | 1 | Female/joined end down; male keys at the top. One connected printed piece. |
+
+[Plate details (YAML)](../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/plates.yaml)
+
+Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. Print orientation: Female end down, with the male key at the top.
+
+## Assembly
+
+Seat the male underside key in the next female pocket. Pass M6 threaded rod through each plain longitudinal bore. At a corner, screw the rod into its captive nut and fit a retaining nut at the free end.
+
+[Illustrated example guide](../../../../../../../../../presentation/assembly-guide.pdf) · [Offline page viewer](../../../../../../../../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+
+Rebuild from the project root with `python action_make_all.py`. Declarations: `working_oomp_populate.py`; geometry: `working_scad.get_rail_length`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
+
+### Related variants
+
+- [34d5 mm depth](34d5_mm_depth/)

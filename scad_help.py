@@ -8,7 +8,7 @@ import working_scad
 
 
 def clean_degenerate_stl_faces(filename, **kwargs):
-    """Discard zero-area tessellation facets; retain all real exported surfaces."""
+    """Discard zero-area facets and conform coincident edges; preserve surfaces."""
     minimum_area = kwargs.get("minimum_area", 1e-12)
     from pathlib import Path
     import numpy as np
@@ -23,8 +23,13 @@ def clean_degenerate_stl_faces(filename, **kwargs):
     if removed:
         mesh.update_faces(keep)
         mesh.remove_unreferenced_vertices()
+    from working_stl import conform_collinear_edges
+    splits=conform_collinear_edges(mesh) if not mesh.is_watertight else 0
+    if removed or splits:
         Path(filename).write_text(trimesh.exchange.stl.export_stl_ascii(mesh),encoding="ascii")
         print(f"Removed {removed} zero-area STL facets: {filename}")
+        if splits:
+            print(f"Conformed {splits} collinear STL edge subdivisions: {filename}")
     return removed
 
 
@@ -272,7 +277,7 @@ def make_scad_generic(part):
             start = 0.5
         
 
-        if oobb_name in ("rail_length", "corner_version_1"):
+        if oobb_name in ("rail_length", "corner_version_1", "rail_turn_up"):
             # These are solids: STL is meaningful; 2D DXF/SVG exports are not.
             filename = f"{folder}/{mode}.scad"
             oobb.opsc_make_object(filename, thing["components"], mode=mode, save_type="none", overwrite=overwrite, resolution=kwargs.get("resolution", 256 if oobb_name == "corner_version_1" else 128))

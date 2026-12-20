@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 9bf45c112dbfd821a97a861247ed5dd4262f26631a1d9ecf329ea30094d9f2e8
+  sha256: b9245e404ca29cf19cf11a37d29457bec6501f5ff156c2633392b3b1d10b4b47
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -13,7 +13,7 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - b6e60cf1512414776a68a73cc26c22e5fbbb80d6433abab3730df839e69775a6
+    - 00662dced8891bbf5279b8fea127a1ed0948aada69403e30685b714b1a9c7e43
     objects:
     - name: Straight 1 x 1 - 34.5 mm deep
       filament: 2
@@ -41,7 +41,7 @@ template: source_file/print_profiles/rails_p1s.3mf
 template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
 slice_validation:
 - file: working.3mf
-  sha256: 9bf45c112dbfd821a97a861247ed5dd4262f26631a1d9ecf329ea30094d9f2e8
+  sha256: b9245e404ca29cf19cf11a37d29457bec6501f5ff156c2633392b3b1d10b4b47
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -49,5 +49,5 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 465372
+    gcode_bytes: 506545
     warnings: ''

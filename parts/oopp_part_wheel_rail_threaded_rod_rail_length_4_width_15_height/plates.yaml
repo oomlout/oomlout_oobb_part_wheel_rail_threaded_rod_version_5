@@ -1,0 +1,53 @@
+project: Straight 4 x 15 - 60 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 34acb1424c98da913c9c53f8057672007e5350e27a04a6ab362323e585581dbc
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height
+    name: Straight 4 x 15 - 60 mm
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height/3dpr.stl
+    source_sha256:
+    - 89cf5c39e37b947e43cd87f6a49d40fbeb080a7bd415f24c84390880c25694d4
+    objects:
+    - name: Straight 4 x 15 - 60 mm
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/rails_p1s.3mf
+template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
+slice_validation:
+- file: working.3mf
+  sha256: 34acb1424c98da913c9c53f8057672007e5350e27a04a6ab362323e585581dbc
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11679460
+    warnings: ''

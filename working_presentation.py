@@ -35,6 +35,7 @@ def font(size):
 
 def publish_images(**kwargs):
     root=Path(kwargs.get('root',ROOT))
+    turns=json.loads((root/'presentation/project.json').read_text()).get('turn_examples',{})
     directory=root/'presentation/images'
     thumbs=directory/'thumbnails'
     thumbs.mkdir(parents=True,exist_ok=True)
@@ -45,6 +46,8 @@ def publish_images(**kwargs):
         'step_2_nuts':'2. Seat the four captive M6 nuts',
         'step_3_join':'3. Join the keyed track and insert the rods',
         'step_4_finished':'4. Fit the retaining nuts and check the track'}
+    for name in turns:
+        labels[name]=f"Bambu Lab RSP001 on the {name.split('_')[-1]}° upturn · 64 mm rail spacing"
     for name,label in labels.items():
         with Image.open(root/'presentation/raw'/f'{name}.png') as source:
             source=source.convert('RGBA')
@@ -66,12 +69,22 @@ def publish_images(**kwargs):
 
 def audit_scenes(**kwargs):
     root=Path(kwargs.get('root',ROOT))
-    reports={name:json.loads((root/'presentation/raw'/f'{name}.json').read_text()) for name in JOBS}
     data=json.loads((root/'presentation/project.json').read_text())
+    turns=data.get('turn_examples',{})
+    reports={name:json.loads((root/'presentation/raw'/f'{name}.json').read_text()) for name in (*JOBS,*turns)}
+    for name,report in reports.items():
+        inventory=name.startswith('part_')
+        settings=report.get('render_settings',{})
+        if settings.get('samples')!=(20 if inventory else 40) or settings.get('resolution')!=([900,900] if inventory else [1800,1250]):
+            raise ValueError('Scene render quality settings differ from the declared profile: '+name)
     p=data['scene_parameters']
     n=p['approach_sections']+p['exit_sections']+1
     expected={'hero_reel':(n,4,8),'printed_details':(n,0,0),'step_1_prepare':(n,4,0),
         'step_2_nuts':(n,4,4),'step_3_join':(n,4,4),'step_4_finished':(n,4,8)}
+    for name,part_id in turns.items():
+        expected[name]=(3,2,4)
+        if reports[name]['counts'].get('catalogue_reel')!=1 or reports[name]['production_objects'][0]['part_id']!=part_id:
+            raise ValueError('Missing catalogue reel or wrong upturn in '+name)
     for name,counts in expected.items():
         actual=reports[name]['counts']
         found=tuple(actual.get(key,0) for key in ('printed_track','hardware_rod','hardware_nut'))
@@ -104,7 +117,8 @@ def main(**kwargs):
     raw=ROOT/'presentation/raw'
     key=input_key()
     cache=raw/'render_key.txt'
-    complete=all((raw/f'{name}.png').is_file() and (raw/f'{name}.json').is_file() for name in JOBS)
+    turns=json.loads((ROOT/'presentation/project.json').read_text()).get('turn_examples',{})
+    complete=all((raw/f'{name}.png').is_file() and (raw/f'{name}.json').is_file() for name in (*JOBS,*turns))
     if adopt_completed_render:
         if not complete: raise ValueError('Cannot adopt an incomplete render run')
         audit_scenes()

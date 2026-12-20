@@ -51,7 +51,9 @@ def main(**kwargs):
     records=json.loads((root/'presentation/catalogue.json').read_text())
     part=records[8]['id']
     previews=[('readme',root/'README.md','../../'),('part',root/'parts'/part/'README.md',f'../../parts/{part}/')]
-    for name,token in (('tall_rail','_34d5_mm_depth'),('end_stop','_rail_end_')):
+    for name,token in (('tall_rail','_34d5_mm_depth'),('end_stop','_rail_end_'),('corner','_corner_version_1_'),
+        ('upturn','_rail_turn_up_4_width_200_mm_diameter_90_degree'),
+        ('long_rail','_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth')):
         match=next((item for item in records if token in item['id']),None)
         if match:
             part_id=match['id']
@@ -86,6 +88,40 @@ def main(**kwargs):
                         page.locator('summary').click()
                     page.screenshot(path=str(qa/f'{name}_{label}.png'),full_page=True)
                     report['browser'].append({'layout':label,'document':name,'images':page.locator('img').count(),'overflow':False})
+                relief=next((root/'parts').glob('*/groove_relief.svg'),None)
+                if label=='desktop' and relief:
+                    page.goto(base+'/'+relief.relative_to(root).as_posix(),wait_until='networkidle')
+                    assert page.locator('svg').count()==1
+                    page.locator('svg').screenshot(path=str(qa/'corner_relief_section.png'))
+                bearing=next((root/'parts').glob('*/rear_bearing.svg'),None)
+                if label=='desktop' and bearing:
+                    page.goto(base+'/'+bearing.relative_to(root).as_posix(),wait_until='networkidle')
+                    assert page.locator('svg').count()==1
+                    page.locator('svg').screenshot(path=str(qa/'corner_rear_bearing.png'))
+                if label=='desktop':
+                    for plan in sorted((root/'parts').glob('*_rail_turn_up_4_width_*/rail_plan.svg')):
+                        page.goto(base+'/'+plan.relative_to(root).as_posix(),wait_until='networkidle')
+                        assert page.locator('svg').count()==1
+                        angle=plan.parent.name.split('_diameter_')[1].split('_degree')[0]
+                        page.locator('svg').screenshot(path=str(qa/f'turn_up_{angle}.png'))
+                    for length in (10,15):
+                        plan=root/'parts'/f'oopp_part_wheel_rail_threaded_rod_rail_length_4_width_{length}_height_filament_reel_64_mm_track_spacing'/'rail_plan.svg'
+                        if not plan.is_file(): continue
+                        page.goto(base+'/'+plan.relative_to(root).as_posix(),wait_until='networkidle')
+                        clipped=page.locator('svg').evaluate('''svg=>{
+                            const v=svg.viewBox.baseVal;
+                            return Array.from(svg.querySelectorAll('path,rect,circle,polygon')).some(node=>{
+                                const b=node.getBBox();
+                                return b.x<v.x-.1||b.y<v.y-.1||b.x+b.width>v.x+v.width+.1||b.y+b.height>v.y+v.height+.1;
+                            });
+                        }''')
+                        assert not clipped,f'Length-{length} plan geometry is clipped'
+                        page.locator('svg').screenshot(path=str(qa/f'rail_plan_{length}.png'))
+                        report['browser'].append({'document':f'length {length} SVG plan','geometry_clipped':False})
+                    key=next((root/'parts').glob('*_rail_length_1_width_1_height/end_key.svg'),None)
+                    if key:
+                        page.goto(base+'/'+key.relative_to(root).as_posix(),wait_until='networkidle')
+                        page.locator('svg').screenshot(path=str(qa/'end_key_detail.png'))
                 page.goto(base+'/presentation/assembly_instructions.html',wait_until='networkidle')
                 assert page.locator('#status').inner_text()=='Page 1 / 8'
                 page.screenshot(path=str(qa/f'viewer_cover_{label}.png'))

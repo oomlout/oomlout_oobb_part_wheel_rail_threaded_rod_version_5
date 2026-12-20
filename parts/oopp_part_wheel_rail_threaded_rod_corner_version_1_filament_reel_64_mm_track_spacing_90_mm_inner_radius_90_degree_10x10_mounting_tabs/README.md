@@ -16,19 +16,23 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](.)/ · [Taxonomy
 | Full OOMP ID | `oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs` |
 | Groove / bore | 6 mm deep · R3.5 root · 12 mm mouth / Ø6.5 mm print clearance |
 | Rail height / bore axis | 19.75 mm / 7.5 mm from bottom |
-| Keys | Female at start, male at finish · 2 mm projection · 0.2 mm pocket clearance |
+| Keys | Female at start, male at finish · R7 rounded-foot tongue · 3.5 mm projection · full-width open notch · 0.2 mm notch clearance |
 | Groove spacing / radii | 64 mm / R90 inner, R154 outer |
 | Mounting | mounting tabs · R7 added plates · 15 mm M6 grid |
-| Nut pockets | Four outside-loading M6 pockets · front 15 mm behind join · 30 mm bosses |
-| Rod passages | 60 mm through-clearance beyond the nuts |
+| Exposed edges | R1.5 upper/lower rounds; R7 plate plan corners; mating faces square |
+| Nut pockets | Four outside-loading M6 pockets · front 15 mm behind join |
+| Rear nut bearing | Inner 65 mm / outer 80 mm behind joins · 5 mm rear pads |
+| Rod passages | Inner 75 mm / outer 90 mm; through rear faces |
+| Trough print relief | Cross-path stepped recesses · 0.4 mm deep · 0.2 mm first step · 3 mm pitch · 1.2 mm transverse ribs |
+| Protected join arcs | First/last 30 mm remain smooth; nut roofs unchanged |
+| Minimum rod web | 2.6 mm conservative minimum under relief |
 
-[Mounting and joins SVG](corner_plan.svg). Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and 19.5 mm rail height. Groove depth is configurable in populate.
+[Mounting and joins SVG](corner_plan.svg) · [Rear nut bearing SVG](rear_bearing.svg) · [Cross-path trough section](groove_relief.svg). Dimensions use the supplied printable mesh; nominal geometry has a Ø6 mm bore and 19.5 mm rail height. Groove depth is configurable in populate.
 
 <details>
 <summary>All original part metadata (YAML)</summary>
 
 ```yaml
-adopt_completed_render: true
 base_depth: 3
 base_units: 10
 bip_39_2_word_array:
@@ -44,6 +48,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: gownbladecertain
 bip_39_3_word_space: gown blade certain
 bip_39_3_word_underscore: gown_blade_certain
+bip_39_4_word_array:
+- gown
+- blade
+- certain
+- error
+bip_39_4_word_no_space: gownbladecertainerror
+bip_39_4_word_space: gown blade certain error
+bip_39_4_word_underscore: gown_blade_certain_error
 bip_39_full_array:
 - gown
 - blade
@@ -62,6 +74,7 @@ bip_39_full_space: gown blade certain error dash pigeon step letter carpet drum 
   skate
 bip_39_full_underscore: gown_blade_certain_error_dash_pigeon_step_letter_carpet_drum_small_skate
 corner_angle: 90
+corner_groove_relief: true
 corner_radius: 7
 corner_radius_candidates: &id001
 - 60
@@ -73,11 +86,21 @@ corner_radius_inner: 90
 corner_radius_reference: inner_groove_centreline
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
+edge_radius: 1.5
 end_keys: true
+filter: corner_version_1
 full_plate_pattern: 10x10_m6
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
+groove_relief_cross_length: 1.4
+groove_relief_cross_width: 0.8
+groove_relief_depth: 0.4
+groove_relief_end_margin: 30
+groove_relief_land: 1.2
+groove_relief_pitch: 3.0
+groove_relief_step_height: 0.2
+groove_relief_width: 4.8
 height: 10
 hole_centre_height: 7.5
 hole_diameter: 6
@@ -88,21 +111,23 @@ id_no_size: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_
 id_no_type: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
 id_oobb: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
 inside_tabs: true
-join_height: 13
-join_length: 30
+join_height: null
+join_length: 75
+join_length_inner: 60
 join_width: 18
 key_anchor: 2
-key_bottom: 1
-key_depth: 2
-key_height: 2
-key_interface: underside_female_start_male_finish
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
 key_print_clearance: 0.2
-key_width: 6
+key_tip_height: 1
+key_width: 14
 kwargs:
-  adopt_completed_render: true
   base_depth: 3
   base_units: 10
   corner_angle: 90
+  corner_groove_relief: true
   corner_radius: 7
   corner_radius_candidates:
   - 60
@@ -113,27 +138,38 @@ kwargs:
   corner_radius_inner: 90
   corner_radius_reference: inner_groove_centreline
   depth: 19.5
+  edge_radius: 1.5
   end_keys: true
-  filter: ''
+  filter: corner_version_1
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
+  groove_relief_cross_length: 1.4
+  groove_relief_cross_width: 0.8
+  groove_relief_depth: 0.4
+  groove_relief_end_margin: 30
+  groove_relief_land: 1.2
+  groove_relief_pitch: 3.0
+  groove_relief_step_height: 0.2
+  groove_relief_width: 4.8
   height: 10
   hole_centre_height: 7.5
   hole_diameter: 6
   hole_diameter_print: null
   inside_tabs: true
-  join_height: 13
-  join_length: 30
+  join_height: null
+  join_length: 75
+  join_length_inner: 60
   join_width: 18
   key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
   key_print_clearance: 0.2
-  key_width: 6
+  key_tip_height: 1
+  key_width: 14
   m3_edge_wall: 3
   m3_hole_ligament: 2
   middle_brace_angles:
@@ -159,12 +195,14 @@ kwargs:
   overwrite: true
   print_orientation: track_face_down
   radius_selection_status: r90_locked
+  rear_bearing_depth: 5
+  rear_face_clearance: 1
   side_holes: true
-  slice_profiles: true
-  socket_depth: 60
+  socket_depth: 90
+  socket_depth_inner: 75
   status: prototype
   tab_corner_radius: 7
-  tab_end_overlap: 1
+  tab_end_overlap: 2.5
   tab_grouping: collinear_oobb_plates
   tab_reach: 15
   tab_width: 29
@@ -198,8 +236,9 @@ md5_10_upper: 6522E096A6
 md5_5: 6522e
 md5_5_upper: 6522E
 md5_6: 6522e0
-md5_6_alpha: 3y28w
-md5_6_alpha_upper: 3Y28W
+md5_6_alpha: 3y28wj
+md5_6_alpha_legacy: 3y28w
+md5_6_alpha_upper: 3Y28WJ
 md5_6_upper: 6522E0
 middle_brace_angles: &id002
 - 30
@@ -231,31 +270,43 @@ oobb_details:
   base_depth: 3
   base_units: 10
   corner_angle: 90
+  corner_groove_relief: true
   corner_radius: 7
   corner_radius_candidates: *id001
   corner_radius_inner: 90
   corner_radius_reference: inner_groove_centreline
   depth: 19.5
+  edge_radius: 1.5
   end_keys: true
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
+  groove_relief_cross_length: 1.4
+  groove_relief_cross_width: 0.8
+  groove_relief_depth: 0.4
+  groove_relief_end_margin: 30
+  groove_relief_land: 1.2
+  groove_relief_pitch: 3.0
+  groove_relief_step_height: 0.2
+  groove_relief_width: 4.8
   height: 10
   hole_centre_height: 7.5
   hole_diameter: 6
   hole_diameter_print: null
   inside_tabs: true
-  join_height: 13
-  join_length: 30
+  join_height: null
+  join_length: 75
+  join_length_inner: 60
   join_width: 18
   key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
   key_print_clearance: 0.2
-  key_width: 6
+  key_tip_height: 1
+  key_width: 14
   m3_edge_wall: 3
   m3_hole_ligament: 2
   middle_brace_angles: *id002
@@ -273,13 +324,16 @@ oobb_details:
   outside_tabs: true
   print_orientation: track_face_down
   radius_selection_status: r90_locked
+  rear_bearing_depth: 5
+  rear_face_clearance: 1
   run_scad: true
   run_solidcraft: false
   side_holes: true
-  socket_depth: 60
+  socket_depth: 90
+  socket_depth_inner: 75
   status: prototype
   tab_corner_radius: 7
-  tab_end_overlap: 1
+  tab_end_overlap: 2.5
   tab_grouping: collinear_oobb_plates
   tab_reach: 15
   tab_width: 29
@@ -313,6 +367,7 @@ oomlout_ai_roboclick_1:
       base_depth: 3
       base_units: 10
       corner_angle: 90
+      corner_groove_relief: true
       corner_radius: 7
       corner_radius_candidates: &id003
       - 60
@@ -324,26 +379,37 @@ oomlout_ai_roboclick_1:
       corner_radius_reference: inner_groove_centreline
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
+      edge_radius: 1.5
       end_keys: true
       full_plate_pattern: 10x10_m6
       groove_depth: 6
       groove_mouth: 12
       groove_radius: 3.5
+      groove_relief_cross_length: 1.4
+      groove_relief_cross_width: 0.8
+      groove_relief_depth: 0.4
+      groove_relief_end_margin: 30
+      groove_relief_land: 1.2
+      groove_relief_pitch: 3.0
+      groove_relief_step_height: 0.2
+      groove_relief_width: 4.8
       height: 10
       hole_centre_height: 7.5
       hole_diameter: 6
       hole_diameter_print: null
       inside_tabs: true
-      join_height: 13
-      join_length: 30
+      join_height: null
+      join_length: 75
+      join_length_inner: 60
       join_width: 18
       key_anchor: 2
-      key_bottom: 1
-      key_depth: 2
-      key_height: 2
-      key_interface: underside_female_start_male_finish
+      key_bottom: 0
+      key_depth: 3.5
+      key_height: 3
+      key_interface: rounded_foot_notch_female_start_male_finish
       key_print_clearance: 0.2
-      key_width: 6
+      key_tip_height: 1
+      key_width: 14
       m3_edge_wall: 3
       m3_hole_ligament: 2
       middle_brace_angles: &id004
@@ -369,31 +435,43 @@ oomlout_ai_roboclick_1:
         base_depth: 3
         base_units: 10
         corner_angle: 90
+        corner_groove_relief: true
         corner_radius: 7
         corner_radius_candidates: *id003
         corner_radius_inner: 90
         corner_radius_reference: inner_groove_centreline
         depth: 19.5
+        edge_radius: 1.5
         end_keys: true
         full_plate_pattern: 10x10_m6
         groove_depth: 6
         groove_mouth: 12
         groove_radius: 3.5
+        groove_relief_cross_length: 1.4
+        groove_relief_cross_width: 0.8
+        groove_relief_depth: 0.4
+        groove_relief_end_margin: 30
+        groove_relief_land: 1.2
+        groove_relief_pitch: 3.0
+        groove_relief_step_height: 0.2
+        groove_relief_width: 4.8
         height: 10
         hole_centre_height: 7.5
         hole_diameter: 6
         hole_diameter_print: null
         inside_tabs: true
-        join_height: 13
-        join_length: 30
+        join_height: null
+        join_length: 75
+        join_length_inner: 60
         join_width: 18
         key_anchor: 2
-        key_bottom: 1
-        key_depth: 2
-        key_height: 2
-        key_interface: underside_female_start_male_finish
+        key_bottom: 0
+        key_depth: 3.5
+        key_height: 3
+        key_interface: rounded_foot_notch_female_start_male_finish
         key_print_clearance: 0.2
-        key_width: 6
+        key_tip_height: 1
+        key_width: 14
         m3_edge_wall: 3
         m3_hole_ligament: 2
         middle_brace_angles: *id004
@@ -411,13 +489,16 @@ oomlout_ai_roboclick_1:
         outside_tabs: true
         print_orientation: track_face_down
         radius_selection_status: r90_locked
+        rear_bearing_depth: 5
+        rear_face_clearance: 1
         run_scad: true
         run_solidcraft: false
         side_holes: true
-        socket_depth: 60
+        socket_depth: 90
+        socket_depth_inner: 75
         status: prototype
         tab_corner_radius: 7
-        tab_end_overlap: 1
+        tab_end_overlap: 2.5
         tab_grouping: collinear_oobb_plates
         tab_reach: 15
         tab_width: 29
@@ -444,13 +525,16 @@ oomlout_ai_roboclick_1:
       outside_tabs: true
       print_orientation: track_face_down
       radius_selection_status: r90_locked
+      rear_bearing_depth: 5
+      rear_face_clearance: 1
       run_scad: true
       run_solidcraft: false
       side_holes: true
-      socket_depth: 60
+      socket_depth: 90
+      socket_depth_inner: 75
       status: prototype
       tab_corner_radius: 7
-      tab_end_overlap: 1
+      tab_end_overlap: 2.5
       tab_grouping: collinear_oobb_plates
       tab_reach: 15
       tab_width: 29
@@ -488,14 +572,16 @@ outside_tabs: true
 print_orientation: track_face_down
 project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 radius_selection_status: r90_locked
+rear_bearing_depth: 5
+rear_face_clearance: 1
 run_scad: true
 run_solidcraft: false
 side_holes: true
-slice_profiles: true
-socket_depth: 60
+socket_depth: 90
+socket_depth_inner: 75
 status: prototype
 tab_corner_radius: 7
-tab_end_overlap: 1
+tab_end_overlap: 2.5
 tab_grouping: collinear_oobb_plates
 tab_reach: 15
 tab_width: 29
@@ -695,7 +781,7 @@ width: 10
 
 ## Parts
 
-One connected printed piece. [Printable STL](3dpr.stl) · [Print SCAD](3dpr.scad) · [Nominal STL](true.stl) · [Nominal SCAD](true.scad) · [Metadata](working.yaml) · [Key SVG](end_key.svg)
+One connected printed piece. [Printable STL](3dpr.stl) · [Print SCAD](3dpr.scad) · [Nominal STL](true.stl) · [Nominal SCAD](true.scad) · [Metadata](working.yaml) · [Key SVG](end_key.svg) · [Rounded-edge SCAD library](../scad_reference/oobb_rounded_rectangle_edges.scad)
 
 ### Print plates
 
@@ -705,15 +791,15 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | R90 corner 64 mm - mounting tabs | 1 | Track face down, as supplied. Outside-load M6 nuts; inspect bridges before use. |
+| 1 | R90 corner 64 mm - mounting tabs | 1 | Track face down, as supplied. Outside-load M6 nuts; inspect bridges before use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained. |
 
 [Plate details (YAML)](plates.yaml)
 
-Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. Print orientation: Track face down, as supplied. Inspect the groove bridges and key tongues after printing.
+Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. Print orientation: Track face down, as supplied. Inspect the groove bridges and key tongues after printing. The permanent two-step cross slots stay in the trough; no breakaway material is required. Transverse ribs retain the original running envelope between recesses.
 
 ## Assembly
 
-Slide four M6 nuts into the outside-loading corner pockets. Seat the adjacent straight rails on the underside keys, pass the rods through their bores and screw them into the captive nuts. Retain the free rod ends with nuts.
+Slide four M6 nuts into the outside-loading corner pockets. Seat the adjacent straight rails on the underside keys, pass the rods through their bores and screw them into the captive nuts. Retain the free rod ends with nuts. Alternatively, pass longer rods through the corner and tighten nuts against the flat rear faces 65 mm behind inner joins or 80 mm behind outer joins. Allow for nut thickness and rod protrusion. A mounting bolt cannot occupy a passage crossing an installed longitudinal rod.
 
 [Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 

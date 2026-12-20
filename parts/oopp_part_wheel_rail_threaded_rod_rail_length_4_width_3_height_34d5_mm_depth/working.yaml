@@ -1,4 +1,3 @@
-adopt_completed_render: true
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -16,6 +15,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: themerichfestival
 bip_39_3_word_space: theme rich festival
 bip_39_3_word_underscore: theme_rich_festival
+bip_39_4_word_array:
+- theme
+- rich
+- festival
+- behave
+bip_39_4_word_no_space: themerichfestivalbehave
+bip_39_4_word_space: theme rich festival behave
+bip_39_4_word_underscore: theme_rich_festival_behave
 bip_39_full_array:
 - theme
 - rich
@@ -31,13 +38,14 @@ bip_39_full_array:
 - yard
 bip_39_full_no_space: themerichfestivalbehavemytharrestcavefaceraincatraccoonyard
 bip_39_full_space: theme rich festival behave myth arrest cave face rain cat raccoon
-  yard
+    yard
 bip_39_full_underscore: theme_rich_festival_behave_myth_arrest_cave_face_rain_cat_raccoon_yard
 corner_radius: 7
 cross_hole_centre_height: 7.5
 depth: 34.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 end_keys: true
+filter: corner_version_1
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -49,71 +57,16 @@ id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 id_no_class: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 id_no_size: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 id_no_type: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
-id_oobb: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 key_alignment_datum: running_groove_and_longitudinal_bore
 key_anchor: 2
-key_bottom: 1
-key_depth: 2
-key_height: 2
-key_interface: underside_female_start_male_finish
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
 key_print_clearance: 0.2
-key_width: 6
+key_tip_height: 1
+key_width: 14
 key_z_offset: 15
-kwargs:
-  adopt_completed_render: true
-  beam_depth: 3
-  beam_end: negative_y
-  beam_layout: single_end
-  beam_width: 14
-  corner_radius: 7
-  cross_hole_centre_height: 7.5
-  depth: 34.5
-  end_keys: true
-  filter: ''
-  groove_depth: 6
-  groove_mouth: 12
-  groove_radius: 3.5
-  height: 3
-  hole_centre_height: 22.5
-  hole_diameter: 6
-  hole_diameter_print: null
-  key_alignment_datum: running_groove_and_longitudinal_bore
-  key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
-  key_print_clearance: 0.2
-  key_width: 6
-  key_z_offset: 15
-  modes:
-  - 'true'
-  - 3dpr
-  native_export_status: disabled_keyed_foot_boolean_failure
-  navigation: true
-  oobb_name: rail_length
-  oomp_mode: project
-  oomp_run: true
-  overwrite: true
-  print_orientation: end_on_bed
-  side_hole_layout: all
-  side_holes: true
-  slice_profiles: true
-  taxonomy_1: oopp
-  taxonomy_2: part
-  taxonomy_3: wheel
-  taxonomy_4: rail
-  taxonomy_5: threaded_rod
-  taxonomy_6: rail_length
-  taxonomy_7: 4_width
-  taxonomy_8: 3_height
-  taxonomy_9: 34d5_mm_depth
-  track_family: oobb
-  track_spacing: 60
-  track_spacing_datum: groove_centre_to_groove_centre
-  typ: all
-  web: 3
-  width: 4
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
@@ -123,202 +76,204 @@ md5_10_upper: E01729548A
 md5_5: e0172
 md5_5_upper: E0172
 md5_6: e01729
-md5_6_alpha: 8qrs9
-md5_6_alpha_upper: 8QRS9
+md5_6_alpha: 8qrs9b
+md5_6_alpha_legacy: 8qrs9
+md5_6_alpha_upper: 8QRS9B
 md5_6_upper: E01729
 name: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height 34D5 Mm Depth
 name_no_class: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height 34D5
-  Mm Depth
+    Mm Depth
 name_no_size: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height 34D5
-  Mm Depth
+    Mm Depth
 name_no_type: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height 34D5
-  Mm Depth
+    Mm Depth
 name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height 34D5 Mm
-  Depth
+    Depth
 name_space: oopp part wheel rail threaded rod rail length 4 width 3 height 34d5 mm
-  depth
+    depth
 name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 4 WIDTH 3 HEIGHT 34D5 MM
-  DEPTH
+    DEPTH
 native_export_status: disabled_keyed_foot_boolean_failure
 oobb_details:
-  beam_depth: 3
-  beam_end: negative_y
-  beam_layout: single_end
-  beam_width: 14
-  corner_radius: 7
-  cross_hole_centre_height: 7.5
-  depth: 34.5
-  end_keys: true
-  groove_depth: 6
-  groove_mouth: 12
-  groove_radius: 3.5
-  height: 3
-  hole_centre_height: 22.5
-  hole_diameter: 6
-  hole_diameter_print: null
-  key_alignment_datum: running_groove_and_longitudinal_bore
-  key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
-  key_print_clearance: 0.2
-  key_width: 6
-  key_z_offset: 15
-  native_export_status: disabled_keyed_foot_boolean_failure
-  oobb_name: rail_length
-  oobb_type: rail_length
-  print_orientation: end_on_bed
-  run_scad: true
-  run_solidcraft: false
-  side_hole_layout: all
-  side_holes: true
-  taxonomy_1: oopp
-  taxonomy_2: part
-  taxonomy_3: wheel
-  taxonomy_4: rail
-  taxonomy_5: threaded_rod
-  taxonomy_6: rail_length
-  taxonomy_7: 4_width
-  taxonomy_8: 3_height
-  taxonomy_9: 34d5_mm_depth
-  track_family: oobb
-  track_spacing: 60
-  track_spacing_datum: groove_centre_to_groove_centre
-  web: 3
-  width: 4
+    beam_depth: 3
+    beam_end: negative_y
+    beam_layout: single_end
+    beam_width: 14
+    corner_radius: 7
+    cross_hole_centre_height: 7.5
+    depth: 34.5
+    end_keys: true
+    groove_depth: 6
+    groove_mouth: 12
+    groove_radius: 3.5
+    height: 3
+    hole_centre_height: 22.5
+    hole_diameter: 6
+    hole_diameter_print: null
+    key_alignment_datum: running_groove_and_longitudinal_bore
+    key_anchor: 2
+    key_bottom: 0
+    key_depth: 3.5
+    key_height: 3
+    key_interface: rounded_foot_notch_female_start_male_finish
+    key_print_clearance: 0.2
+    key_tip_height: 1
+    key_width: 14
+    key_z_offset: 15
+    native_export_status: disabled_keyed_foot_boolean_failure
+    oobb_name: rail_length
+    oobb_type: rail_length
+    print_orientation: end_on_bed
+    run_scad: true
+    run_solidcraft: false
+    side_hole_layout: all
+    side_holes: true
+    taxonomy_1: oopp
+    taxonomy_2: part
+    taxonomy_3: wheel
+    taxonomy_4: rail
+    taxonomy_5: threaded_rod
+    taxonomy_6: rail_length
+    taxonomy_7: 4_width
+    taxonomy_8: 3_height
+    taxonomy_9: 34d5_mm_depth
+    track_family: oobb
+    track_spacing: 60
+    track_spacing_datum: groove_centre_to_groove_centre
+    web: 3
+    width: 4
 oobb_name: rail_length
 oobb_type: rail_length
 oomlout_ai_roboclick_1:
-  action_name: step_0_jinja_template_label_oomp.svg
-  actions:
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    dict_data:
-      beam_depth: 3
-      beam_end: negative_y
-      beam_layout: single_end
-      beam_width: 14
-      corner_radius: 7
-      cross_hole_centre_height: 7.5
-      depth: 34.5
-      directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
-      end_keys: true
-      groove_depth: 6
-      groove_mouth: 12
-      groove_radius: 3.5
-      height: 3
-      hole_centre_height: 22.5
-      hole_diameter: 6
-      hole_diameter_print: null
-      key_alignment_datum: running_groove_and_longitudinal_bore
-      key_anchor: 2
-      key_bottom: 1
-      key_depth: 2
-      key_height: 2
-      key_interface: underside_female_start_male_finish
-      key_print_clearance: 0.2
-      key_width: 6
-      key_z_offset: 15
-      name: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
-      name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height
-        34D5 Mm Depth
-      name_space: oopp part wheel rail threaded rod rail length 4 width 3 height 34d5
-        mm depth
-      name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 4 WIDTH 3 HEIGHT 34D5
-        MM DEPTH
-      native_export_status: disabled_keyed_foot_boolean_failure
-      oobb_details:
-        beam_depth: 3
-        beam_end: negative_y
-        beam_layout: single_end
-        beam_width: 14
-        corner_radius: 7
-        cross_hole_centre_height: 7.5
-        depth: 34.5
-        end_keys: true
-        groove_depth: 6
-        groove_mouth: 12
-        groove_radius: 3.5
-        height: 3
-        hole_centre_height: 22.5
-        hole_diameter: 6
-        hole_diameter_print: null
-        key_alignment_datum: running_groove_and_longitudinal_bore
-        key_anchor: 2
-        key_bottom: 1
-        key_depth: 2
-        key_height: 2
-        key_interface: underside_female_start_male_finish
-        key_print_clearance: 0.2
-        key_width: 6
-        key_z_offset: 15
-        native_export_status: disabled_keyed_foot_boolean_failure
-        oobb_name: rail_length
-        oobb_type: rail_length
-        print_orientation: end_on_bed
-        run_scad: true
-        run_solidcraft: false
-        side_hole_layout: all
-        side_holes: true
-        taxonomy_1: oopp
-        taxonomy_2: part
-        taxonomy_3: wheel
-        taxonomy_4: rail
-        taxonomy_5: threaded_rod
-        taxonomy_6: rail_length
-        taxonomy_7: 4_width
-        taxonomy_8: 3_height
-        taxonomy_9: 34d5_mm_depth
-        track_family: oobb
-        track_spacing: 60
-        track_spacing_datum: groove_centre_to_groove_centre
-        web: 3
-        width: 4
-      oobb_name: rail_length
-      oobb_type: rail_length
-      print_orientation: end_on_bed
-      run_scad: true
-      run_solidcraft: false
-      side_hole_layout: all
-      side_holes: true
-      taxonomy_1: oopp
-      taxonomy_10: ''
-      taxonomy_11: ''
-      taxonomy_12: ''
-      taxonomy_13: ''
-      taxonomy_14: ''
-      taxonomy_15: ''
-      taxonomy_2: part
-      taxonomy_3: wheel
-      taxonomy_4: rail
-      taxonomy_5: threaded_rod
-      taxonomy_6: rail_length
-      taxonomy_7: 4_width
-      taxonomy_8: 3_height
-      taxonomy_9: 34d5_mm_depth
-      track_family: oobb
-      track_spacing: 60
-      track_spacing_datum: groove_centre_to_groove_centre
-      url_chat: ''
-      web: 3
-      width: 4
-    dict_data_files: {}
-    dict_data_files_exists: {}
-    file_output: label_oomp.svg
-    file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
-    search_and_replace: []
-  file_test: label_oomp.pdf
-  retries_until_complete: 0
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            beam_depth: 3
+            beam_end: negative_y
+            beam_layout: single_end
+            beam_width: 14
+            corner_radius: 7
+            cross_hole_centre_height: 7.5
+            depth: 34.5
+            directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
+            end_keys: true
+            groove_depth: 6
+            groove_mouth: 12
+            groove_radius: 3.5
+            height: 3
+            hole_centre_height: 22.5
+            hole_diameter: 6
+            hole_diameter_print: null
+            key_alignment_datum: running_groove_and_longitudinal_bore
+            key_anchor: 2
+            key_bottom: 0
+            key_depth: 3.5
+            key_height: 3
+            key_interface: rounded_foot_notch_female_start_male_finish
+            key_print_clearance: 0.2
+            key_tip_height: 1
+            key_width: 14
+            key_z_offset: 15
+            name: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
+            name_proper: Oopp Part Wheel Rail Threaded Rod Rail Length 4 Width 3 Height
+                34D5 Mm Depth
+            name_space: oopp part wheel rail threaded rod rail length 4 width 3 height
+                34d5 mm depth
+            name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL LENGTH 4 WIDTH 3 HEIGHT
+                34D5 MM DEPTH
+            native_export_status: disabled_keyed_foot_boolean_failure
+            oobb_details:
+                beam_depth: 3
+                beam_end: negative_y
+                beam_layout: single_end
+                beam_width: 14
+                corner_radius: 7
+                cross_hole_centre_height: 7.5
+                depth: 34.5
+                end_keys: true
+                groove_depth: 6
+                groove_mouth: 12
+                groove_radius: 3.5
+                height: 3
+                hole_centre_height: 22.5
+                hole_diameter: 6
+                hole_diameter_print: null
+                key_alignment_datum: running_groove_and_longitudinal_bore
+                key_anchor: 2
+                key_bottom: 0
+                key_depth: 3.5
+                key_height: 3
+                key_interface: rounded_foot_notch_female_start_male_finish
+                key_print_clearance: 0.2
+                key_tip_height: 1
+                key_width: 14
+                key_z_offset: 15
+                native_export_status: disabled_keyed_foot_boolean_failure
+                oobb_name: rail_length
+                oobb_type: rail_length
+                print_orientation: end_on_bed
+                run_scad: true
+                run_solidcraft: false
+                side_hole_layout: all
+                side_holes: true
+                taxonomy_1: oopp
+                taxonomy_2: part
+                taxonomy_3: wheel
+                taxonomy_4: rail
+                taxonomy_5: threaded_rod
+                taxonomy_6: rail_length
+                taxonomy_7: 4_width
+                taxonomy_8: 3_height
+                taxonomy_9: 34d5_mm_depth
+                track_family: oobb
+                track_spacing: 60
+                track_spacing_datum: groove_centre_to_groove_centre
+                web: 3
+                width: 4
+            oobb_name: rail_length
+            oobb_type: rail_length
+            print_orientation: end_on_bed
+            run_scad: true
+            run_solidcraft: false
+            side_hole_layout: all
+            side_holes: true
+            taxonomy_1: oopp
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: wheel
+            taxonomy_4: rail
+            taxonomy_5: threaded_rod
+            taxonomy_6: rail_length
+            taxonomy_7: 4_width
+            taxonomy_8: 3_height
+            taxonomy_9: 34d5_mm_depth
+            track_family: oobb
+            track_spacing: 60
+            track_spacing_datum: groove_centre_to_groove_centre
+            url_chat: ''
+            web: 3
+            width: 4
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
 oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 print_orientation: end_on_bed
-project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_hole_layout: all
 side_holes: true
-slice_profiles: true
 taxonomy_1: oopp
 taxonomy_10: ''
 taxonomy_11: ''

@@ -15,12 +15,13 @@ hole_diameter: 6
 hole_diameter_print: null
 key_alignment_datum: running_groove_and_longitudinal_bore
 key_anchor: 2
-key_bottom: 1
-key_depth: 2
-key_height: 2
-key_interface: underside_female_start_male_finish
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
 key_print_clearance: 0.2
-key_width: 6
+key_tip_height: 1
+key_width: 14
 key_z_offset: 15
 native_export_status: disabled_keyed_foot_boolean_failure
 oobb_details:
@@ -41,12 +42,13 @@ oobb_details:
   hole_diameter_print: null
   key_alignment_datum: running_groove_and_longitudinal_bore
   key_anchor: 2
-  key_bottom: 1
-  key_depth: 2
-  key_height: 2
-  key_interface: underside_female_start_male_finish
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
   key_print_clearance: 0.2
-  key_width: 6
+  key_tip_height: 1
+  key_width: 14
   key_z_offset: 15
   native_export_status: disabled_keyed_foot_boolean_failure
   oobb_name: rail_length

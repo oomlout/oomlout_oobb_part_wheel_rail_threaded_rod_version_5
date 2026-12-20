@@ -35,9 +35,15 @@ def main(**kwargs):
             depth=f" - {details['depth']:g} mm deep" if details.get('side_hole_layout')=='all' else ""
             name=f"{family} {details['width']} x {details['height']}{gauge}{depth}"
             note="Female/joined end down; male keys at the top. One connected printed piece."
+        elif details["oobb_type"]=="rail_turn_up":
+            gauge=f"{details['track_spacing']:g} mm pair" if details['width']==4 else "single"
+            name=f"Upturn {details['turn_angle']:g} deg - {details['turn_diameter']:g} mm - {gauge}"
+            note="Flat foot down. Inspect the two nut windows per rail and the rising outlet key."
         else:
             name=f"R90 corner {details['track_spacing']} mm - {details['mount_style'].replace('_',' ')}"
             note="Track face down, as supplied. Outside-load M6 nuts; inspect bridges before use."
+            if details.get('corner_groove_relief',True):
+                note+=f" Permanent cross-path trough relief {details.get('groove_relief_depth',.4):g} mm deep; smooth end arcs retained."
         plates.append(SummaryPlate(
             part_id=part_id,
             name=name,

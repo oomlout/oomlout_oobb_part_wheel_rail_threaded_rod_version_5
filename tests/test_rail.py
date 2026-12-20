@@ -19,7 +19,7 @@ class RailTests(unittest.TestCase):
         subprocess.run([sys.executable, "-c", "import sys; import working_oomp_populate; assert 'webserver.app' not in sys.modules"], check=True, capture_output=True)
 
     def test_agreed_section_and_oobb_lengths(self):
-        for height, length in ((1, 14), (3, 44), (5, 74)):
+        for height, length in ((1, 14), (3, 44), (5, 74), (10, 149), (15, 224)):
             d = dimensions(height=height)
             self.assertEqual(d["width_mm"], 14)
             self.assertEqual(d["length_mm"], length)
@@ -53,7 +53,7 @@ class RailTests(unittest.TestCase):
         with TemporaryDirectory() as temporary, chdir(temporary):
             working_oomp_populate.main(groove_depth=4)
             files = sorted(Path("parts_source").glob("*rail_length*/working.yaml"))
-            self.assertEqual(len(files), 18)
+            self.assertEqual(len(files), 30)
             filament_lengths=[]
             for path in files:
                 import yaml
@@ -69,11 +69,11 @@ class RailTests(unittest.TestCase):
                 self.assertEqual(details["groove_depth"], 4)
                 self.assertEqual(details["depth"], 32.5 if details.get("side_hole_layout")=="all" else 17.5)
                 self.assertEqual(details["oobb_name"], "rail_length")
-            self.assertEqual(sorted(filament_lengths),[1,3,5])
+            self.assertEqual(sorted(filament_lengths),[1,3,5,10,15])
 
     def test_paired_rails_match_corner_gauge_and_skip_end_side_rows(self):
         for width,gauge in ((1,60),(4,60),(4,64)):
-            for height,rows in ((1,[]),(3,[0]),(5,[-15,0,15])):
+            for height,rows in ((1,[]),(3,[0]),(5,[-15,0,15]),(10,[(i-4.5)*15 for i in range(1,9)]),(15,[(i-7)*15 for i in range(1,14)])):
                 d=dimensions(width=width,height=height,track_spacing=gauge)
                 self.assertEqual(d["side_hole_rows"],rows)
                 self.assertEqual(d["rail_width_mm"],14)
@@ -85,7 +85,7 @@ class RailTests(unittest.TestCase):
                     self.assertEqual(len(d["beam_holes"]),3)
                     for x,y in d["beam_holes"]:
                         self.assertEqual(x%15,0)
-                        self.assertEqual(y%15,0)
+                        self.assertEqual((y+(height-1)*15/2)%15,0)
 
     def test_invalid_profiles_fail_before_cad_generation(self):
         for overrides in ({"groove_mouth": 15}, {"corner_radius": 8}, {"hole_diameter": 20}, {"groove_depth": -1}):

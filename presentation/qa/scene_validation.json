@@ -15,7 +15,7 @@
         [
           -228.0,
           -376.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -23,6 +23,14 @@
           213.92735290527344
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -87,7 +95,7 @@
         [
           -37.0,
           -191.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           37.0,
@@ -95,6 +103,14 @@
           49.75
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "60 mm straight 1",
@@ -131,9 +147,9 @@
       },
       "bounds_mm": [
         [
-          -224.0,
+          -225.5,
           -370.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -141,6 +157,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -199,9 +223,9 @@
       },
       "bounds_mm": [
         [
-          -278.0,
+          -279.5,
           -450.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -209,6 +233,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -268,9 +300,9 @@
       },
       "bounds_mm": [
         [
-          -278.0,
+          -279.5,
           -450.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -278,6 +310,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -339,7 +379,7 @@
         [
           -228.0,
           -376.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -347,6 +387,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -408,7 +456,7 @@
         [
           -228.0,
           -376.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           172.0,
@@ -416,6 +464,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
       "production_objects": [
         {
           "name": "R90 64 mm corner",
@@ -473,14 +529,22 @@
         [
           -39.0,
           -37.0,
-          -2.6273269213561434e-06
+          -2.51408005169651e-06
         ],
         [
           39.0,
-          39.0,
+          40.5,
           19.750003814697266
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 20,
+        "resolution": [
+          900,
+          900
+        ]
+      },
       "production_objects": [
         {
           "name": "64 mm straight",
@@ -496,7 +560,7 @@
       },
       "bounds_mm": [
         [
-          -2.0,
+          -3.5,
           -1.726599862195144e-06,
           0.0
         ],
@@ -506,6 +570,14 @@
           19.750015258789062
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 20,
+        "resolution": [
+          900,
+          900
+        ]
+      },
       "production_objects": [
         {
           "name": "64 mm R90 corner",
@@ -532,6 +604,14 @@
           2.640038251876831
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 20,
+        "resolution": [
+          900,
+          900
+        ]
+      },
       "production_objects": []
     },
     "part_rod300": {
@@ -552,6 +632,14 @@
           2.640011787414551
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 20,
+        "resolution": [
+          900,
+          900
+        ]
+      },
       "production_objects": []
     },
     "part_nut": {
@@ -571,7 +659,111 @@
           5.0
         ]
       ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 20,
+        "resolution": [
+          900,
+          900
+        ]
+      },
       "production_objects": []
+    },
+    "reel_upturn_45": {
+      "name": "reel_upturn_45",
+      "counts": {
+        "printed_track": 3,
+        "hardware_nut": 4,
+        "hardware_rod": 2,
+        "thread_detail": 2,
+        "catalogue_reel": 1,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -39.0,
+          -155.0,
+          -2.51408005169651e-06
+        ],
+        [
+          39.0,
+          134.2468719482422,
+          213.92735290527344
+        ]
+      ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
+      "production_objects": [
+        {
+          "name": "Upturn",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
+    },
+    "reel_upturn_90": {
+      "name": "reel_upturn_90",
+      "counts": {
+        "printed_track": 3,
+        "hardware_nut": 4,
+        "hardware_rod": 2,
+        "thread_detail": 2,
+        "catalogue_reel": 1,
+        "setting": 1
+      },
+      "bounds_mm": [
+        [
+          -39.0,
+          -155.0,
+          -2.51408005169651e-06
+        ],
+        [
+          39.0,
+          143.92735290527344,
+          213.92735290527344
+        ]
+      ],
+      "render_settings": {
+        "device": "GPU",
+        "samples": 40,
+        "resolution": [
+          1800,
+          1250
+        ]
+      },
+      "production_objects": [
+        {
+          "name": "Upturn",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach 1",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        },
+        {
+          "name": "Approach 2",
+          "part_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
+          "source": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl"
+        }
+      ]
     }
   },
   "contacts": {

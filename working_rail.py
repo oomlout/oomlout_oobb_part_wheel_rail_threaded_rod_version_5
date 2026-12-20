@@ -24,10 +24,11 @@ def dimensions(**kwargs):
     side_hole_layout = kwargs.get("side_hole_layout", "interior")
     cross_hole_centre_height = kwargs.get("cross_hole_centre_height", hole_centre_height)
     end_keys = kwargs.get("end_keys", True)
-    key_width = kwargs.get("key_width", 6)
-    key_height = kwargs.get("key_height", 2)
-    key_bottom = kwargs.get("key_bottom", 1)
-    key_depth = kwargs.get("key_depth", 2)
+    key_width = kwargs.get("key_width", 14)
+    key_height = kwargs.get("key_height", 3)
+    key_bottom = kwargs.get("key_bottom", 0)
+    key_depth = kwargs.get("key_depth", 3.5)
+    key_tip_height = kwargs.get("key_tip_height", 1)
     key_anchor = kwargs.get("key_anchor", 2)
     key_print_clearance = kwargs.get("key_print_clearance", .2)
     key_min_web = kwargs.get("key_min_web", 1)
@@ -67,12 +68,12 @@ def dimensions(**kwargs):
     key_socket_top_height=key_z_offset+key_socket_top
     if end_keys:
         if any(not math.isfinite(value) or value<=0 for value in
-                (key_width,key_height,key_bottom,key_depth,key_anchor,key_min_web)) or key_print_clearance<0:
+                (key_width,key_height,key_depth,key_anchor,key_min_web)) or key_print_clearance<0:
             raise ValueError("Key dimensions must be positive; clearance must be non-negative")
-        if key_width+2*key_clearance>=rail_width_mm:
+        if key_bottom!=0 or not 0<key_tip_height<key_height:
+            raise ValueError("Rounded-foot keys start at zero and need a positive tapered nose")
+        if key_width>rail_width_mm:
             raise ValueError("Key must fit inside the rail width")
-        if key_bottom_height<corner_radius and (key_width/2)**2+(corner_radius-key_bottom_height)**2>=corner_radius**2:
-            raise ValueError("Key must fit inside the rounded rail foot")
         if key_socket_top_height>hole_centre_height-diameter/2-key_min_web:
             raise ValueError("Key socket leaves too little material below the M6 bore")
         if key_depth+key_clearance+key_anchor>=length_mm:
@@ -115,13 +116,13 @@ def dimensions(**kwargs):
                 beam_holes.append([x,row])
     result.update(width_mm=width_mm, length_mm=length_mm, body_height=body_height,
                   end_keys=end_keys,key_width=key_width,key_height=key_height,
-                  key_bottom=key_bottom,key_depth=key_depth,key_anchor=key_anchor,
+                  key_bottom=key_bottom,key_depth=key_depth,key_anchor=key_anchor,key_tip_height=key_tip_height,
                   key_print_clearance=key_print_clearance,key_clearance_actual=key_clearance,
-                  key_socket_width=key_width+2*key_clearance,
+                  key_socket_width=rail_width_mm+2*key_clearance,
                   key_socket_depth=key_depth+key_clearance,key_socket_top=key_socket_top,
                   key_min_web=key_min_web,total_length_mm=length_mm+(key_depth if end_keys else 0),mode=mode,
                   key_z_offset=key_z_offset,key_bottom_height=key_bottom_height,
-                  key_socket_floor=key_z_offset,key_socket_top_height=key_socket_top_height,
+                  key_socket_floor=key_z_offset-key_clearance,key_socket_top_height=key_socket_top_height,
                   rail_width_mm=rail_width_mm,rail_centres=rail_centres,
                   track_spacing=track_spacing if width==4 else None,
                   beam_rows=beam_rows,beam_holes=beam_holes,beam_width=beam_width,

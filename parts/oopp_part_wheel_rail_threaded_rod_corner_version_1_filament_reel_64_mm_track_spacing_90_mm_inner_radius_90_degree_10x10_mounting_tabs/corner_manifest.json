@@ -3,6 +3,7 @@
     "base_depth": 3,
     "base_units": 10,
     "corner_angle": 90,
+    "corner_groove_relief": true,
     "corner_radius": 7,
     "corner_radius_candidates": [
       60,
@@ -14,26 +15,37 @@
     "corner_radius_inner": 90,
     "corner_radius_reference": "inner_groove_centreline",
     "depth": 19.5,
+    "edge_radius": 1.5,
     "end_keys": true,
     "full_plate_pattern": "10x10_m6",
     "groove_depth": 6,
     "groove_mouth": 12,
     "groove_radius": 3.5,
+    "groove_relief_cross_length": 1.4,
+    "groove_relief_cross_width": 0.8,
+    "groove_relief_depth": 0.4,
+    "groove_relief_end_margin": 30,
+    "groove_relief_land": 1.2,
+    "groove_relief_pitch": 3.0,
+    "groove_relief_step_height": 0.2,
+    "groove_relief_width": 4.8,
     "height": 1,
     "hole_centre_height": 7.5,
     "hole_diameter": 6,
     "hole_diameter_print": null,
     "inside_tabs": true,
-    "join_height": 13,
-    "join_length": 30,
+    "join_height": 19.5,
+    "join_length": 75,
+    "join_length_inner": 60,
     "join_width": 18,
     "key_anchor": 2,
-    "key_bottom": 1,
-    "key_depth": 2,
-    "key_height": 2,
-    "key_interface": "underside_female_start_male_finish",
+    "key_bottom": 0,
+    "key_depth": 3.5,
+    "key_height": 3,
+    "key_interface": "rounded_foot_notch_female_start_male_finish",
     "key_print_clearance": 0.2,
-    "key_width": 6,
+    "key_tip_height": 1,
+    "key_width": 14,
     "m3_edge_wall": 3,
     "m3_hole_ligament": 2,
     "middle_brace_angles": [
@@ -54,13 +66,16 @@
     "outside_tabs": true,
     "print_orientation": "track_face_down",
     "radius_selection_status": "r90_locked",
+    "rear_bearing_depth": 5,
+    "rear_face_clearance": 1,
     "run_scad": true,
     "run_solidcraft": false,
     "side_holes": true,
-    "socket_depth": 60,
+    "socket_depth": 90,
+    "socket_depth_inner": 75,
     "status": "prototype",
     "tab_corner_radius": 7,
-    "tab_end_overlap": 1,
+    "tab_end_overlap": 2.5,
     "tab_grouping": "collinear_oobb_plates",
     "tab_reach": 15,
     "tab_width": 29,
@@ -89,13 +104,13 @@
     "length_mm": 14,
     "body_height": 19.5,
     "key_clearance_actual": 0,
-    "key_socket_width": 6,
-    "key_socket_depth": 2,
+    "key_socket_width": 18,
+    "key_socket_depth": 3.5,
     "key_socket_top": 3,
     "key_min_web": 1,
-    "total_length_mm": 16,
+    "total_length_mm": 17.5,
     "key_z_offset": 0,
-    "key_bottom_height": 1,
+    "key_bottom_height": 0,
     "key_socket_floor": 0,
     "key_socket_top_height": 3,
     "rail_width_mm": 14,
@@ -124,6 +139,24 @@
     "radius_outer": 154,
     "base_mm": 149,
     "base_centre": 67.5,
+    "join_total_length_inner": 65,
+    "join_total_length": 80,
+    "rear_bearing_faces": [
+      {
+        "radius": 90,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75,
+        "curve_clearance": 9.0
+      },
+      {
+        "radius": 154,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90,
+        "curve_clearance": 5.282427733659773
+      }
+    ],
     "nut_af": 9.993933159672421,
     "nut_roof": 0.9530334201637896,
     "bridge_width": 14,
@@ -5200,10 +5233,10 @@
       172.0
     ],
     "bounds_min_xy": [
-      -2,
+      -3.5,
       0
     ],
-    "key_to_nut_wall": 13,
+    "key_to_nut_wall": 11.5,
     "joins": [
       {
         "name": "inner_start",
@@ -5213,7 +5246,10 @@
           0
         ],
         "rotation_z": 0,
-        "loading_sign": -1
+        "loading_sign": -1,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75
       },
       {
         "name": "outer_start",
@@ -5223,7 +5259,10 @@
           0
         ],
         "rotation_z": 0,
-        "loading_sign": 1
+        "loading_sign": 1,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90
       },
       {
         "name": "inner_finish",
@@ -5233,7 +5272,10 @@
           0
         ],
         "rotation_z": -90,
-        "loading_sign": 1
+        "loading_sign": 1,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75
       },
       {
         "name": "outer_finish",
@@ -5243,14 +5285,20 @@
           0
         ],
         "rotation_z": -90,
-        "loading_sign": -1
+        "loading_sign": -1,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90
       }
-    ]
+    ],
+    "groove_relief_enabled": false,
+    "groove_relief_min_web": 3
   },
   "printable": {
     "base_depth": 3,
     "base_units": 10,
     "corner_angle": 90,
+    "corner_groove_relief": true,
     "corner_radius": 7,
     "corner_radius_candidates": [
       60,
@@ -5262,26 +5310,37 @@
     "corner_radius_inner": 90,
     "corner_radius_reference": "inner_groove_centreline",
     "depth": 19.5,
+    "edge_radius": 1.5,
     "end_keys": true,
     "full_plate_pattern": "10x10_m6",
     "groove_depth": 6,
     "groove_mouth": 12,
     "groove_radius": 3.5,
+    "groove_relief_cross_length": 1.4,
+    "groove_relief_cross_width": 0.8,
+    "groove_relief_depth": 0.4,
+    "groove_relief_end_margin": 30,
+    "groove_relief_land": 1.2,
+    "groove_relief_pitch": 3.0,
+    "groove_relief_step_height": 0.2,
+    "groove_relief_width": 4.8,
     "height": 1,
     "hole_centre_height": 7.5,
     "hole_diameter": 6,
     "hole_diameter_print": null,
     "inside_tabs": true,
-    "join_height": 13,
-    "join_length": 30,
+    "join_height": 19.75,
+    "join_length": 75,
+    "join_length_inner": 60,
     "join_width": 18,
     "key_anchor": 2,
-    "key_bottom": 1,
-    "key_depth": 2,
-    "key_height": 2,
-    "key_interface": "underside_female_start_male_finish",
+    "key_bottom": 0,
+    "key_depth": 3.5,
+    "key_height": 3,
+    "key_interface": "rounded_foot_notch_female_start_male_finish",
     "key_print_clearance": 0.2,
-    "key_width": 6,
+    "key_tip_height": 1,
+    "key_width": 14,
     "m3_edge_wall": 3,
     "m3_hole_ligament": 2,
     "middle_brace_angles": [
@@ -5302,13 +5361,16 @@
     "outside_tabs": true,
     "print_orientation": "track_face_down",
     "radius_selection_status": "r90_locked",
+    "rear_bearing_depth": 5,
+    "rear_face_clearance": 1,
     "run_scad": true,
     "run_solidcraft": false,
     "side_holes": true,
-    "socket_depth": 60,
+    "socket_depth": 90,
+    "socket_depth_inner": 75,
     "status": "prototype",
     "tab_corner_radius": 7,
-    "tab_end_overlap": 1,
+    "tab_end_overlap": 2.5,
     "tab_grouping": "collinear_oobb_plates",
     "tab_reach": 15,
     "tab_width": 29,
@@ -5337,14 +5399,14 @@
     "length_mm": 14,
     "body_height": 19.75,
     "key_clearance_actual": 0.2,
-    "key_socket_width": 6.4,
-    "key_socket_depth": 2.2,
+    "key_socket_width": 18.4,
+    "key_socket_depth": 3.7,
     "key_socket_top": 3.2,
     "key_min_web": 1,
-    "total_length_mm": 16,
+    "total_length_mm": 17.5,
     "key_z_offset": 0,
-    "key_bottom_height": 1,
-    "key_socket_floor": 0,
+    "key_bottom_height": 0,
+    "key_socket_floor": -0.2,
     "key_socket_top_height": 3.2,
     "rail_width_mm": 14,
     "rail_centres": [
@@ -5372,6 +5434,24 @@
     "radius_outer": 154,
     "base_mm": 149,
     "base_centre": 67.5,
+    "join_total_length_inner": 65,
+    "join_total_length": 80,
+    "rear_bearing_faces": [
+      {
+        "radius": 90,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75,
+        "curve_clearance": 9.0
+      },
+      {
+        "radius": 154,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90,
+        "curve_clearance": 5.282427733659773
+      }
+    ],
     "nut_af": 10.243781488664231,
     "nut_roof": 1.0781092556678846,
     "bridge_width": 14,
@@ -10448,10 +10528,10 @@
       172.0
     ],
     "bounds_min_xy": [
-      -2,
+      -3.5,
       0
     ],
-    "key_to_nut_wall": 12.8,
+    "key_to_nut_wall": 11.3,
     "joins": [
       {
         "name": "inner_start",
@@ -10461,7 +10541,10 @@
           0
         ],
         "rotation_z": 0,
-        "loading_sign": -1
+        "loading_sign": -1,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75
       },
       {
         "name": "outer_start",
@@ -10471,7 +10554,10 @@
           0
         ],
         "rotation_z": 0,
-        "loading_sign": 1
+        "loading_sign": 1,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90
       },
       {
         "name": "inner_finish",
@@ -10481,7 +10567,10 @@
           0
         ],
         "rotation_z": -90,
-        "loading_sign": 1
+        "loading_sign": 1,
+        "length": 60,
+        "total_length": 65,
+        "socket_depth": 75
       },
       {
         "name": "outer_finish",
@@ -10491,9 +10580,14 @@
           0
         ],
         "rotation_z": -90,
-        "loading_sign": -1
+        "loading_sign": -1,
+        "length": 75,
+        "total_length": 80,
+        "socket_depth": 90
       }
-    ]
+    ],
+    "groove_relief_enabled": true,
+    "groove_relief_min_web": 2.6
   },
-  "source_stl_sha256": "13b6e533fd94027ece8207a20b80f1a6573802c113fee536f609ec747c2baa83"
+  "source_stl_sha256": "65d91a743610d27013ab09d280cc64555b6049530374da6898061184ccb6bb9a"
 }

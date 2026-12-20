@@ -1,0 +1,113 @@
+beam_depth: 3
+beam_width: 14
+corner_radius: 7
+depth: 19.5
+edge_radius: 1.5
+end_keys: true
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+key_anchor: 2
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
+key_print_clearance: 0.2
+key_tip_height: 1
+key_width: 14
+native_export_status: scad_only_vertical_sweep
+nut_depth_extra: 1
+nut_front: 15
+nut_overhang: true
+oobb_details:
+  beam_depth: 3
+  beam_width: 14
+  corner_radius: 7
+  depth: 19.5
+  edge_radius: 1.5
+  end_keys: true
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_anchor: 2
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
+  key_print_clearance: 0.2
+  key_tip_height: 1
+  key_width: 14
+  native_export_status: scad_only_vertical_sweep
+  nut_depth_extra: 1
+  nut_front: 15
+  nut_overhang: true
+  oobb_name: rail_turn_up
+  oobb_type: rail_turn_up
+  print_orientation: flat_base_down
+  run_scad: true
+  run_solidcraft: false
+  side_holes: true
+  status: prototype
+  taxonomy_1: oopp
+  taxonomy_10: filament_reel
+  taxonomy_11: 64_mm_track_spacing
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_turn_up
+  taxonomy_7: 4_width
+  taxonomy_8: 200_mm_diameter
+  taxonomy_9: 45_degree
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  turn_angle: 45
+  turn_bearing: 60
+  turn_clearance: 0
+  turn_diameter: 200
+  turn_tangent: 30
+  turn_tread: 2.2
+  turn_window: 10
+  web: 3
+  width: 4
+oobb_name: rail_turn_up
+oobb_type: rail_turn_up
+print_orientation: flat_base_down
+run_scad: true
+run_solidcraft: false
+side_holes: true
+status: prototype
+taxonomy_1: oopp
+taxonomy_10: filament_reel
+taxonomy_11: 64_mm_track_spacing
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: rail_turn_up
+taxonomy_7: 4_width
+taxonomy_8: 200_mm_diameter
+taxonomy_9: 45_degree
+track_family: filament_reel
+track_spacing: 64
+track_spacing_datum: groove_centre_to_groove_centre
+turn_angle: 45
+turn_bearing: 60
+turn_clearance: 0
+turn_diameter: 200
+turn_tangent: 30
+turn_tread: 2.2
+turn_window: 10
+web: 3
+width: 4

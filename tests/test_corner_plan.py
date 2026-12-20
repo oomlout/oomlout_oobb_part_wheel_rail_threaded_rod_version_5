@@ -53,7 +53,7 @@ class CornerPlanTests(unittest.TestCase):
                     self.assertEqual(details["status"], "prototype")
                     self.assertEqual(details["mount_level"], "rail_lips")
                     self.assertEqual(details["nut_front"],15)
-                    self.assertEqual(details["join_length"],30)
+                    self.assertEqual(details["join_length"],75)
 
     def test_svg_output_is_valid_xml(self):
         layout = working_corner_plan.layout_svg()

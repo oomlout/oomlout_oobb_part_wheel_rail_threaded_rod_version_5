@@ -59,6 +59,14 @@ def write_drawings(**kwargs):
         for tab in d["tabs"]:
             vertices = " ".join(f"{x(a)},{y(b)}" for a,b in tab["points"])
             svg += f'<polygon points="{vertices}" fill="#00B1B7"/>'
+        for join in d['joins']:
+            angle=math.radians(join['rotation_z'])
+            points=[]
+            for a,b in ((-d['join_width']/2,0),(d['join_width']/2,0),(d['join_width']/2,join['total_length']),(-d['join_width']/2,join['total_length'])):
+                px=join['position'][0]+a*math.cos(angle)-b*math.sin(angle)
+                py=join['position'][1]+a*math.sin(angle)+b*math.cos(angle)
+                points.append(f'{x(px)},{y(py)}')
+            svg+=f'<polygon points="{" ".join(points)}" fill="#99d9d5" stroke="#4b7773"/>'
         all_holes=[]
         for point in d["plate_holes"]+d["mounting_holes"]:
             if point not in all_holes:
@@ -87,16 +95,21 @@ def write_drawings(**kwargs):
                 points.append(f"{px},{py}")
             svg += f'<polygon points="{" ".join(points)}" fill="none" stroke="#914e7d" stroke-width="2" stroke-dasharray="5 3"/>'
             a,b=placed(0,0)
-            c,e=placed(0,d["socket_depth"])
+            c,e=placed(0,join["socket_depth"])
             svg += f'<path d="M{a},{b} L{c},{e}" stroke="#914e7d" stroke-width="3" stroke-dasharray="4 3"/>'
+            a,b=placed(-d['join_width']/2,join['total_length'])
+            c,e=placed(d['join_width']/2,join['total_length'])
+            svg+=f'<path d="M{a},{b} L{c},{e}" stroke="#914e7d" stroke-width="5"/>'
         notes = []
         notes.append(f"Inner / outer groove R{d['radius_inner']:g} / R{d['radius_outer']:g}")
         notes.append(f"Groove spacing {d['track_spacing']:g} mm centre to centre")
         notes.append("Groove depth 6 mm; root R3.5")
-        notes.append(f"Print rod sockets Ø{d['hole_diameter_actual']:g} × {d['socket_depth']:g} mm deep")
+        notes.append(f"Print rod sockets Ø{d['hole_diameter_actual']:g} mm; inner {d['socket_depth_inner']:g} / outer {d['socket_depth']:g}")
         notes.append("Four outside-loaded M6 hex nuts")
         notes.append(f"Nut pocket starts {d['nut_front']:g} mm behind each face")
-        notes.append("Thicker nut pockets; OOBB overhang=True")
+        notes.append(f"Rear faces: inner {d['join_total_length_inner']:g} / outer {d['join_total_length']:g} mm")
+        notes.append("Purple end lines: exposed flat bearing faces")
+        notes.append(f"Plate corners R{d['tab_corner_radius']:g}; exposed edges R{d['edge_radius']:g}")
         notes.append("Four trestles contained between the rails")
         notes.append(f"{len(d['tabs'])} combined OOBB plates; R7 corners")
         notes.append(f"Lip-level supports: {d['base_depth']:g} mm thick")
@@ -110,6 +123,11 @@ def write_drawings(**kwargs):
         (entry["folder"] / "corner_plan.svg").write_text(svg+"</svg>",encoding="utf-8")
         from working_end_key import write_drawing
         write_drawing(entry["folder"],d)
+        from working_corner_bearing import write_drawing as write_bearing_drawing
+        write_bearing_drawing(entry['folder'],d)
+        if d['groove_relief_enabled']:
+            from working_corner_relief import write_drawing as write_relief_drawing
+            write_relief_drawing(entry['folder'],d)
 
 
 def verify_mesh(path, details, **kwargs):
@@ -136,10 +154,27 @@ def verify_mesh(path, details, **kwargs):
         for degrees in (30,45,60):
             angle = math.radians(degrees)
             point = [radius*math.cos(angle),radius*math.sin(angle)]
-            probe("groove_floor_solid",[*point,d["groove_floor"]-.25],True)
+            probe("groove_floor_solid",[*point,d["groove_floor"]-(d["groove_relief_depth"] if d["groove_relief_enabled"] else 0)-.25],True)
             probe("groove_floor_void",[*point,d["groove_floor"]+.25],False)
             edge = radius+6.5
             probe("lip_solid",[edge*math.cos(angle),edge*math.sin(angle),d["body_height"]-.1],True)
+        if d['groove_relief_enabled']:
+            from working_corner import groove_relief_cells
+            cells=groove_relief_cells(d,radius)
+            for cell in cells[::max(1,len(cells)//4)]:
+                angle=cell['angle']
+                def place_root(across,along,z):
+                    return [cell['position'][0]+across*math.cos(angle)-along*math.sin(angle),
+                            cell['position'][1]+across*math.sin(angle)+along*math.cos(angle),z]
+                floor=d['groove_floor']
+                probe('deep_cross_slot',place_root(0,0,floor-d['groove_relief_depth']+.1),False)
+                probe('deep_slot_retained_web',place_root(0,0,floor-d['groove_relief_depth']-.15),True)
+                probe('first_step_cross_slot',place_root(1.2,0,floor-.1),False)
+                probe('first_step_floor',place_root(1.2,0,floor-d['groove_relief_step_height']-.1),True)
+                rib_angle=angle+d['groove_relief_pitch']/radius/2
+                probe('retained_cross_rib',[radius*math.cos(rib_angle),radius*math.sin(rib_angle),floor-.1],True)
+            for angle in (d['groove_relief_end_margin']/radius/2,math.pi/2-d['groove_relief_end_margin']/radius/2):
+                probe('join_arc_not_relieved',[radius*math.cos(angle),radius*math.sin(angle),d['groove_floor']-.1],True)
     for join in d["joins"]:
         angle = math.radians(join["rotation_z"])
         def place(a,b,z):
@@ -148,6 +183,19 @@ def verify_mesh(path, details, **kwargs):
         depth = d["nut_front"]+d["nut_depth"]/2
         probe(join["name"]+"_rod_socket",place(0,1.5,z),False)
         probe(join["name"]+"_rod_overrun",place(0,d["nut_front"]+d["nut_depth"]+10,z),False)
+        rear=join['total_length']
+        probe('rounded_join_lower_edge',place(d['join_width']/2-.25,rear-5,.25),False)
+        probe('retained_join_side',place(d['join_width']/2-.25,rear-5,d['edge_radius']+.25),True)
+        for distance in (rear-.1,rear+.1,rear+5.5):
+            probe('rear_rod_through',place(0,distance,z),False)
+        for degrees in range(0,360,15):
+            theta=math.radians(degrees)
+            for radius in (4,5.75):
+                a=radius*math.cos(theta)
+                height=z+radius*math.sin(theta)
+                probe('flat_rear_nut_bearing',place(a,rear-.1,height),True)
+                probe('rear_nut_clearance',place(a,rear+.1,height),False)
+                probe('rear_nut_clearance',place(a,rear+5.5,height),False)
         probe(join["name"]+"_front_wall",place(4.5,1.5,z),True)
         for distance in (3,7.5,d["nut_front"]-.25):
             for transverse in (-4.5,4.5):
@@ -162,10 +210,17 @@ def verify_mesh(path, details, **kwargs):
             key_z=d["key_bottom"]+d["key_height"]/4
             if join["name"].endswith("start"):
                 probe("female_end_key",place(0,d["key_depth"]/2,key_z),False)
+                probe('notch_exact_depth_rear_wall',place(0,d['key_socket_depth']+.05,key_z),True)
+                for across in (-8.5,-4.5,4.5,8.5):
+                    probe('full_width_notch_open',place(across,d['key_depth']/2,1.8),False)
                 probe("key_to_nut_wall",place(0,(d["key_socket_depth"]+d["nut_front"])/2,key_z),True)
                 probe("key_socket_roof",place(0,d["key_depth"]/2,d["key_socket_top"]+.4),True)
             else:
                 probe("male_end_key",place(0,-d["key_depth"]/2,key_z),True)
+                for across in (0,2,4):
+                    foot=d['corner_radius']-(d['corner_radius']**2-across**2)**.5
+                    probe('rounded_tongue_underside_void',place(across,-d['key_depth']/2,foot-.15),False)
+                    probe('rounded_tongue_underside_solid',place(across,-d['key_depth']/2,foot+.15),True)
                 probe("male_end_key_top",place(0,-d["key_depth"]/2,d["key_bottom"]+d["key_height"]+.3),False)
             for across,along,z_sample in mating_samples(d):
                 female=join["name"].endswith("start")
@@ -191,6 +246,9 @@ def verify_mesh(path, details, **kwargs):
             rim=oobb.gv("hole_radius_m3",mode)+2
             probe("m3_retained_surround",[x+rim*dx,y+rim*dy,z],True)
     if d["mount_style"]=="base_plate":
+        probe('rounded_plate_top_edge',[-6.75,67.5,d['body_height']-.25],False)
+        probe('rounded_plate_bottom_edge',[-6.75,67.5,d['body_height']-d['base_depth']+.25],False)
+        probe('retained_plate_edge_middle',[-6.75,67.5,d['body_height']-d['base_depth']/2],True)
         for x,y in ((0,0),(0,135),(135,0),(135,135)):
             probe("full_plate_corner_grid_hole",[x,y,d["body_height"]-1.5],False)
         probe("rail_covers_intersecting_plate_hole",[60,60,d["body_height"]-1.5],True)
@@ -202,9 +260,13 @@ def verify_mesh(path, details, **kwargs):
     return {"file":str(path.relative_to(PROJECT)),"watertight":True,"single_solid":True,
             "bounds_mm":original_bounds.tolist(),"geometry_probes_passed":len(ddict_probes),
             "nut_roof_mm":d["nut_roof"],"nut_front_mm":d["nut_front"],"join_boss_length_mm":d["join_length"],
+            "rear_bearing_face_mm":d['join_total_length'],"rear_bearing_face_inner_mm":d['join_total_length_inner'],
+            "edge_radius_mm":d['edge_radius'],"plate_corner_radius_mm":d['tab_corner_radius'],"rod_passage_mm":d['socket_depth'],
             "mounting_holes":len(d["mounting_holes"]),"plate_grid_positions":len(d["plate_holes"]),
             "combined_mounting_plates":len(d["tabs"]),"m3_holes":len(d["m3_holes"]),
-            "volume_mm3":float(mesh.volume),"orientation":mode}
+            "volume_mm3":float(mesh.volume),"orientation":mode,
+            "groove_relief_enabled":d['groove_relief_enabled'],
+            "groove_relief_min_web_mm":d['groove_relief_min_web']}
 
 
 def verify_all(**kwargs):
@@ -243,10 +305,19 @@ def main(**kwargs):
         folder = entry["folder"]
         directory = PROJECT/"build/presentation"/folder.name
         directory.mkdir(parents=True,exist_ok=True)
-        key = hashlib.sha256((folder/"true.stl").read_bytes()+(scripts/"render_catalogue.py").read_bytes()).hexdigest()
+        source=folder/'true.stl'
+        printable=parameters(entry['part']['oobb_details'],mode='3dpr')
+        if printable['groove_relief_enabled']:
+            mesh=trimesh.load_mesh(folder/'3dpr.stl')
+            flip=trimesh.transformations.rotation_matrix(math.pi,[1,0,0])
+            flip[2,3]=printable['body_height']
+            mesh.apply_transform(np.linalg.inv(flip))
+            source=directory/'presentation_source.stl'
+            mesh.export(source)
+        key = hashlib.sha256(source.read_bytes()+(scripts/"render_catalogue.py").read_bytes()).hexdigest()
         keyfile = directory/"render_key.txt"
         if force or not keyfile.is_file() or keyfile.read_text()!=key or not all((directory/f"{view}.png").is_file() for view in ("angle","top")):
-            ddict_jobs.append({"source":str(folder/"true.stl"),"directory":str(directory),"key":key})
+            ddict_jobs.append({"source":str(source),"directory":str(directory),"key":key})
     if render and ddict_jobs:
         jobfile = PROJECT/"build/presentation/corner_jobs.json"
         jobfile.write_text(json.dumps(ddict_jobs,indent=2),encoding="utf-8")
@@ -259,7 +330,8 @@ def main(**kwargs):
         d = parameters(details,mode="3dpr")
         nominal = parameters(details,mode="true")
         label = f"R90 corner — {details['track_family']} — {d['mount_style']}"
-        mesh = trimesh.load_mesh(folder/"true.stl")
+        presentation_source=PROJECT/'build/presentation'/folder.name/'presentation_source.stl'
+        mesh = trimesh.load_mesh(presentation_source if d['groove_relief_enabled'] else folder/'true.stl')
         if render:
             style.sheet(PROJECT/"build/presentation"/folder.name,folder/"corner_presentation.png",label,mesh.extents.tolist())
         readme = f'''# {label}
@@ -274,9 +346,9 @@ Two 90° rails for a single rigid axle/reel, at **{d['track_spacing']:g} mm groo
 
 Adjacent collinear mounting holes share single OOBB plates: {len(d['tabs'])} rounded rectangles carry {len(d['outside_holes'])} outer and {len(d['inside_holes'])} inner M6 positions, selected within {d['tab_reach']:g} mm of the rail edges. Every outline uses **R7 corners** and integer OOBB proportions (15 × units − 1 mm). Rounded end corners overlap the curved rail by at least {d['tab_end_overlap']:g} mm radially; the common groove cutters keep both running channels open. All M6 centres retain the global 15 mm lattice. **{len(d['m3_holes'])} M3 holes** are inset into these added plates, with shared OOBB Ø3 nominal / Ø3.6 print sizes, at least {d['m3_edge_wall']:g} mm material to the plate edge and {d['m3_hole_ligament']:g} mm between neighbouring holes. M3 positions prefer the 7.5 mm global lattice; isolated angled plates can use a local 7.5 mm offset. The full plate is drilled with all 100 standard positions as its own OOBB group; joining rail solids cover intersecting grid holes so the running lips are preserved. Thus not every plate position is an exposed through-hole. Assembled envelope is {' × '.join(f'{v:g}' for v in mesh.extents)} mm; rails/added plates project beyond the nominal deck.
 
-**Joins:** four Ø{d['hole_diameter_actual']:g} mm straight rod passages, {d['socket_depth']:g} mm long, centred 7.5 mm above the rail bottom. Each has a thicker M6 hex nut pocket beginning {d['nut_front']:g} mm behind its join face. Load nuts from outside the track pair (inner-track slots open toward the centre, outer-track slots outward), then insert threaded rods through the adjacent straight rails. The 60 mm clearance cut extends well beyond each nut and opens out as the curved rail leaves the tangent; it is not a 15 mm blind stop. Extremely long rods can still meet another part of the assembly. Nut primitives use `overhang=True` and shared OOBB allowance, with 1 mm added pocket depth. The print pocket is {d['nut_depth']:g} mm long and {d['nut_af']:.3f} mm across flats, plus 0.1 mm loading-slot height clearance. Minimum slot roof below the groove is {d['nut_roof']:.3f} mm.
+**Joins:** four Ø{d['hole_diameter_actual']:g} mm straight rod passages, inner {d['socket_depth_inner']:g} / outer {d['socket_depth']:g} mm long, centred 7.5 mm above the rail bottom. Each has a thicker M6 hex nut pocket beginning {d['nut_front']:g} mm behind its join face. Load nuts from outside the track pair (inner-track slots open toward the centre, outer-track slots outward), then insert threaded rods through the adjacent straight rails. The straight blocks extend inner {d['join_length_inner']:g} / outer {d['join_length']:g} mm plus {d['rear_bearing_depth']:g} mm rear pads, placing flat nut faces at {d['join_total_length_inner']:g}/{d['join_total_length']:g} mm. Exposed upper/lower edges use R{d['edge_radius']:g} rounds and plate plan corners use R{d['tab_corner_radius']:g}; mating faces remain square. They reach the rail-lip plane for face-down printing. Both rod passages extend through their respective rear faces. A rear nut can clamp against the exposed face as an alternative to the captive pocket; allow extra rod length for the rear face, nut and protrusion. Selected mounting holes remain open through the longer blocks, but crossing vertical bolts and longitudinal rods cannot occupy the same crossing. [Rear bearing detail](rear_bearing.svg). Extremely long rods can still meet another part of the assembly. Nut primitives use `overhang=True` and shared OOBB allowance, with 1 mm added pocket depth. The print pocket is {d['nut_depth']:g} mm long and {d['nut_af']:.3f} mm across flats, plus 0.1 mm loading-slot height clearance. Minimum slot roof below the groove is {d['nut_roof']:.3f} mm.
 
-**Underside keys:** both tracks have female pockets at their Y=0 start faces and male tongues at their X=0 finish faces, matching every straight rail. Tongues project {d['key_depth']:g} mm beyond the finish face, are {d['key_width']:g} mm wide and {d['key_height']:g} mm high at the root, and start {d['key_bottom']:g} mm above the bottom. Their upper face slopes toward the tip (45° at defaults), forming a progressive overhang in the face-down print. Pockets open underneath with {d['key_clearance_actual']:g} mm print clearance on each side, above and behind. There is {d['key_to_nut_wall']:g} mm of axial material before the nut pocket; the M6 rod bore stays clear. [Common key interface SVG](end_key.svg).
+**Underside keys:** both tracks have full-width open notches at their Y=0 start faces and male tongues at their X=0 finish faces, matching every straight rail. Tongues project {d['key_depth']:g} mm beyond the finish face, are {d['key_width']:g} mm wide and {d['key_height']:g} mm high at the root, and start {d['key_bottom']:g} mm above the bottom. Their upper face slopes toward the tip ({math.degrees(math.atan2(d['key_height']-d['key_tip_height'],d['key_depth'])):.1f}° at these dimensions), forming a progressive overhang in the face-down print. Pockets open underneath with {d['key_clearance_actual']:g} mm print clearance on each side, above and behind. There is {d['key_to_nut_wall']:g} mm of axial material before the nut pocket; the M6 rod bore stays clear. [Common key interface SVG](end_key.svg).
 
 **Print:** the supplied `3dpr.stl` is track-face-down, with the deck/bridges and rail lips on Z=0. The grooves remain open and close with short bridges above the bed; no suspended full plate is present. No support geometry is included. Physical bridge quality, nut insertion and rod fit need a trial print. Lip-level material between the rails must also clear the chosen reel/axle.
 

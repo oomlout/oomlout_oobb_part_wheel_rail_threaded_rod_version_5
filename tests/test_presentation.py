@@ -36,7 +36,7 @@ class PresentationTests(unittest.TestCase):
 
     def test_make_all_action_stage_publishes_after_geometry(self):
         calls=[]
-        names=('working_publish','working_3mf','working_presentation','working_documentation')
+        names=('working_publish','working_3mf','working_corner_toolpaths','working_presentation','working_documentation')
         def stage(name): return SimpleNamespace(main=lambda **options:calls.append((name,options)))
         with patch.dict(sys.modules,{name:stage(name) for name in names}):
             working_action.main(filter='test')

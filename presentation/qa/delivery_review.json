@@ -3,142 +3,232 @@
   "delivered_3mf_files": [
     {
       "path": "output/main/working.3mf",
-      "sha256": "75c021fe3bd5bd674f9a21d3ae1683a2411a99c807377f5fa236ce67bb2a76e2",
+      "sha256": "dc2a9f833cd0d4553dce8fc34532a8613b381a59a9ebe687df2d95e2cf6b33c0",
       "sliced_plates": 9
     },
     {
       "path": "output/main/working_2.3mf",
-      "sha256": "1b175f56d4de02d16ddc332ce64356e146f3e3c97b4a29adf8d4840068199cfb",
+      "sha256": "643f17f5f63e8066dd9d6699eeafbcc364588af5b3770d91b3d422a201a88361",
       "sliced_plates": 9
     },
     {
       "path": "output/main/working_3.3mf",
-      "sha256": "62c0bab57fd7a07da3301e01fa7e14a67d308a77089d320aed609586f65b0874",
-      "sliced_plates": 7
+      "sha256": "fc54ed1686fc8702e85a9cf7f3a6917c3ea5b54ecad8f72751e9f63f54c2a8fb",
+      "sliced_plates": 9
+    },
+    {
+      "path": "output/main/working_4.3mf",
+      "sha256": "537206897f89e5b1c978f929056267bd49c82bbf719237a6cdf0d4e64819b0b4",
+      "sliced_plates": 9
+    },
+    {
+      "path": "output/main/working_5.3mf",
+      "sha256": "5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63",
+      "sliced_plates": 5
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/working.3mf",
-      "sha256": "c45ccb3dfa9ec77cbda260c57a2600df901ec1d715711c0917d18d08b4e68522",
+      "sha256": "bc944141f4413e409c71d9164ffa40a5f271a7ddfd81023d0835427ee6069468",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/working.3mf",
-      "sha256": "b37c729e0266a0c7b18cda1e4282d18bc6bbe2c63a52c8504e750669341e6c11",
+      "sha256": "f99eea4056c1083a96b066d5b5bae7eaa42de23c39f14b50c5582418e6a47f8e",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/working.3mf",
-      "sha256": "d43ed83b2dfaef89059f0bdfcb24d172589099fac7650503b2c2280044efbcd7",
+      "sha256": "dd8c0169bda6d6fdf5d5cebbc1f6e5d4364d94b68ca16bb3d8d477758665d730",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/working.3mf",
-      "sha256": "e49070dbbb2c8b9e958c88832423e8c572a2e7a76b5a7dec7db2a39b7fd7b708",
+      "sha256": "5919de534ef8db41e259a8ca2136faca7a42b48b1396210fc1bed9daaac97a56",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/working.3mf",
-      "sha256": "feba4f115db858b0fc9a80cfc9e144c9890c14ea1bede1af96b6b6a7af6ffc15",
+      "sha256": "db6f1f4c9bf67256336aa99e173540582373029374e38fb45b3e6f2735acaab7",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/working.3mf",
-      "sha256": "4aaf973c1f4183f492213b286e7802f659a5ce9ea8dc288c6ceba6cb44af4c2d",
+      "sha256": "c866813406ee5a7e57b40c4386e8064bb9d96ac50479c987ae5c1fcc7c222feb",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing/working.3mf",
-      "sha256": "0e68dc49dc5aa173bd3c85423945f9b503be154f8bb53192845b3b5fc242e41a",
+      "sha256": "cce012ee433782cfb7f1f1f160308ea3e7a2093800f86bd8f61ef4c7d3a7d6e4",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/working.3mf",
+      "sha256": "d2428cf846b16d1095f9bd7ab9200ed15e5d4066ff89df34847cfeca7e45ab2e",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth/working.3mf",
+      "sha256": "da259e992d40ebe66166613e73e8ae8b50eb7568f8b785dbbd37c966705e52cc",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height/working.3mf",
+      "sha256": "ae607f4cb56cb45c18098d92f47ea51dc50be2eff35b8c53b1a1acb709f5963c",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth/working.3mf",
+      "sha256": "454905a316821bfca4bfb7620587e42d7da7c3bd4bc66bc2f7a3b5c572c9286a",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height/working.3mf",
-      "sha256": "964ad2b5b16e652743940cb56f5f697d05797d6d511faccae4b9bc946037688b",
+      "sha256": "75b10d9fd976c93207dff288adada058c469cf07d6a45e44ac18014c27fa5b00",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/working.3mf",
-      "sha256": "9bf45c112dbfd821a97a861247ed5dd4262f26631a1d9ecf329ea30094d9f2e8",
+      "sha256": "b9245e404ca29cf19cf11a37d29457bec6501f5ff156c2633392b3b1d10b4b47",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height/working.3mf",
-      "sha256": "4179a6934251cdf02bfe8078bb0afcf621f14961c82c8245ae4350a6b5d68d35",
+      "sha256": "b92262a599acef5934a8d4935a341a1d537be31697cbab760c6bc24288520e9c",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth/working.3mf",
-      "sha256": "e7c8fe3a1705f75fb733de94cd390a0d644ff9184bc1f930b6587db96eaec1fa",
+      "sha256": "6368bf6ab08dbcb80f116ddb57b62e4604703a921a2e13a5015219b395907ea2",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height/working.3mf",
-      "sha256": "81244b5c50753bbe913afe210aaebe9c568ce02916a16e43398455bd529b365d",
+      "sha256": "af6d64128e09650b3050cb15caa96d4f87d7c6b6675699af1ab9c311d78a6fa6",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth/working.3mf",
-      "sha256": "887bddc7f42d24e126006dafcd64cb00f35cebcf0167d816d5b257acc13bf755",
+      "sha256": "869c1655e28988064ca56be429445811e012870cc41915e1d15bfa8a183eb5f9",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height/working.3mf",
+      "sha256": "1f860e7fbb2fea5ad7236baa736d97727553935ce2b6e381a16db8a41af60239",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth/working.3mf",
+      "sha256": "ea81ec54e5fe42c6249cda1e78ba0d05c3f14c15a45a17105972962b61bba5a7",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing/working.3mf",
+      "sha256": "0d66fc9c6bd416f78fe40859d3c08f577f5f42a15449d9993fe3328f1703c052",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.3mf",
+      "sha256": "7fac1c1e6fa2b4e7279f183ffcbb5f4e4a6c3def6e3f179879d97ef80d8d043d",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height/working.3mf",
+      "sha256": "34acb1424c98da913c9c53f8057672007e5350e27a04a6ab362323e585581dbc",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth/working.3mf",
+      "sha256": "222a18cd37a28ac89b053e3d1e5071fd062badc218f2f56e4580d8000bbe2d38",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing/working.3mf",
+      "sha256": "0475c520ba233c97a326ff0d91d699753bf8e0449e47655d0cd461ceb58f34f6",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.3mf",
+      "sha256": "2b6f0e2ecccfe79bc68c1294df6f44e0d5055a70e0b01b497a4510337964d324",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height/working.3mf",
-      "sha256": "b54e902e2c6bdc604b54226e21601c2f8239b5a2c3d6ad80da97b01016c8ed9b",
+      "sha256": "cae9510a87884f40bb50fe05f21485783ced91f91285600f13d7f5a5ec22c655",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth/working.3mf",
-      "sha256": "51c90f19b74176a75491cb45a45f97c283cb91694c4ecd81f47fb9af2fd56839",
+      "sha256": "dbd30fc83025bef941c05fd4bb92f42b1587c79adf0d7bb56712d91046b3bf25",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/working.3mf",
-      "sha256": "9a92bc2f7c82093f2629985ad982a05e84cdefd9f6f562f88d0350104050d725",
+      "sha256": "1ae233b01487a6c7022ead9304554a1a3f4ecc612fd01c0f118c9c55f293d52d",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.3mf",
-      "sha256": "5eef58c8f5976649357c2c1595e36847a9ce52fdc6cf996f05766bab4f32672f",
+      "sha256": "264b8903acf4b356c4c31feef0932e6c5b71363ac5a3673907ab365db06aebe5",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height/working.3mf",
-      "sha256": "310fb77876561ca401d1db309ac4b6c2635ef51ba75add04e9a592e802339dd3",
+      "sha256": "492701988afadba8b7c482cd8cdcdde413ac99b93e39998de59c0076a6438ebd",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth/working.3mf",
-      "sha256": "386dbcfdeb79252b3798b3c55d310fc584b665050805f1aa72a18c3245e0e7a2",
+      "sha256": "b3abb9195d945d305acf85ff5779416e4fe820c0fa6332152a1838a01d3d565d",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing/working.3mf",
-      "sha256": "2fe526307d36301f3361b31ffa2a03f88ae3f8bdfdb74b27f4295c8b60531a17",
+      "sha256": "07eab3f96d9cfb410fa86cdeb04ecb8fa2d0ff4c4eb474fa2c489c4179ac0190",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.3mf",
-      "sha256": "615c46880ee3e6c381d43cb8011c2a7ed1cc32fb104b59b1b8480c117f55d9b0",
+      "sha256": "f283f585331fc32abba18f8a0b22f96278c1e4f13dfefc88b9d8e0eced9c982d",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height/working.3mf",
-      "sha256": "e81ec1e027b7e6cd7fdfe842278193a7da8a5b045e1f57a46a5a13d727177099",
+      "sha256": "e117ad9407b83697fad421ef7f7e95c78ede828eb8124e807b26721eb9816a34",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth/working.3mf",
-      "sha256": "8f3d355f7045ba6f3e99f3540c5319e6edd919ea7bd22dcf0592f5a8838305cd",
+      "sha256": "30f171cf0dd9821bdae6b85c6f703a7954649dd685079c80d244b98a2fcc06db",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/working.3mf",
-      "sha256": "af86fded8bec5c13174fff69ab24b1534acf2df3110e4c28912f47b1676a7681",
+      "sha256": "e97c42de7d3f37ce4cd806b09732ed439c3786ca32c9cff5d8afedc186a4869a",
       "sliced_plates": 1
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.3mf",
-      "sha256": "e9ed6e5e18468d4aca791655b2799df5e9ee55899bc4fc541d977b83e11eb65e",
+      "sha256": "a33f1de0429d9b73465e8f38c6840ceae3caa9afa33561f84c834a390ac6da6c",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree/working.3mf",
+      "sha256": "3f0f539f0739fdde3528197d0ad754ce6422ea172a2711c61d62417a614ccc96",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree/working.3mf",
+      "sha256": "e70623aef1cab4090a0cac7efe15c16eab09c8d43d76cc389722114073bb8013",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/working.3mf",
+      "sha256": "f1e8d40343a8c4f048cc049bb14aeb2421b157479fc0829334967a8a27120efb",
+      "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/working.3mf",
+      "sha256": "7dde6fe59995123be0cf1a0aa14c26380d12942cb98603742e021005c88ebef3",
       "sliced_plates": 1
     }
   ],
@@ -146,7 +236,7 @@
     {
       "layout": "desktop",
       "document": "readme",
-      "images": 4,
+      "images": 6,
       "overflow": false
     },
     {
@@ -166,6 +256,32 @@
       "document": "end_stop",
       "images": 1,
       "overflow": false
+    },
+    {
+      "layout": "desktop",
+      "document": "corner",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "desktop",
+      "document": "upturn",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "desktop",
+      "document": "long_rail",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "document": "length 10 SVG plan",
+      "geometry_clipped": false
+    },
+    {
+      "document": "length 15 SVG plan",
+      "geometry_clipped": false
     },
     {
       "layout": "desktop",
@@ -178,7 +294,7 @@
     {
       "layout": "mobile",
       "document": "readme",
-      "images": 4,
+      "images": 6,
       "overflow": false
     },
     {
@@ -196,6 +312,24 @@
     {
       "layout": "mobile",
       "document": "end_stop",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "mobile",
+      "document": "corner",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "mobile",
+      "document": "upturn",
+      "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "mobile",
+      "document": "long_rail",
       "images": 1,
       "overflow": false
     },

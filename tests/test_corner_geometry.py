@@ -21,8 +21,25 @@ class CornerGeometryTests(unittest.TestCase):
                 self.assertGreaterEqual(d["nut_roof"],.9)
                 self.assertGreater(d["socket_depth"],d["nut_front"]+d["nut_depth"])
                 self.assertEqual(d["nut_front"],15)
-                self.assertEqual(d["join_length"],30)
+                self.assertEqual(d["join_length"],75)
                 self.assertGreaterEqual(d["join_length"],d["nut_front"]+d["nut_depth"]+d["nut_rear_wall"])
+
+    def test_rear_bearing_faces_clear_the_curve_and_perpendicular_blocks(self):
+        for gauge in (60,64):
+            for mode in ('true','3dpr'):
+                d=dimensions(track_spacing=gauge,mode=mode)
+                self.assertEqual(d['join_total_length'],80)
+                self.assertEqual(d['join_total_length_inner'],65)
+                self.assertEqual(d['edge_radius'],1.5)
+                self.assertEqual(d['join_height'],d['body_height'])
+                self.assertGreater(d['socket_depth'],d['join_total_length'])
+                self.assertGreaterEqual(90-d['join_width']/2-d['join_total_length'],1)
+                for face in d['rear_bearing_faces']:
+                    self.assertGreaterEqual(face['curve_clearance'],1)
+                self.assertEqual([j['total_length'] for j in d['joins']],[65,80,65,80])
+                self.assertEqual([j['socket_depth'] for j in d['joins']],[75,90,75,90])
+        for options in ({'join_length':60},{'join_length':90},{'socket_depth':80},{'join_length_inner':45},{'socket_depth_inner':65},{'edge_radius':2}):
+            with self.subTest(options=options),self.assertRaises(ValueError): dimensions(**options)
 
     def test_minimal_version_has_four_braced_grid_holes_and_outside_tabs(self):
         for gauge in (60,64):
@@ -83,7 +100,7 @@ class CornerGeometryTests(unittest.TestCase):
 
     def test_invalid_nut_or_angle_configuration_fails_early(self):
         for options in ({"corner_angle":22.5},{"corner_radius_inner":120},
-                        {"nut_radius":8},{"nut_front":55},{"join_length":20},{"mount_style":"none"}):
+                        {"nut_radius":8},{"nut_front":80},{"join_length":20},{"mount_style":"none"}):
             with self.subTest(options=options), self.assertRaises(ValueError):
                 dimensions(**options)
 

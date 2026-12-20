@@ -15,6 +15,8 @@ def main(**kwargs):
     from working_presentation import main as presentation
     from working_documentation import main as documentation
     print_projects(**kwargs)
+    from working_corner_toolpaths import main as bridge_toolpaths
+    bridge_toolpaths(**kwargs)
     presentation(**kwargs)
     documentation(**kwargs)
 

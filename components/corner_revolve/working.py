@@ -2,13 +2,16 @@
 import copy
 import sys
 
+ddict_variables=[]
+ddict_variables.append({"name":"points","type":"list","default":"required","description":"Closed radius/Z section; omit duplicate closing vertex."})
+
 COMPONENT = {
     "name":"corner_revolve", "name_long":"Quarter revolution of a rail section",
     "description":"Revolve one closed radius/Z section through exactly 90 degrees.",
     "category":"Project geometry", "kind":"primitive", "shape_aliases":[],
     "native_kinds":["corner_revolve"], "entry_point":"action",
     "returns":"An editable quarter-revolved solid.",
-    "variables":[{"name":"points","type":"list","default":"required","description":"Closed radius/Z section; omit duplicate closing vertex."}],
+    "variables":ddict_variables,
 }
 
 

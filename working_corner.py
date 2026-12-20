@@ -13,9 +13,14 @@ def dimensions(**kwargs):
     base_units = kwargs.get("base_units", 10)
     base_depth = kwargs.get("base_depth", 3)
     join_width = kwargs.get("join_width", 18)
-    join_length = kwargs.get("join_length", 30)
-    join_height = kwargs.get("join_height", 13)
-    socket_depth = kwargs.get("socket_depth", 60)
+    join_length = kwargs.get("join_length", 75)
+    join_length_inner = kwargs.get("join_length_inner", 60)
+    edge_radius = kwargs.get("edge_radius", 1.5)
+    join_height = kwargs.get("join_height", None)
+    rear_bearing_depth = kwargs.get("rear_bearing_depth", 5)
+    rear_face_clearance = kwargs.get("rear_face_clearance", 1)
+    socket_depth = kwargs.get("socket_depth", 90)
+    socket_depth_inner = kwargs.get("socket_depth_inner", 75)
     nut_front = kwargs.get("nut_front", 15)
     nut_rear_wall = kwargs.get("nut_rear_wall", 3)
     nut_radius = kwargs.get("nut_radius", 5.77)
@@ -31,12 +36,21 @@ def dimensions(**kwargs):
     tab_reach = kwargs.get("tab_reach", 15)
     tab_width = kwargs.get("tab_width", 29)
     tab_corner_radius = kwargs.get("tab_corner_radius", 7)
-    tab_end_overlap = kwargs.get("tab_end_overlap", 1)
+    tab_end_overlap = kwargs.get("tab_end_overlap", 2.5)
     m3_edge_wall = kwargs.get("m3_edge_wall", 3)
     m3_hole_ligament = kwargs.get("m3_hole_ligament", 2)
     brace_bond = kwargs.get("brace_bond", .25)
     key_min_nut_wall = kwargs.get("key_min_nut_wall", .8)
     mode = kwargs.get("mode", "true")
+    corner_groove_relief = kwargs.get("corner_groove_relief", True)
+    groove_relief_depth = kwargs.get("groove_relief_depth", .4)
+    groove_relief_pitch = kwargs.get("groove_relief_pitch", 3.0)
+    groove_relief_land = kwargs.get("groove_relief_land", 1.2)
+    groove_relief_width = kwargs.get("groove_relief_width", 4.8)
+    groove_relief_end_margin = kwargs.get("groove_relief_end_margin", 30)
+    groove_relief_step_height = kwargs.get("groove_relief_step_height", .2)
+    groove_relief_cross_width = kwargs.get("groove_relief_cross_width", .8)
+    groove_relief_cross_length = kwargs.get("groove_relief_cross_length", 1.4)
 
     if angle != 90 or radius_inner != 90:
         raise ValueError("corner_version_1 is the agreed R90, 90 degree prototype")
@@ -44,8 +58,8 @@ def dimensions(**kwargs):
         raise ValueError("mount_style must be base_plate or mounting_tabs")
     if track_spacing not in (60, 64):
         raise ValueError("Use the declared 60 mm or 64 mm groove spacing")
-    for value in (base_units, base_depth, join_width, join_length, join_height,
-                  socket_depth, nut_front, nut_rear_wall, nut_radius, nut_depth, nut_loading_length,
+    for value in (base_units, base_depth, join_width, join_length, join_length_inner, edge_radius, rear_bearing_depth, rear_face_clearance,
+                  socket_depth, socket_depth_inner, nut_front, nut_rear_wall, nut_radius, nut_depth, nut_loading_length,
                   nut_min_roof, bridge_width, bridge_offset,tab_reach,tab_width,tab_corner_radius):
         if not math.isfinite(value) or value <= 0:
             raise ValueError("Corner dimensions must be positive finite numbers")
@@ -55,6 +69,43 @@ def dimensions(**kwargs):
     options["width"] = 1
     options["height"] = 1
     rail = rail_dimensions(**options)
+    join_height=rail['body_height'] if join_height is None else join_height
+    bearing_distance=join_length+rear_bearing_depth
+    if not math.isfinite(join_height) or not 0<join_height<=rail['body_height']:
+        raise ValueError('Join height must fit at or below the rail lips')
+    if 2*edge_radius>min(base_depth,join_height) or edge_radius>=join_width/2-nut_radius:
+        raise ValueError('Edge rounding must fit plate depth and leave a flat M6 nut bearing area')
+    if tab_end_overlap<edge_radius+brace_bond:
+        raise ValueError('Rounded plates must retain their bond into the rail lips')
+    ddict_bearing_faces=[]
+    for radius,length,passage in ((radius_inner,join_length_inner,socket_depth_inner),
+                                  (radius_inner+track_spacing,join_length,socket_depth)):
+        distance=length+rear_bearing_depth
+        if passage<=distance:
+            raise ValueError('Rod passage must extend through the rear bearing face')
+        if distance+rear_face_clearance>radius-join_width/2:
+            raise ValueError('Perpendicular join blocks obstruct the rear bearing faces')
+        curve_edge=math.sqrt(max(0,(radius+rail['rail_width_mm']/2)**2-distance**2))
+        clearance=radius-join_width/2-curve_edge
+        if clearance<rear_face_clearance:
+            raise ValueError('Extend the join beyond the bend to expose the complete flat rear face')
+        ddict_bearing_faces.append({'radius':radius,'length':length,'total_length':distance,
+                                   'socket_depth':passage,'curve_clearance':clearance})
+    relief_enabled=bool(corner_groove_relief and mode=='3dpr')
+    if relief_enabled:
+        values=(groove_relief_depth,groove_relief_pitch,groove_relief_land,groove_relief_width,groove_relief_end_margin)
+        if any(not math.isfinite(v) or v<=0 for v in values):
+            raise ValueError('Groove relief dimensions must be positive finite numbers')
+        if not groove_relief_land<groove_relief_pitch or groove_relief_width>=2*rail['tangent_x']:
+            raise ValueError('Relief needs running lands and must stay inside the rounded root')
+        if groove_relief_depth>rail['web']-2:
+            raise ValueError('Groove relief must retain at least 2 mm of rod web')
+        if groove_relief_end_margin<nut_front+nut_depth+nut_rear_wall or 2*groove_relief_end_margin>=radius_inner*math.pi/2:
+            raise ValueError('Relief must clear the join bosses and leave an active middle arc')
+        if not 0<groove_relief_step_height<groove_relief_depth:
+            raise ValueError('Cross-path relief needs two distinct bridge heights')
+        if not 0<groove_relief_cross_width<groove_relief_cross_length<groove_relief_pitch-groove_relief_land<groove_relief_width:
+            raise ValueError('Nested bridge openings must turn their short-span direction')
     if rail["end_keys"] and nut_front-rail["key_socket_depth"]<key_min_nut_wall-1e-6:
         raise ValueError("Key socket reaches the corner nut pocket; shorten key_depth")
     nut_af = nut_radius * math.sqrt(3)
@@ -63,10 +114,10 @@ def dimensions(**kwargs):
         raise ValueError("Nut pocket leaves insufficient roof beneath the groove")
     if nut_front + nut_depth + 10 >= socket_depth:
         raise ValueError("Nut pocket and rod socket must fit behind the join face")
-    if nut_front+nut_depth+nut_rear_wall>join_length:
+    if nut_front+nut_depth+nut_rear_wall>min(join_length,join_length_inner):
         raise ValueError("Join boss must extend past the nut pocket and its rear wall")
-    if join_height >= rail["groove_floor"] or join_width <= 2 * nut_radius:
-        raise ValueError("Connector boss must clear the groove and surround the nut")
+    if join_width <= 2 * nut_radius:
+        raise ValueError("Connector boss must surround the nut")
     outer = radius_inner + track_spacing
     grid_centre = (base_units-1)*15/2
     # Global OOBB mounting lattice is x/y = 0,15,...,135.
@@ -111,6 +162,9 @@ def dimensions(**kwargs):
     ddict_joins.append({"name": "outer_start", "position": [outer, 0, 0], "rotation_z": 0, "loading_sign": 1})
     ddict_joins.append({"name": "inner_finish", "position": [0, radius_inner, 0], "rotation_z": -90, "loading_sign": 1})
     ddict_joins.append({"name": "outer_finish", "position": [0, outer, 0], "rotation_z": -90, "loading_sign": -1})
+    for join in ddict_joins:
+        face=ddict_bearing_faces[0 if join['name'].startswith('inner') else 1]
+        join.update(length=face['length'],total_length=face['total_length'],socket_depth=face['socket_depth'])
     plate_holes=[]
     if mount_style == "base_plate":
         for x in range(base_units):
@@ -145,10 +199,16 @@ def dimensions(**kwargs):
         minimum=min(minimum,tab["bounds"][0],tab["bounds"][1])
         maximum=max(maximum,tab["bounds"][2],tab["bounds"][3])
     result = dict(rail)
+    # The corner's wider nut boss must also open to both sides of the notch.
+    result['key_socket_width']=max(rail['rail_width_mm'],join_width)+2*rail['key_clearance_actual']
     result.update(radius_inner=radius_inner, radius_outer=outer, track_spacing=track_spacing,
                   mount_style=mount_style, base_units=base_units, base_mm=base_units*15-1,
                   base_depth=base_depth, base_centre=grid_centre,
                   join_width=join_width, join_length=join_length, join_height=join_height,
+                  join_length_inner=join_length_inner,join_total_length_inner=join_length_inner+rear_bearing_depth,
+                  edge_radius=edge_radius,tab_corner_radius=tab_corner_radius,socket_depth_inner=socket_depth_inner,
+                  rear_bearing_depth=rear_bearing_depth,rear_face_clearance=rear_face_clearance,
+                  join_total_length=bearing_distance,rear_bearing_faces=ddict_bearing_faces,
                   socket_depth=socket_depth, nut_front=nut_front, nut_radius=nut_radius,
                   nut_rear_wall=nut_rear_wall,
                   nut_depth=nut_depth, nut_af=nut_af, nut_roof=nut_roof,
@@ -163,7 +223,30 @@ def dimensions(**kwargs):
                   bounds_min_xy=[min(minimum,-rail["key_depth"]) if rail["end_keys"] else minimum,minimum],
                   key_to_nut_wall=nut_front-rail["key_socket_depth"],
                   joins=ddict_joins, mode=mode)
+    result.update(corner_groove_relief=bool(corner_groove_relief),groove_relief_enabled=relief_enabled,
+        groove_relief_depth=groove_relief_depth,groove_relief_pitch=groove_relief_pitch,
+        groove_relief_land=groove_relief_land,groove_relief_width=groove_relief_width,
+        groove_relief_end_margin=groove_relief_end_margin,
+        groove_relief_step_height=groove_relief_step_height,
+        groove_relief_cross_width=groove_relief_cross_width,
+        groove_relief_cross_length=groove_relief_cross_length,
+        groove_relief_min_web=rail['web']-(groove_relief_depth if relief_enabled else 0))
     return result
+
+
+def groove_relief_cells(d,radius):
+    """Repeated two-level cross slots, with radial ribs left between cells."""
+    start=d['groove_relief_end_margin']
+    length=radius*math.pi/2-2*start
+    count=math.floor(length/d['groove_relief_pitch'])
+    lead=(length-count*d['groove_relief_pitch'])/2
+    ddict_cells=[]
+    for index in range(count):
+        along=start+lead+(index+.5)*d['groove_relief_pitch']
+        angle=along/radius
+        ddict_cells.append({'along':along,'angle':angle,
+            'position':[radius*math.cos(angle),radius*math.sin(angle),0]})
+    return ddict_cells
 
 
 def mounting_plates(**kwargs):

@@ -96,7 +96,7 @@ def main(**kwargs):
                 'Print straights female/joined end down. Print the corner track-face-down.',
                 'The unchanged OOMP Bambu Lab RSP001 model is 200 mm diameter and 67 mm wide. Cornering and loads need a physical trial.'):
                 y=paragraph(text,535,y,268,11)-13
-            paragraph('Design brief: Martin McDoozle. OOBB and OOMP sources: oomlout. Revision 2026-12-09.',36,52,width-72,9)
+            paragraph('Design brief: Martin McDoozle. OOBB and OOMP sources: oomlout. Revision 2026-12-15.',36,52,width-72,9)
         elif kind=='parts':
             draw_parts_page(pdf,data=book,raw=raw)
             for index,item in enumerate(data['hardware']):

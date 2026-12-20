@@ -12,6 +12,8 @@ def main(**kwargs):
     write_sections(**kwargs)
     from working_corner_publish import write_drawings
     write_drawings(**kwargs)
+    from working_turn_publish import write_drawings as turn_drawings
+    turn_drawings(**kwargs)
 
 def make_svg(**kwargs):
     typ = svg_help.get_typ(**kwargs)

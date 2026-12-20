@@ -51,6 +51,9 @@ def collect(**kwargs):
         d=manifest['printable']
         if corner:
             label=f"R90 corner · {details['track_spacing']} mm · {details['mount_style'].replace('_',' ')}"
+        elif details['oobb_type']=='rail_turn_up':
+            from working_turn_publish import label as turn_label
+            label=turn_label(d)
         else:
             family='End stop' if details['oobb_type']=='rail_end' else 'Straight rail'
             label=f"{family} · {details['width']} × {details['height']}"
@@ -66,6 +69,7 @@ def part_readme(record,folder):
     part=record['part']
     d=record['dimensions']
     details=part['oobb_details']
+    turn=details['oobb_type']=='rail_turn_up'
     canonical=ROOT/'parts'/record['id']
     def link(label,path): return f'[{label}]({relative(path,folder)})'
     def image(label,path): return '!'+link(label,path)
@@ -76,16 +80,43 @@ def part_readme(record,folder):
     groove=(f"{d['groove_depth']:g} mm deep · R{d['groove_radius']:g} root · {d['groove_mouth']:g} mm mouth" if d.get('groove_enabled',True) else 'Solid flat top; no running groove')
     rows.append(('Groove / bore',groove+f" / Ø{d['hole_diameter_actual']:g} mm print clearance"))
     rows.append(('Rail height / bore axis',f"{d['body_height']:g} mm / {d['hole_centre_height']:g} mm from bottom"))
-    rows.append(('Keys','Female at start, male at finish · 2 mm projection · 0.2 mm pocket clearance'))
-    if not record['corner']:
-        rows.append(('Key position',f"Tongue bottom Z={d['key_bottom_height']:g} mm · pocket Z={d['key_socket_floor']:g} to {d['key_socket_top_height']:g} mm · aligned to running groove"))
+    rows.append(('Keys',f"Female at start, male at finish · R{d['corner_radius']:g} rounded-foot tongue · {d['key_depth']:g} mm projection · full-width open notch · {d['key_clearance_actual']:g} mm notch clearance"))
+    if turn:
+        rows.append(('Key position','Open notch at the foot of the horizontal inlet · tongue aligned with the raised outlet'))
+    elif not record['corner']:
+        rows.append(('Key position',f"Tongue bottom Z={d['key_bottom_height']:g} mm · notch Z={d['key_socket_floor']:g} to {d['key_socket_top_height']:g} mm · aligned to running groove"))
     if record['corner']:
         rows.append(('Groove spacing / radii',f"{d['track_spacing']:g} mm / R90 inner, R{d['radius_outer']:g} outer"))
         rows.append(('Mounting',details['mount_style'].replace('_',' ')+' · R7 added plates · 15 mm M6 grid'))
-        rows.append(('Nut pockets','Four outside-loading M6 pockets · front 15 mm behind join · 30 mm bosses'))
-        rows.append(('Rod passages','60 mm through-clearance beyond the nuts'))
+        rows.append(('Exposed edges',f"R{d['edge_radius']:g} upper/lower rounds; R{d['tab_corner_radius']:g} plate plan corners; mating faces square"))
+        rows.append(('Nut pockets','Four outside-loading M6 pockets · front 15 mm behind join'))
+        rows.append(('Rear nut bearing',f"Inner {d['join_total_length_inner']:g} mm / outer {d['join_total_length']:g} mm behind joins · {d['rear_bearing_depth']:g} mm rear pads"))
+        rows.append(('Rod passages',f"Inner {d['socket_depth_inner']:g} mm / outer {d['socket_depth']:g} mm; through rear faces"))
+        if d['groove_relief_enabled']:
+            rows.append(('Trough print relief',f"Cross-path stepped recesses · {d['groove_relief_depth']:g} mm deep · {d['groove_relief_step_height']:g} mm first step · {d['groove_relief_pitch']:g} mm pitch · {d['groove_relief_land']:g} mm transverse ribs"))
+            rows.append(('Protected join arcs',f"First/last {d['groove_relief_end_margin']:g} mm remain smooth; nut roofs unchanged"))
+            rows.append(('Minimum rod web',f"{d['groove_relief_min_web']:g} mm conservative minimum under relief"))
         orientation='Track face down, as supplied. Inspect the groove bridges and key tongues after printing.'
         assembly='Slide four M6 nuts into the outside-loading corner pockets. Seat the adjacent straight rails on the underside keys, pass the rods through their bores and screw them into the captive nuts. Retain the free rod ends with nuts.'
+        assembly+=f" Alternatively, pass longer rods through the corner and tighten nuts against the flat rear faces {d['join_total_length_inner']:g} mm behind inner joins or {d['join_total_length']:g} mm behind outer joins. Allow for nut thickness and rod protrusion. A mounting bolt cannot occupy a passage crossing an installed longitudinal rod."
+    elif turn:
+        seat=d['turn_bearing']
+        limit=seat+d['turn_window']
+        rows.append(('Rail arrangement',f"{d['width_mm']:g} mm overall · "+(f"{d['track_spacing']:g} mm between grooves" if d['width']==4 else "one flange")))
+        rows.append(('Turn',f"{d['turn_angle']:g}° up · {d['turn_tangent']:g} mm of straight track at each end"))
+        rows.append(('Reel fit',f"Ø{d['turn_diameter']:g} mm · {d['turn_tread']:g} mm tread · {d['turn_clearance']:g} mm added radial clearance · R{d['floor_radius']:.3f} groove floor"))
+        rows.append(('Nut pockets',f"M6 · load from outside · {d['nut_depth']:g} mm deep starting {d['nut_front']:g} mm from each join"))
+        rows.append(('Rear nut seats',f"Flat face {seat:g} mm in · {d['turn_window']:g} mm access window"))
+        rows.append(('Side holes per rail',f"{len(d['side_m6'])} M6 and {len(d['side_m3'])} M3 on offset {d['pitch']:g} mm grids"))
+        if d['beam_rows']:
+            rows.append(('Base ties',f"{len(d['beam_rows'])} rounded plates with {len(d['beam_holes'])} M6 and {len(d['beam_m3'])} M3 holes in total"))
+        rows.append(('Rounds',f"R{d['corner_radius']:g} heel and plate corners · R{d['edge_radius']:g} exposed plate edges"))
+        orientation='Flat base on the bed, groove facing up. Check the access windows and nut pockets after printing.'
+        assembly=(f"Seat the incoming tongue in the lower notch. Slide an M6 nut into the outside pocket and thread the approach rod into it. "
+                  f"Alternatively, fit a nut through the side window against the flat face {seat:g} mm from the join. "
+                  f"Allow for the nut and a little protrusion, keeping insertion below {limit:g} mm. "
+                  f"To continue the track, fit another section to the raised tongue with a separate rod. "
+                  f"The reel rests against the curve and can roll back. Trial-fit before relying on it as a stop.")
     else:
         rows.append(('Body / keyed length',f"{d['length_mm']:g} mm / {d['total_length_mm']:g} mm"))
         rows.append(('Width / track spacing',f"{d['width_mm']:g} mm / "+(f"{d['track_spacing']:g} mm between groove centres" if details['width']==4 else 'single rail')))
@@ -103,6 +134,16 @@ def part_readme(record,folder):
     downloads=' · '.join(link(label,canonical/name) for label,name in (
         ('Printable STL','3dpr.stl'),('Print SCAD','3dpr.scad'),('Nominal STL','true.stl'),('Nominal SCAD','true.scad'),('Metadata','working.yaml'),('Key SVG','end_key.svg')))
     drawings=link('Mounting and joins SVG',canonical/('corner_plan.svg' if record['corner'] else 'rail_plan.svg'))
+    if turn:
+        drawings=link('Side section with reel and M6 joins',canonical/'rail_plan.svg')
+        downloads+=' · '+link('Rounded-edge SCAD library',ROOT/'parts/scad_reference/oobb_rounded_rectangle_edges.scad')
+        downloads+=' · '+link('Groove sweep SCAD library',ROOT/'parts/scad_reference/rail_turn_sweep.scad')
+    if record['corner']:
+        downloads+=' · '+link('Rounded-edge SCAD library',ROOT/'parts/scad_reference/oobb_rounded_rectangle_edges.scad')
+        drawings+=' · '+link('Rear nut bearing SVG',canonical/'rear_bearing.svg')
+    if record['corner'] and d['groove_relief_enabled']:
+        drawings+=' · '+link('Cross-path trough section',canonical/'groove_relief.svg')
+        orientation+=' The permanent two-step cross slots stay in the trough; no breakaway material is required. Transverse ribs retain the original running envelope between recesses.'
     metadata=(canonical/'working.yaml').read_text(encoding='utf-8').rstrip()
     return f'''# {record['label']}
 
@@ -148,8 +189,33 @@ Rebuild from the project root with `python action_make_all.py`. Declarations: `w
 
 
 def root_readme(data,records):
+    def values(items):
+        text=[f'{value:g}' for value in items]
+        return ', '.join(text[:-1])+' and '+text[-1] if len(text)>1 else text[0]
+    ddict_standard=[]
+    ddict_taller=[]
+    for record in records:
+        details=record['part']['oobb_details']
+        if details['oobb_type']!='rail_length': continue
+        if details.get('side_hole_layout')=='all': ddict_taller.append(record)
+        elif details['width']==1: ddict_standard.append(record)
+    ddict_standard.sort(key=lambda record:record['part']['oobb_details']['height'])
+    lengths=values(record['part']['oobb_details']['height'] for record in ddict_standard)
+    bodies=values(record['dimensions']['length_mm'] for record in ddict_standard)
+    keyed_lengths=values(record['dimensions']['total_length_mm'] for record in ddict_standard)
+    cross_counts=values(len(record['dimensions']['side_hole_rows']) for record in ddict_standard)
+    key=ddict_standard[0]['dimensions']
+    corner=next(record['dimensions'] for record in records if record['corner'])
     p='presentation/images'
+    turn_rows=[]
+    turn=next(record['dimensions'] for record in records if record['part']['oobb_details']['oobb_type']=='rail_turn_up')
+    for record in records:
+        if record['part']['oobb_details']['oobb_type']!='rail_turn_up': continue
+        folder='parts/'+record['id']
+        turn_rows.append(f"| [{record['label']}]({folder}/) | [Side view]({folder}/rail_plan.svg) | [3MF]({folder}/working.3mf) · [STL]({folder}/3dpr.stl) |")
+    turn_table='\n'.join(turn_rows)
     def shot(name,alt): return f'[![{alt}]({p}/thumbnails/{name}.png)]({p}/{name}.png)'
+    turn_views=' '.join(shot(name,f"Bambu reel in the {name.split('_')[-1]}° upturn") for name in data.get('turn_examples',{}))
     representative=next(x for x in records if x['id']==data['printed_parts'][0]['oomp_id'])
     part='parts/'+representative['id']
     index=yaml.safe_load((ROOT/'output/main/plates.yaml').read_text(encoding='utf-8'))
@@ -179,17 +245,19 @@ The 60 mm example shows an OOBB plate car with four black O-ring tyres and yello
 
 ## Details
 
-Straight rails come in lengths **1, 3 and 5**: 14, 44 and 74 mm body lengths. Choose a single 14 mm rail, or a paired section at **60 mm (`oobb`)** or **64 mm (`filament_reel`)** groove-centre spacing. Paired sections have one connecting beam at the female end. Lengths 3 and 5 have one and three transverse M6 holes per rail.
+Straight rails come in lengths **{lengths}**: {bodies} mm body lengths. Choose a single 14 mm rail, or a paired section at **60 mm (`oobb`)** or **64 mm (`filament_reel`)** groove-centre spacing. Paired sections have one connecting beam at the female end. Standard-height tracks have {cross_counts} transverse M6 holes per rail respectively, on the internal rows.
 
-**Taller tracks** are available in all nine straight sizes. Their nominal depth is **34.5 mm** (34.75 mm printable), 15 mm above the original. The sole longitudinal M6 passage is at **22.5 mm** from the bottom. Cross-holes at **7.5 mm** cover **every 15 mm position**, including the first and last: 1, 3 or 5 per rail. There are no upper cross-holes or lower longitudinal passage. Standard-height tracks keep their existing hole pattern.
+**Taller tracks** are available in all {len(ddict_taller)} straight sizes. Their nominal depth is **34.5 mm** (34.75 mm printable), 15 mm above the original. The sole longitudinal M6 passage is at **22.5 mm** from the bottom. Cross-holes at **7.5 mm** cover **every 15 mm position**, including the first and last: {lengths} holes per rail respectively. There are no upper cross-holes or lower longitudinal passage. Standard-height tracks keep their existing hole pattern.
 
 **Solid-topped end stops** have the same standard rail envelope, foot, M6 passage and keys, with the groove filled in to stop the wheel. They are one unit long, in width 1 and width 4 at both 60 and 64 mm spacing. Raise standard rails, corners or stops by 15 mm when joining taller rails so their running grooves, bores and keys line up.
 
 The running groove is **6 mm deep**, with an R3.5 root and 12 mm mouth, for wheels using **6 mm O-ring cord**. The M6 passage centre is 7.5 mm from the bottom; the web above the bore is 3 mm. Shared OOBB print clearance gives a Ø6.5 mm bore and 19.75 mm rail height. Lower corners and added mounting plates use R7 rounds.
 
-Both gauges have an **R90 inner-radius 90° corner**, with either a full 10 × 10 OOBB plate or mounting tabs and internal braces. Tab M6 holes follow the 15 mm grid. Four outside-loading nut pockets start **15 mm behind the join faces**; their 60 mm rod-clearance passages continue beyond the nuts.
+Both gauges have an **R90 inner-radius 90° corner**, with either a full 10 × 10 OOBB plate or mounting tabs and internal braces. Tab M6 holes follow the 15 mm grid. Four outside-loading nut pockets start **15 mm behind the join faces**; their inner/outer rod passages run {corner['socket_depth_inner']:g}/{corner['socket_depth']:g} mm through flat rear nut faces {corner['join_total_length_inner']:g}/{corner['join_total_length']:g} mm behind the joins. Inner straight blocks are {corner['join_length_inner']:g} mm and outer blocks {corner['join_length']:g} mm, each with a {corner['rear_bearing_depth']:g} mm rear pad. Exposed block and plate edges have R{corner['edge_radius']:g} upper/lower rounding; plate plan corners use R{corner['tab_corner_radius']:g}. Rail mating planes remain square. The blocks reach the rail lips for face-down printing. Rear nuts can clamp against these faces as an alternative to the captive pockets; cut rods long enough to reach the rear faces and allow for the nut thickness. Selected mounting holes remain on their original grid, but a vertical bolt cannot share a crossing with an installed longitudinal rod. The illustrated 400/250 mm rods use the captive pockets.
 
-All rails share female/male keys aligned to the running groove, with 2 mm projection and 0.2 mm print-pocket allowance. Taller rails translate the complete key interface up 15 mm: the tongue starts 16 mm above their bottom and the pocket spans Z=15–18.2 mm. Material below the raised pocket is retained. The keyed lengths are 16, 46 and 76 mm; mounting-grid positions are unchanged. Straight sections print female/joined end down; corners print track-face-down.
+The corner **print models** include permanent **cross-path stepped relief** in the inverted trough. Repeated transverse ribs remain at 3 mm pitch, with 1.2 mm lands. A broad 4.8 × 1.8 mm recess closes at the first 0.2 mm step; a narrower 0.8 × 1.4 mm recess closes at 0.4 mm total depth. The openings change the short-span direction between steps. The first/last 30 mm of each arc remain smooth over the joins and nut pockets. Nominal `true` models retain the original groove. Each make-all run checks the actual Bambu extrusion directions against a smooth reference. [Toolpath comparison](presentation/qa/corner_bridge_comparison.png) · [Detailed checks](presentation/qa/corner_bridge_toolpaths.json) · [Reusable design and research notes](PRINTING_CROSS_PATH_RELIEF.md). Physical surface quality and running still require a trial print. Each corner includes `groove_relief.svg`; tune the `groove_relief_*` defaults or disable `corner_groove_relief` in populate.
+
+All rails share female/male keys aligned to the running groove, with an R{key['corner_radius']:g} rounded-foot tongue projecting {key['key_depth']:g} mm into a matching full-width, open notch. Printable notch depth is {key['key_socket_depth']:g} mm, including {key['key_clearance_actual']:g} mm clearance. Taller rails translate the complete key interface up 15 mm: the tongue starts 15 mm above their bottom and the notch spans Z=14.8–18.2 mm at the front. This raised notch opens to both sides; material below it is retained. The keyed lengths are {keyed_lengths} mm; mounting-grid positions are unchanged. Use matching regenerated notches with the rounded-foot tongues. Straight sections print female/joined end down; corners print track-face-down.
 
 The reel is shown on the straight approach. Smooth R90 cornering of a rigid reel, physical fits and load capacity remain to be tested.
 
@@ -200,6 +268,20 @@ Design brief: **Martin McDoozle**. CAD foundations, palette and presentation gui
 ## Parts
 
 [**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). {len(records)} designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
+
+### Upward turns for the Bambu Lab reel
+
+{turn_views}
+
+The groove rises to cradle a Ø{turn['turn_diameter']:g} mm reel. Its {turn['turn_tread']:g} mm tread bears on both sides of the groove, giving a {turn['floor_radius']-turn['tread_lift']:g} mm contact radius with a {turn['floor_radius']:.3f} mm floor radius. Choose the paired rails for a complete reel or one rail per flange for a custom mount. The reel can roll back. The upper end accepts another track section.
+
+| Upturn | Reel fit and joins | Print |
+| --- | --- | --- |
+{turn_table}
+
+Print flat base down. Both ends have {turn['turn_tangent']:g} mm of straight track. Each takes a separate M6 rod with a side-loaded captive nut {turn['nut_front']:g} mm inside, or a nut against the flat seat {turn['turn_bearing']:g} mm inside. Keep insertion below {turn['turn_bearing']+turn['turn_window']:g} mm. Tune `turn_angles`, `turn_diameter`, `turn_tread` and `turn_clearance` in [populate](working_oomp_populate.py) for other rolling surfaces. The generator checks that the rear nut windows fit.
+
+### Example track
 
 [![Paired straight rail, length 5]({p}/thumbnails/{representative['id']}.png)]({part}/)
 
@@ -318,12 +400,15 @@ The catalogue contains {catalogue_count} printable designs. The illustrated 64 m
 - [Nominal and printable straight mesh probes](../build/rail_validation.json)
 - [Mixed-height key mating checks in both directions](../build/key_alignment_validation.json)
 - [Nominal and printable corner mesh probes](../build/corner_validation.json)
+- [Upturn reel contact, key, nut and grid checks](../build/turn_validation.json)
 
 Run `python -m unittest discover -s tests`, then `python action_make_all.py`. After changing geometry or print profiles, repeat `python working_3mf.py --slice`. Run `python working_review.py` for file/hash checks and desktop/mobile browser review captures.
 
 Public hardware identities were checked against oomp_hardware_bolt on 2026-12-09: M6 threaded rod, 1000 mm and 300 mm stock, and M6 hex nuts. The stock is cut to 400 mm and 250 mm in the example. The Bambu RSP001 mesh is vendored unchanged from the local OOMP 3D-printer catalogue; its current per-record public URL was unavailable, so documentation links the verified catalogue root and the included source. Source hashes and coordinate conversions are in `source_file/presentation/provenance.json`.
 
 The images use production rail meshes restored from their print poses, soft OOBB-style lighting, yellow wheel hubs and explicit rods/end nuts. The car is an illustrative assembly. The Bambu reel source models its outer envelope with illustrative internal details. Thread appearance is schematic. No physical trial, minimum rolling radius or load capacity is claimed. Native STEP exports are disabled for current keyed rails.
+
+Corner print files use permanent cross-path, two-step roof relief. Mesh probes verify the slots, transverse ribs, retained web and protected joins. The make-all toolpath stage reads G1/G2/G3 extrusion paths and checks early radial extrusion coverage for all four corners, then compares one against a smooth model built from the same recipe and printer profile. See [actual paths](qa/corner_bridge_comparison.png) and [toolpath report](qa/corner_bridge_toolpaths.json). These checks do not establish physical surface quality; validate that with a trial print. Nominal models retain the smooth groove.
 
 No hosted viewer or MakerWorld listing has been published. The offline viewer contains the same eight pages as the PDF. The README links thumbnails to full-size renders; editable Blender scenes are in `scenes/`.
 

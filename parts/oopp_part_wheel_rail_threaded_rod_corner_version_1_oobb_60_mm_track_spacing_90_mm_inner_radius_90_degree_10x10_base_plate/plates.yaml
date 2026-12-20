@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: d43ed83b2dfaef89059f0bdfcb24d172589099fac7650503b2c2280044efbcd7
+  sha256: dd8c0169bda6d6fdf5d5cebbc1f6e5d4364d94b68ca16bb3d8d477758665d730
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -13,13 +13,13 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl
     source_sha256:
-    - d70b420b840544d4aaae979be93abe24ec38e35e158707e61c46d4dd572b5b22
+    - 719f031f0cc6fb930bbae2f7d1f92a07fc631881a6fb0ff611f2838c998d2fa7
     objects:
     - name: R90 corner 60 mm - base plate
       filament: 2
     printed_pieces: 1
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
-      use.
+      use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -42,7 +42,7 @@ template: source_file/print_profiles/rails_p1s.3mf
 template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
 slice_validation:
 - file: working.3mf
-  sha256: d43ed83b2dfaef89059f0bdfcb24d172589099fac7650503b2c2280044efbcd7
+  sha256: dd8c0169bda6d6fdf5d5cebbc1f6e5d4364d94b68ca16bb3d8d477758665d730
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -50,5 +50,5 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5301747
+    gcode_bytes: 6982805
     warnings: ''

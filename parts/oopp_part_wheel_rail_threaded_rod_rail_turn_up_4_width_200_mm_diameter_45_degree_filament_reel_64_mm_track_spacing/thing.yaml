@@ -1,0 +1,6248 @@
+beam_depth: 3
+beam_width: 14
+bip_39_2_word_array:
+- blood
+- kitten
+bip_39_2_word_no_space: bloodkitten
+bip_39_2_word_space: blood kitten
+bip_39_2_word_underscore: blood_kitten
+bip_39_3_word_array:
+- blood
+- kitten
+- carbon
+bip_39_3_word_no_space: bloodkittencarbon
+bip_39_3_word_space: blood kitten carbon
+bip_39_3_word_underscore: blood_kitten_carbon
+bip_39_4_word_array:
+- blood
+- kitten
+- carbon
+- photo
+bip_39_4_word_no_space: bloodkittencarbonphoto
+bip_39_4_word_space: blood kitten carbon photo
+bip_39_4_word_underscore: blood_kitten_carbon_photo
+bip_39_full_array:
+- blood
+- kitten
+- carbon
+- photo
+- curve
+- energy
+- border
+- forum
+- frost
+- alien
+- shove
+- prevent
+bip_39_full_no_space: bloodkittencarbonphotocurveenergyborderforumfrostalienshoveprevent
+bip_39_full_space: blood kitten carbon photo curve energy border forum frost alien
+  shove prevent
+bip_39_full_underscore: blood_kitten_carbon_photo_curve_energy_border_forum_frost_alien_shove_prevent
+corner_radius: 7
+depth: 19.5
+directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+edge_radius: 1.5
+end_keys: true
+filter: rail_turn_up
+groove_depth: 6
+groove_mouth: 12
+groove_radius: 3.5
+hole_centre_height: 7.5
+hole_diameter: 6
+hole_diameter_print: null
+id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+id_no_class: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+id_no_size: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+id_no_type: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+id_oobb: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+key_anchor: 2
+key_bottom: 0
+key_depth: 3.5
+key_height: 3
+key_interface: rounded_foot_notch_female_start_male_finish
+key_print_clearance: 0.2
+key_tip_height: 1
+key_width: 14
+kwargs:
+  beam_depth: 3
+  beam_width: 14
+  corner_radius: 7
+  depth: 19.5
+  edge_radius: 1.5
+  end_keys: true
+  filter: rail_turn_up
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_anchor: 2
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
+  key_print_clearance: 0.2
+  key_tip_height: 1
+  key_width: 14
+  modes:
+  - 'true'
+  - 3dpr
+  native_export_status: scad_only_vertical_sweep
+  navigation: true
+  nut_depth_extra: 1
+  nut_front: 15
+  nut_overhang: true
+  oobb_name: rail_turn_up
+  oomp_mode: project
+  oomp_run: true
+  overwrite: true
+  print_orientation: flat_base_down
+  side_holes: true
+  source_filter: rail_turn_up
+  status: prototype
+  taxonomy_1: oopp
+  taxonomy_10: filament_reel
+  taxonomy_11: 64_mm_track_spacing
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_turn_up
+  taxonomy_7: 4_width
+  taxonomy_8: 200_mm_diameter
+  taxonomy_9: 45_degree
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  turn_angle: 45
+  turn_bearing: 60
+  turn_clearance: 0
+  turn_diameter: 200
+  turn_tangent: 30
+  turn_tread: 2.2
+  turn_window: 10
+  typ: all
+  web: 3
+  width: 4
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+md5: 17ef6889d1d364940672dd5d60cb1c55
+md5_10: 17ef6889d1
+md5_10_upper: 17EF6889D1
+md5_5: 17ef6
+md5_5_upper: 17EF6
+md5_6: 17ef68
+md5_6_alpha: xmcopb
+md5_6_alpha_legacy: xmco
+md5_6_alpha_upper: XMCOPB
+md5_6_upper: 17EF68
+name: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter 45 Degree
+  Filament Reel 64 Mm Track Spacing
+name_no_class: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+  45 Degree Filament Reel 64 Mm Track Spacing
+name_no_size: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+  45 Degree Filament Reel 64 Mm Track Spacing
+name_no_type: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+  45 Degree Filament Reel 64 Mm Track Spacing
+name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+  45 Degree Filament Reel 64 Mm Track Spacing
+name_space: oopp part wheel rail threaded rod rail turn up 4 width 200 mm diameter
+  45 degree filament reel 64 mm track spacing
+name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 4 WIDTH 200 MM DIAMETER
+  45 DEGREE FILAMENT REEL 64 MM TRACK SPACING
+native_export_status: scad_only_vertical_sweep
+nut_depth_extra: 1
+nut_front: 15
+nut_overhang: true
+oobb_details:
+  beam_depth: 3
+  beam_width: 14
+  corner_radius: 7
+  depth: 19.5
+  edge_radius: 1.5
+  end_keys: true
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  key_anchor: 2
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
+  key_print_clearance: 0.2
+  key_tip_height: 1
+  key_width: 14
+  native_export_status: scad_only_vertical_sweep
+  nut_depth_extra: 1
+  nut_front: 15
+  nut_overhang: true
+  oobb_name: rail_turn_up
+  oobb_type: rail_turn_up
+  print_orientation: flat_base_down
+  run_scad: true
+  run_solidcraft: false
+  side_holes: true
+  status: prototype
+  taxonomy_1: oopp
+  taxonomy_10: filament_reel
+  taxonomy_11: 64_mm_track_spacing
+  taxonomy_2: part
+  taxonomy_3: wheel
+  taxonomy_4: rail
+  taxonomy_5: threaded_rod
+  taxonomy_6: rail_turn_up
+  taxonomy_7: 4_width
+  taxonomy_8: 200_mm_diameter
+  taxonomy_9: 45_degree
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  turn_angle: 45
+  turn_bearing: 60
+  turn_clearance: 0
+  turn_diameter: 200
+  turn_tangent: 30
+  turn_tread: 2.2
+  turn_window: 10
+  web: 3
+  width: 4
+oobb_name: rail_turn_up
+oobb_type: rail_turn_up
+oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      beam_depth: 3
+      beam_width: 14
+      corner_radius: 7
+      depth: 19.5
+      directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+      edge_radius: 1.5
+      end_keys: true
+      groove_depth: 6
+      groove_mouth: 12
+      groove_radius: 3.5
+      hole_centre_height: 7.5
+      hole_diameter: 6
+      hole_diameter_print: null
+      key_anchor: 2
+      key_bottom: 0
+      key_depth: 3.5
+      key_height: 3
+      key_interface: rounded_foot_notch_female_start_male_finish
+      key_print_clearance: 0.2
+      key_tip_height: 1
+      key_width: 14
+      name: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+      name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+        45 Degree Filament Reel 64 Mm Track Spacing
+      name_space: oopp part wheel rail threaded rod rail turn up 4 width 200 mm diameter
+        45 degree filament reel 64 mm track spacing
+      name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 4 WIDTH 200 MM DIAMETER
+        45 DEGREE FILAMENT REEL 64 MM TRACK SPACING
+      native_export_status: scad_only_vertical_sweep
+      nut_depth_extra: 1
+      nut_front: 15
+      nut_overhang: true
+      oobb_details:
+        beam_depth: 3
+        beam_width: 14
+        corner_radius: 7
+        depth: 19.5
+        edge_radius: 1.5
+        end_keys: true
+        groove_depth: 6
+        groove_mouth: 12
+        groove_radius: 3.5
+        hole_centre_height: 7.5
+        hole_diameter: 6
+        hole_diameter_print: null
+        key_anchor: 2
+        key_bottom: 0
+        key_depth: 3.5
+        key_height: 3
+        key_interface: rounded_foot_notch_female_start_male_finish
+        key_print_clearance: 0.2
+        key_tip_height: 1
+        key_width: 14
+        native_export_status: scad_only_vertical_sweep
+        nut_depth_extra: 1
+        nut_front: 15
+        nut_overhang: true
+        oobb_name: rail_turn_up
+        oobb_type: rail_turn_up
+        print_orientation: flat_base_down
+        run_scad: true
+        run_solidcraft: false
+        side_holes: true
+        status: prototype
+        taxonomy_1: oopp
+        taxonomy_10: filament_reel
+        taxonomy_11: 64_mm_track_spacing
+        taxonomy_2: part
+        taxonomy_3: wheel
+        taxonomy_4: rail
+        taxonomy_5: threaded_rod
+        taxonomy_6: rail_turn_up
+        taxonomy_7: 4_width
+        taxonomy_8: 200_mm_diameter
+        taxonomy_9: 45_degree
+        track_family: filament_reel
+        track_spacing: 64
+        track_spacing_datum: groove_centre_to_groove_centre
+        turn_angle: 45
+        turn_bearing: 60
+        turn_clearance: 0
+        turn_diameter: 200
+        turn_tangent: 30
+        turn_tread: 2.2
+        turn_window: 10
+        web: 3
+        width: 4
+      oobb_name: rail_turn_up
+      oobb_type: rail_turn_up
+      print_orientation: flat_base_down
+      run_scad: true
+      run_solidcraft: false
+      side_holes: true
+      status: prototype
+      taxonomy_1: oopp
+      taxonomy_10: filament_reel
+      taxonomy_11: 64_mm_track_spacing
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: wheel
+      taxonomy_4: rail
+      taxonomy_5: threaded_rod
+      taxonomy_6: rail_turn_up
+      taxonomy_7: 4_width
+      taxonomy_8: 200_mm_diameter
+      taxonomy_9: 45_degree
+      track_family: filament_reel
+      track_spacing: 64
+      track_spacing_datum: groove_centre_to_groove_centre
+      turn_angle: 45
+      turn_bearing: 60
+      turn_clearance: 0
+      turn_diameter: 200
+      turn_tangent: 30
+      turn_tread: 2.2
+      turn_window: 10
+      url_chat: ''
+      web: 3
+      width: 4
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+print_orientation: flat_base_down
+project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
+run_scad: true
+run_solidcraft: false
+side_holes: true
+status: prototype
+taxonomy_1: oopp
+taxonomy_10: filament_reel
+taxonomy_10_capital: Filament Reel
+taxonomy_10_first_letter: f
+taxonomy_10_first_letter_upper: F
+taxonomy_10_length_1: f
+taxonomy_10_length_2: fi
+taxonomy_10_length_3: fil
+taxonomy_10_length_4: fila
+taxonomy_10_length_5: filam
+taxonomy_10_upper: FILAMENT_REEL
+taxonomy_10_upper_length_1: F
+taxonomy_10_upper_length_2: FI
+taxonomy_10_upper_length_3: FIL
+taxonomy_10_upper_length_4: FILA
+taxonomy_10_upper_length_5: FILAM
+taxonomy_11: 64_mm_track_spacing
+taxonomy_11_capital: 64 mm Track Spacing
+taxonomy_11_first_letter: '6'
+taxonomy_11_first_letter_upper: '6'
+taxonomy_11_length_1: '6'
+taxonomy_11_length_2: '64'
+taxonomy_11_length_3: '64_'
+taxonomy_11_length_4: 64_m
+taxonomy_11_length_5: 64_mm
+taxonomy_11_upper: 64_MM_TRACK_SPACING
+taxonomy_11_upper_length_1: '6'
+taxonomy_11_upper_length_2: '64'
+taxonomy_11_upper_length_3: '64_'
+taxonomy_11_upper_length_4: 64_M
+taxonomy_11_upper_length_5: 64_MM
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oopp
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oop
+taxonomy_1_length_4: oopp
+taxonomy_1_length_5: oopp
+taxonomy_1_upper: OOPP
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOP
+taxonomy_1_upper_length_4: OOPP
+taxonomy_1_upper_length_5: OOPP
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: wheel
+taxonomy_3_capital: Wheel
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wh
+taxonomy_3_length_3: whe
+taxonomy_3_length_4: whee
+taxonomy_3_length_5: wheel
+taxonomy_3_upper: WHEEL
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WH
+taxonomy_3_upper_length_3: WHE
+taxonomy_3_upper_length_4: WHEE
+taxonomy_3_upper_length_5: WHEEL
+taxonomy_4: rail
+taxonomy_4_capital: Rail
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: ra
+taxonomy_4_length_3: rai
+taxonomy_4_length_4: rail
+taxonomy_4_length_5: rail
+taxonomy_4_upper: RAIL
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RA
+taxonomy_4_upper_length_3: RAI
+taxonomy_4_upper_length_4: RAIL
+taxonomy_4_upper_length_5: RAIL
+taxonomy_5: threaded_rod
+taxonomy_5_capital: Threaded Rod
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: thr
+taxonomy_5_length_4: thre
+taxonomy_5_length_5: threa
+taxonomy_5_upper: THREADED_ROD
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THR
+taxonomy_5_upper_length_4: THRE
+taxonomy_5_upper_length_5: THREA
+taxonomy_6: rail_turn_up
+taxonomy_6_capital: Rail Turn Up
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ra
+taxonomy_6_length_3: rai
+taxonomy_6_length_4: rail
+taxonomy_6_length_5: rail_
+taxonomy_6_upper: RAIL_TURN_UP
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RA
+taxonomy_6_upper_length_3: RAI
+taxonomy_6_upper_length_4: RAIL
+taxonomy_6_upper_length_5: RAIL_
+taxonomy_7: 4_width
+taxonomy_7_capital: 4 Width
+taxonomy_7_first_letter: '4'
+taxonomy_7_first_letter_upper: '4'
+taxonomy_7_length_1: '4'
+taxonomy_7_length_2: '4_'
+taxonomy_7_length_3: 4_w
+taxonomy_7_length_4: 4_wi
+taxonomy_7_length_5: 4_wid
+taxonomy_7_upper: 4_WIDTH
+taxonomy_7_upper_length_1: '4'
+taxonomy_7_upper_length_2: '4_'
+taxonomy_7_upper_length_3: 4_W
+taxonomy_7_upper_length_4: 4_WI
+taxonomy_7_upper_length_5: 4_WID
+taxonomy_8: 200_mm_diameter
+taxonomy_8_capital: 200 mm Diameter
+taxonomy_8_first_letter: '2'
+taxonomy_8_first_letter_upper: '2'
+taxonomy_8_length_1: '2'
+taxonomy_8_length_2: '20'
+taxonomy_8_length_3: '200'
+taxonomy_8_length_4: '200_'
+taxonomy_8_length_5: 200_m
+taxonomy_8_upper: 200_MM_DIAMETER
+taxonomy_8_upper_length_1: '2'
+taxonomy_8_upper_length_2: '20'
+taxonomy_8_upper_length_3: '200'
+taxonomy_8_upper_length_4: '200_'
+taxonomy_8_upper_length_5: 200_M
+taxonomy_9: 45_degree
+taxonomy_9_capital: 45 Degree
+taxonomy_9_first_letter: '4'
+taxonomy_9_first_letter_upper: '4'
+taxonomy_9_length_1: '4'
+taxonomy_9_length_2: '45'
+taxonomy_9_length_3: '45_'
+taxonomy_9_length_4: 45_d
+taxonomy_9_length_5: 45_de
+taxonomy_9_upper: 45_DEGREE
+taxonomy_9_upper_length_1: '4'
+taxonomy_9_upper_length_2: '45'
+taxonomy_9_upper_length_3: '45_'
+taxonomy_9_upper_length_4: 45_D
+taxonomy_9_upper_length_5: 45_DE
+thing:
+  beam_depth: 3
+  beam_width: 14
+  bip_39_2_word_array:
+  - blood
+  - kitten
+  bip_39_2_word_no_space: bloodkitten
+  bip_39_2_word_space: blood kitten
+  bip_39_2_word_underscore: blood_kitten
+  bip_39_3_word_array:
+  - blood
+  - kitten
+  - carbon
+  bip_39_3_word_no_space: bloodkittencarbon
+  bip_39_3_word_space: blood kitten carbon
+  bip_39_3_word_underscore: blood_kitten_carbon
+  bip_39_4_word_array:
+  - blood
+  - kitten
+  - carbon
+  - photo
+  bip_39_4_word_no_space: bloodkittencarbonphoto
+  bip_39_4_word_space: blood kitten carbon photo
+  bip_39_4_word_underscore: blood_kitten_carbon_photo
+  bip_39_full_array:
+  - blood
+  - kitten
+  - carbon
+  - photo
+  - curve
+  - energy
+  - border
+  - forum
+  - frost
+  - alien
+  - shove
+  - prevent
+  bip_39_full_no_space: bloodkittencarbonphotocurveenergyborderforumfrostalienshoveprevent
+  bip_39_full_space: blood kitten carbon photo curve energy border forum frost alien
+    shove prevent
+  bip_39_full_underscore: blood_kitten_carbon_photo_curve_energy_border_forum_frost_alien_shove_prevent
+  classification: oobb
+  color: ''
+  components:
+  - inclusion: 'true'
+    objects:
+    - inclusion: 'true'
+      objects:
+      - inclusion: 'true'
+        objects:
+        - - height: 5.5
+            inclusion: 'true'
+            points:
+            - - -5.744562646538029
+              - 2.9999999999999982
+            - - -5.683755802857936
+              - 2.914058251335595
+            - - -5.621663333470912
+              - 2.8290407140432645
+            - - -5.558299283258128
+              - 2.7449666184937884
+            - - -5.493677984723419
+              - 2.661854981658032
+            - - -5.427814054751375
+              - 2.579724602805449
+            - - -5.360722391301104
+              - 2.4985940592518254
+            - - -5.292418170036422
+              - 2.418481702157205
+            - - -5.222916840893208
+              - 2.3394056523749995
+            - - -5.152234124584764
+              - 2.261383796353173
+            - - -5.080386009045873
+              - 2.1844337820884503
+            - - -5.007388745816455
+              - 2.1085730151344686
+            - - -4.933258846365585
+              - 2.0338186546647643
+            - - -4.858013078356702
+              - 1.9601876095914808
+            - - -4.781668461854888
+              - 1.8876965347406944
+            - - -4.704242265477057
+              - 1.8163618270852186
+            - - -4.625752002485895
+              - 1.746199622035708
+            - - -4.546215426828507
+              - 1.677225789790957
+            - - -4.465650529120575
+              - 1.6094559317481574
+            - - -4.384075532577024
+              - 1.542905376973983
+            - - -4.301508888890051
+              - 1.4775891787372544
+            - - -4.217969274055486
+              - 1.4135221111040064
+            - - -4.133475584148402
+              - 1.3507186655956822
+            - - -4.048046931048976
+              - 1.2891930479112705
+            - - -3.9617026381194913
+              - 1.2289591747140571
+            - - -3.8744622358335428
+              - 1.1700306704837846
+            - - -3.786345457358385
+              - 1.1124208644348972
+            - - -3.6973722340914117
+              - 1.056142787501547
+            - - -3.607562691151826
+              - 1.0012091693901022
+            - - -3.5169371428284837
+              - 0.9476324356997763
+            - - -3.4255160879849256
+              - 0.8954247051120383
+            - - -3.3333202054226927
+              - 0.8445977866494525
+            - - -3.2403703492039293
+              - 0.7951631770045715
+            - - -3.146687543934325
+              - 0.7471320579394476
+            - - -3.0522929800075063
+              - 0.7005152937564088
+            - - -2.957208008811924
+              - 0.6553234288406307
+            - - -2.861454137901304
+              - 0.6115666852750588
+            - - -2.765053026129801
+              - 0.5692549605282569
+            - - -2.668026478752914
+              - 0.5283978252156656
+            - - -2.570396442495287
+              - 0.48900452093479263
+            - - -2.4721850005865216
+              - 0.4510839581748325
+            - - -2.373414367766099
+              - 0.41464471430117555
+            - - -2.2741068852585595
+              - 0.37969503161526497
+            - - -2.174285015720085
+              - 0.3462428154902497
+            - - -2.073971338157593
+              - 0.3142956325828461
+            - - -1.9731885428215261
+              - 0.2838607091218055
+            - - -1.8719594260734806
+              - 0.25494492927339785
+            - - -1.770306885229827
+              - 0.22755483358426343
+            - - -1.6682539133824918
+              - 0.2016966175019821
+            - - -1.5658235941980923
+              - 0.17737612997370622
+            - - -1.4630390966965667
+              - 0.15459887212317547
+            - - -1.3599236700105006
+              - 0.13336999600639832
+            - - -1.2565006381263453
+              - 0.11369430344628917
+            - - -1.1527933946086903
+              - 0.09557624494653627
+            - - -1.0488253973088
+              - 0.07901991868492342
+            - - -0.9446201630586196
+              - 0.0640290695863559
+            - - -0.8402012623514296
+              - 0.05060708847578077
+            - - -0.7355923140103597
+              - 0.03875701131120657
+            - - -0.6308169798459868
+              - 0.028481518496993097
+            - - -0.5258989593041937
+              - 0.01978293427756217
+            - - -0.42086198410551723
+              - 0.012663226211665268
+            - - -0.3157298128772076
+              - 0.007124004727344868
+            - - -0.2105262257791897
+              - 0.003166522757656942
+            - - -0.10527501912515098
+              - 0.0007916754572736551
+            - - 4.286263797015736e-16
+              - 0.0
+            - - 0.10527501912515184
+              - 0.0007916754572736551
+            - - 0.21052622577919053
+              - 0.003166522757656942
+            - - 0.31572981287720847
+              - 0.007124004727344868
+            - - 0.42086198410551806
+              - 0.012663226211666156
+            - - 0.5258989593041931
+              - 0.01978293427756217
+            - - 0.6308169798459877
+              - 0.028481518496993097
+            - - 0.7355923140103606
+              - 0.03875701131120657
+            - - 0.8402012623514304
+              - 0.05060708847578077
+            - - 0.9446201630586204
+              - 0.0640290695863559
+            - - 1.0488253973088006
+              - 0.07901991868492342
+            - - 1.152793394608691
+              - 0.09557624494653627
+            - - 1.256500638126346
+              - 0.11369430344628917
+            - - 1.3599236700105015
+              - 0.1333699960063992
+            - - 1.4630390966965674
+              - 0.15459887212317636
+            - - 1.5658235941980934
+              - 0.17737612997370622
+            - - 1.6682539133824927
+              - 0.2016966175019821
+            - - 1.7703068852298278
+              - 0.22755483358426432
+            - - 1.8719594260734815
+              - 0.25494492927339785
+            - - 1.9731885428215272
+              - 0.2838607091218055
+            - - 2.0739713381575937
+              - 0.3142956325828461
+            - - 2.174285015720086
+              - 0.3462428154902506
+            - - 2.2741068852585604
+              - 0.37969503161526497
+            - - 2.3734143677660993
+              - 0.41464471430117555
+            - - 2.4721850005865225
+              - 0.4510839581748325
+            - - 2.570396442495288
+              - 0.48900452093479263
+            - - 2.668026478752915
+              - 0.5283978252156656
+            - - 2.765053026129803
+              - 0.5692549605282586
+            - - 2.8614541379013048
+              - 0.6115666852750588
+            - - 2.957208008811925
+              - 0.6553234288406307
+            - - 3.0522929800075085
+              - 0.7005152937564105
+            - - 3.1466875439343247
+              - 0.7471320579394476
+            - - 3.24037034920393
+              - 0.7951631770045715
+            - - 3.3333202054226954
+              - 0.8445977866494543
+            - - 3.425516087984925
+              - 0.8954247051120383
+            - - 3.5169371428284846
+              - 0.9476324356997772
+            - - 3.6075626911518284
+              - 1.001209169390103
+            - - 3.697372234091411
+              - 1.056142787501547
+            - - 3.7863454573583857
+              - 1.112420864434898
+            - - 3.874462235833545
+              - 1.1700306704837864
+            - - 3.961702638119492
+              - 1.2289591747140571
+            - - 4.048046931048976
+              - 1.2891930479112705
+            - - 4.133475584148405
+              - 1.350718665595684
+            - - 4.217969274055487
+              - 1.4135221111040064
+            - - 4.3015088888900515
+              - 1.4775891787372544
+            - - 4.384075532577024
+              - 1.542905376973982
+            - - 4.465650529120576
+              - 1.6094559317481574
+            - - 4.546215426828507
+              - 1.677225789790958
+            - - 4.625752002485896
+              - 1.7461996220357099
+            - - 4.704242265477058
+              - 1.8163618270852195
+            - - 4.781668461854888
+              - 1.8876965347406944
+            - - 4.858013078356701
+              - 1.9601876095914799
+            - - 4.933258846365586
+              - 2.033818654664765
+            - - 5.007388745816456
+              - 2.1085730151344695
+            - - 5.080386009045872
+              - 2.1844337820884503
+            - - 5.152234124584765
+              - 2.261383796353173
+            - - 5.222916840893209
+              - 2.3394056523749995
+            - - 5.292418170036421
+              - 2.418481702157205
+            - - 5.360722391301105
+              - 2.4985940592518254
+            - - 5.427814054751376
+              - 2.5797246028054506
+            - - 5.493677984723418
+              - 2.661854981658032
+            - - 5.558299283258128
+              - 2.7449666184937893
+            - - 5.621663333470913
+              - 2.829040714043267
+            - - 5.683755802857936
+              - 2.914058251335595
+            - - 5.744562646538029
+              - 2.999999999999999
+            pos:
+            - 0
+            - 2
+            - 0
+            rot:
+            - 90
+            - 0
+            - 0
+            shape: polygon
+            type: positive
+        - - height: 14.2
+            inclusion: 'true'
+            points:
+            - - -3.6
+              - 0.9428571428571428
+            - - 0
+              - 3
+            - - 2.1
+              - 3
+            - - 2.1
+              - 3.1
+            - - -3.6
+              - 3.1
+            pos:
+            - -7.1
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: negative
+        pos:
+        - 0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+      pos: &id001
+      - -32.0
+      - 131.59522880952835
+      - 54.50852851649728
+      rot: &id002
+      - -45
+      - 0
+      - 180
+      type: rotation
+      typetype: positive
+    - inclusion: 'true'
+      objects:
+      - - inclusion: 'true'
+          objects:
+          - module: oobb_rounded_rectangle_edges
+            module_kwargs:
+              radius: 7
+              radius_bottom: 1.5
+              radius_top: 1.5
+              size:
+              - 145.59522880952835
+              - 88.00852851649728
+              - 14
+            pos:
+            - 0
+            - 0
+            - 0
+            shape: raw_scad
+            source: "module oobb_rounded_rectangle_edges(size, radius, radius_top,\
+              \ radius_bottom) {\n      rt=radius_top; rb=radius_bottom; depth=size[2];\
+              \ n=16;\n      lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+              \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+              \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+              \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+              \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+              \    }"
+            type: positive
+          pos:
+          - -39.0
+          - 58.797614404764175
+          - 44.00426425824864
+          rot:
+          - 90
+          - 0
+          - 90
+          type: rotation
+          typetype: positive
+      - - inclusion: 'true'
+          pos:
+          - -46.0
+          - -15
+          - -1
+          rot:
+          - 0
+          - 0
+          - 0
+          shape: cube
+          size:
+          - 28
+          - 15
+          - 90.00852851649728
+          type: negative
+      - - height: 14.2
+          inclusion: 'true'
+          points:
+          - - 0
+            - 20.5
+          - - 30.0
+            - 20.5
+          - - 30.571725474304696
+            - 20.501754037290283
+          - - 31.143429423468422
+            - 20.507016083122636
+          - - 31.715090323160627
+            - 20.51578593938399
+          - - 32.286686650671534
+            - 20.528063275894226
+          - - 32.85819688572249
+            - 20.543847630418554
+          - - 33.42959951127615
+            - 20.56313840868495
+          - - 34.00087301434664
+            - 20.585934884406527
+          - - 34.57199588680943
+            - 20.61223619930884
+          - - 35.142946626211184
+            - 20.642041363162264
+          - - 35.713703736579276
+            - 20.675349253819235
+          - - 36.28424572923108
+            - 20.71215861725645
+          - - 36.85455112358305
+            - 20.75246806762223
+          - - 37.42459844795942
+            - 20.796276087288533
+          - - 37.99436624040062
+            - 20.84358102690817
+          - - 38.56383304947131
+            - 20.89438110547691
+          - - 39.13297743506799
+            - 20.948674410400514
+          - - 39.701777969226214
+            - 21.00645889756673
+          - - 40.27021323692737
+            - 21.067732391422282
+          - - 40.83826183690489
+            - 21.13249258505475
+          - - 41.40590238245007
+            - 21.20073704027945
+          - - 41.973113502217196
+            - 21.272463187731205
+          - - 42.5398738410282
+            - 21.347668326961127
+          - - 43.10616206067664
+            - 21.426349626538197
+          - - 43.67195684073113
+            - 21.50850412415599
+          - - 44.23723687933799
+            - 21.59412872674409
+          - - 44.801980894023266
+            - 21.683220210584594
+          - - 45.36616762249399
+            - 21.77577522143352
+          - - 45.929775823438725
+            - 21.871790274646997
+          - - 46.492784277327246
+            - 21.97126175531254
+          - - 47.055171787209495
+            - 22.07418591838514
+          - - 47.61691717951357
+            - 22.1805588888282
+          - - 48.177999304842956
+            - 22.290376661759538
+          - - 48.738397038772774
+            - 22.403635102602053
+          - - 49.29808928264506
+            - 22.520329947239475
+          - - 49.85705496436317
+            - 22.640456802176843
+          - - 50.41527303918514
+            - 22.764011144705975
+          - - 50.972722490515935
+            - 22.890988323075717
+          - - 51.529382330698795
+            - 23.021383556667047
+          - - 52.085231601805354
+            - 23.15519193617314
+          - - 52.640249376424734
+            - 23.292408423784124
+          - - 53.194414758451416
+            - 23.4330278533768
+          - - 53.74770688387197
+            - 23.577044930709135
+          - - 54.30010492155061
+            - 23.72445423361954
+          - - 54.851588074013435
+            - 23.87525021223111
+          - - 55.40213557823143
+            - 24.029427189160444
+          - - 55.951726706402255
+            - 24.186979359731524
+          - - 56.500340766730574
+            - 24.347900792194167
+          - - 57.04795710420706
+            - 24.512185427947415
+          - - 57.59455510138615
+            - 24.679827081767556
+          - - 58.14011417916218
+            - 24.8508194420411
+          - - 58.684613797544216
+            - 25.025156071002314
+          - - 59.22803345642939
+            - 25.202830404975657
+          - - 59.77035269637467
+            - 25.38383575462288
+          - - 60.311551099367215
+            - 25.568165305194853
+          - - 60.851608289593024
+            - 25.755812116788206
+          - - 61.39050393420412
+            - 25.946769124606533
+          - - 61.928217744084094
+            - 26.14102913922642
+          - - 62.464729474611886
+            - 26.338584846868102
+          - - 63.000018926424104
+            - 26.539428809670866
+          - - 63.53406594617544
+            - 26.743553465973022
+          - - 64.06685042729742
+            - 26.950951130596607
+          - - 64.59835231075547
+            - 27.161613995136804
+          - - 65.1285515858041
+            - 27.375534128255808
+          - - 65.65742829074026
+            - 27.592703475981537
+          - - 66.18496251365494
+            - 27.81311386201078
+          - - 66.71113439318279
+            - 28.03675698801706
+          - - 67.23592411924996
+            - 28.26362443396313
+          - - 67.75931193381987
+            - 28.493707658417833
+          - - 68.28127813163712
+            - 28.72699799887785
+          - - 68.80180306096938
+            - 28.963486672093694
+          - - 69.32086712434727
+            - 29.20316477440049
+          - - 69.83845077930216
+            - 29.446023282053147
+          - - 70.354534539102
+            - 29.69205305156612
+          - - 70.86909897348492
+            - 29.941244820057648
+          - - 71.38212470939078
+            - 30.19358920559847
+          - - 71.89359243169062
+            - 30.44907670756514
+          - - 72.40348288391377
+            - 30.707697706997564
+          - - 72.91177686897286
+            - 30.969442466961326
+          - - 73.41845524988668
+            - 31.234301132914112
+          - - 73.92349895050056
+            - 31.502263733076873
+          - - 74.4268889562046
+            - 31.773320178809172
+          - - 74.92860631464963
+            - 32.04746026498901
+          - - 75.42863213646066
+            - 32.324673670397104
+          - - 75.92694759594812
+            - 32.604949958105394
+          - - 76.4235339318166
+            - 32.8882785758701
+          - - 76.91837244787125
+            - 33.174648856528876
+          - - 77.41144451372159
+            - 33.4640500184025
+          - - 77.90273156548307
+            - 33.756471165700844
+          - - 78.39221510647583
+            - 34.05190128893294
+          - - 78.87987670792123
+            - 34.35032926532165
+          - - 79.36569800963557
+            - 34.651743859222336
+          - - 79.84966072072146
+            - 34.956133722545886
+          - - 80.33174662025638
+            - 35.263487395186004
+          - - 80.81193755797865
+            - 35.57379330545062
+          - - 81.29021545497088
+            - 35.88703977049761
+          - - 81.76656230434058
+            - 36.20321499677458
+          - - 82.24096017189811
+            - 36.522307080462994
+          - - 82.71339119683186
+            - 36.844304007926254
+          - - 83.1838375923808
+            - 37.16919365616204
+          - - 83.65228164650401
+            - 37.496963793258686
+          - - 84.11870572254762
+            - 37.82760207885582
+          - - 84.58309225990878
+            - 38.16109606460887
+          - - 85.04542377469684
+            - 38.49743319465773
+          - - 85.5056828603916
+            - 38.8366008060996
+          - - 85.9638521884986
+            - 39.17858612946557
+          - - 86.4199145092016
+            - 39.52337628920151
+          - - 86.87385265201199
+            - 39.87095830415279
+          - - 87.32564952641526
+            - 40.22131908805302
+          - - 87.77528812251447
+            - 40.57444545001668
+          - - 88.22275151167057
+            - 40.93032409503584
+          - - 88.66802284713988
+            - 41.28894162448067
+          - - 89.11108536470832
+            - 41.65028453660386
+          - - 89.55192238332248
+            - 42.01433922704902
+          - - 89.9905173057178
+            - 42.3810919893628
+          - - 90.42685361904333
+            - 42.750529015511006
+          - - 90.86091489548352
+            - 43.12263639639839
+          - - 91.2926847928766
+            - 43.49740012239238
+          - - 91.72214705533
+            - 43.87480608385053
+          - - 92.14928551383227
+            - 44.2548400716517
+          - - 92.57408408686186
+            - 44.637487777731025
+          - - 92.99652678099258
+            - 45.02273479561866
+          - - 93.4165976914958
+            - 45.41056662098211
+          - - 93.83428100293912
+            - 45.80096865217236
+          - - 94.24956098978197
+            - 46.193926190773595
+          - - 94.66242201696757
+            - 46.5894244421566
+          - - 95.07284854051156
+            - 46.98744851603571
+          - - 95.48082510808733
+            - 47.38798342702955
+          - - 95.8863363596077
+            - 47.79101409522508
+          - - 117.09953979520412
+            - 69.0042175308215
+          - - 131.59522880952835
+            - 54.50852851649728
+          - - 133.59522880952835
+            - 54.50852851649728
+          - - 133.59522880952835
+            - 89.00852851649728
+          - - -1
+            - 89.00852851649728
+          - - -1
+            - 20.5
+          pos:
+          - -39.1
+          - 0
+          - 0
+          rot:
+          - 90
+          - 0
+          - 90
+          shape: polygon
+          type: negative
+      - - inclusion: 'true'
+          module: rail_turn_sweep
+          module_kwargs:
+            angle: 45
+            axis: 113.67735045483278
+            extra: 0.1
+            lead: 30
+            section:
+            - - -8.0
+              - 19.5
+            - - -6.0
+              - 19.5
+            - - -2.873981627969279
+              - 15.00244409287373
+            - - -2.7915026232730296
+              - 14.888717663537205
+            - - -2.704526112039469
+              - 14.778392809406515
+            - - -2.613192225760722
+              - 14.671647279464787
+            - - -2.5176481162779476
+              - 14.568653055896363
+            - - -2.418047718698859
+              - 14.469576076999104
+            - - -2.314551503386445
+              - 14.374575969834293
+            - - -2.207326217418451
+              - 14.28380579304477
+            - - -2.0965446159341985
+              - 14.197411790255778
+            - - -1.9823851838015671
+              - 14.115533154455745
+            - - -1.8650318480525527
+              - 14.038301803736633
+            - - -1.744673681550745
+              - 13.965842168755197
+            - - -1.6215045983681415
+              - 13.89827099225755
+            - - -1.495723041362071
+              - 13.835697140990042
+            - - -1.3675316624556193
+              - 13.778221430299505
+            - - -1.2371369961366492
+              - 13.725936461705425
+            - - -1.1047491267014484
+              - 13.67892647370577
+            - - -0.9705813497791447
+              - 13.637267206056823
+            - - -0.8348498286822068
+              - 13.60102577774569
+            - - -0.6977732461366901
+              - 13.57026057885211
+            - - -0.5595724519533621
+              - 13.545021176473739
+            - - -0.4204701072073469
+              - 13.525348234866543
+            - - -0.2806903254995525
+              - 13.511273449928906
+            - - -0.14045831187788718
+              - 13.502819498135047
+            - - 2.143131898507868e-16
+              - 13.5
+            - - 0.14045831187788838
+              - 13.502819498135047
+            - - 0.28069032549955214
+              - 13.511273449928906
+            - - 0.4204701072073473
+              - 13.525348234866543
+            - - 0.5595724519533634
+              - 13.545021176473739
+            - - 0.6977732461366898
+              - 13.57026057885211
+            - - 0.8348498286822071
+              - 13.60102577774569
+            - - 0.9705813497791458
+              - 13.637267206056823
+            - - 1.1047491267014482
+              - 13.67892647370577
+            - - 1.2371369961366494
+              - 13.725936461705427
+            - - 1.3675316624556204
+              - 13.778221430299505
+            - - 1.495723041362071
+              - 13.835697140990042
+            - - 1.621504598368142
+              - 13.89827099225755
+            - - 1.7446736815507462
+              - 13.965842168755197
+            - - 1.8650318480525523
+              - 14.038301803736633
+            - - 1.9823851838015676
+              - 14.115533154455745
+            - - 2.0965446159342
+              - 14.197411790255778
+            - - 2.2073262174184505
+              - 14.28380579304477
+            - - 2.314551503386445
+              - 14.374575969834293
+            - - 2.41804771869886
+              - 14.469576076999106
+            - - 2.5176481162779476
+              - 14.56865305589636
+            - - 2.6131922257607223
+              - 14.671647279464787
+            - - 2.7045261120394697
+              - 14.778392809406515
+            - - 2.7915026232730296
+              - 14.888717663537205
+            - - 2.873981627969279
+              - 15.00244409287373
+            - - 6.0
+              - 19.5
+            - - 8.0
+              - 19.5
+            - - 8.0
+              - 22.5
+            - - -8.0
+              - 22.5
+          pos:
+          - -32.0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module rail_turn_sweep(section,lead,axis,angle,extra) {\n     \
+            \   n=ceil(angle*2);\n        m=len(section);\n        points=[for(i=[-1:n+1],\
+            \ p=section)\n            let(t=angle*max(0,min(n,i))/n, r=axis-p[1],\n\
+            \                b=i<0 ? -lead-extra : i>n ? lead+extra : 0)\n       \
+            \     [p[0],lead+r*sin(t)+b*cos(t),axis-r*cos(t)+b*sin(t)]];\n       \
+            \ sides=[for(i=[0:n+1],j=[0:m-1])\n            let(a=i*m+j,b=i*m+(j+1)%m)\
+            \ [a,b,b+m,a+m]];\n        polyhedron(points=points,faces=concat(\n  \
+            \          [[for(j=[m-1:-1:0]) j]],sides,\n            [[for(j=[0:m-1])\
+            \ (n+2)*m+j]]),convexity=8);\n    }"
+          type: negative
+      - inclusion: 'true'
+        objects:
+        - - h: 60.2
+            inclusion: 'true'
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.0
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6
+              height: 6
+              inclusion: 'true'
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.77
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 'true'
+            pos:
+            - -14
+            - 15
+            - 2.4530334201637896
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6
+            - 10.09393315967242
+            type: positive
+        - - inclusion: 'true'
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos:
+        - -32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 'true'
+        objects:
+        - - height: 14
+            inclusion: 'true'
+            points:
+            - - -0.1
+              - -0.1
+            - - 3.5
+              - -0.1
+            - - 3.5
+              - 1
+            - - 3.5
+              - 1
+            - - 0
+              - 3
+            - - -0.1
+              - 3.1
+            pos:
+            - -7.0
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: positive
+        pos:
+        - -32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 'true'
+        objects:
+        - - h: 60.2
+            inclusion: 'true'
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.0
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6
+              height: 6
+              inclusion: 'true'
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.77
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 'true'
+            pos:
+            - 0
+            - 15
+            - 2.4530334201637896
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6
+            - 10.09393315967242
+            type: positive
+        - - inclusion: 'true'
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos: *id001
+        rot: *id002
+        type: rotation
+        typetype: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 97.5
+          - 7.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 112.5
+          - 7.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 112.5
+          - 22.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 105.0
+          - 15.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 120.0
+          - 15.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - -39.1
+          - 120.0
+          - 30.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+    - inclusion: 'true'
+      objects:
+      - inclusion: 'true'
+        objects:
+        - - height: 5.5
+            inclusion: 'true'
+            points:
+            - - -5.744562646538029
+              - 2.9999999999999982
+            - - -5.683755802857936
+              - 2.914058251335595
+            - - -5.621663333470912
+              - 2.8290407140432645
+            - - -5.558299283258128
+              - 2.7449666184937884
+            - - -5.493677984723419
+              - 2.661854981658032
+            - - -5.427814054751375
+              - 2.579724602805449
+            - - -5.360722391301104
+              - 2.4985940592518254
+            - - -5.292418170036422
+              - 2.418481702157205
+            - - -5.222916840893208
+              - 2.3394056523749995
+            - - -5.152234124584764
+              - 2.261383796353173
+            - - -5.080386009045873
+              - 2.1844337820884503
+            - - -5.007388745816455
+              - 2.1085730151344686
+            - - -4.933258846365585
+              - 2.0338186546647643
+            - - -4.858013078356702
+              - 1.9601876095914808
+            - - -4.781668461854888
+              - 1.8876965347406944
+            - - -4.704242265477057
+              - 1.8163618270852186
+            - - -4.625752002485895
+              - 1.746199622035708
+            - - -4.546215426828507
+              - 1.677225789790957
+            - - -4.465650529120575
+              - 1.6094559317481574
+            - - -4.384075532577024
+              - 1.542905376973983
+            - - -4.301508888890051
+              - 1.4775891787372544
+            - - -4.217969274055486
+              - 1.4135221111040064
+            - - -4.133475584148402
+              - 1.3507186655956822
+            - - -4.048046931048976
+              - 1.2891930479112705
+            - - -3.9617026381194913
+              - 1.2289591747140571
+            - - -3.8744622358335428
+              - 1.1700306704837846
+            - - -3.786345457358385
+              - 1.1124208644348972
+            - - -3.6973722340914117
+              - 1.056142787501547
+            - - -3.607562691151826
+              - 1.0012091693901022
+            - - -3.5169371428284837
+              - 0.9476324356997763
+            - - -3.4255160879849256
+              - 0.8954247051120383
+            - - -3.3333202054226927
+              - 0.8445977866494525
+            - - -3.2403703492039293
+              - 0.7951631770045715
+            - - -3.146687543934325
+              - 0.7471320579394476
+            - - -3.0522929800075063
+              - 0.7005152937564088
+            - - -2.957208008811924
+              - 0.6553234288406307
+            - - -2.861454137901304
+              - 0.6115666852750588
+            - - -2.765053026129801
+              - 0.5692549605282569
+            - - -2.668026478752914
+              - 0.5283978252156656
+            - - -2.570396442495287
+              - 0.48900452093479263
+            - - -2.4721850005865216
+              - 0.4510839581748325
+            - - -2.373414367766099
+              - 0.41464471430117555
+            - - -2.2741068852585595
+              - 0.37969503161526497
+            - - -2.174285015720085
+              - 0.3462428154902497
+            - - -2.073971338157593
+              - 0.3142956325828461
+            - - -1.9731885428215261
+              - 0.2838607091218055
+            - - -1.8719594260734806
+              - 0.25494492927339785
+            - - -1.770306885229827
+              - 0.22755483358426343
+            - - -1.6682539133824918
+              - 0.2016966175019821
+            - - -1.5658235941980923
+              - 0.17737612997370622
+            - - -1.4630390966965667
+              - 0.15459887212317547
+            - - -1.3599236700105006
+              - 0.13336999600639832
+            - - -1.2565006381263453
+              - 0.11369430344628917
+            - - -1.1527933946086903
+              - 0.09557624494653627
+            - - -1.0488253973088
+              - 0.07901991868492342
+            - - -0.9446201630586196
+              - 0.0640290695863559
+            - - -0.8402012623514296
+              - 0.05060708847578077
+            - - -0.7355923140103597
+              - 0.03875701131120657
+            - - -0.6308169798459868
+              - 0.028481518496993097
+            - - -0.5258989593041937
+              - 0.01978293427756217
+            - - -0.42086198410551723
+              - 0.012663226211665268
+            - - -0.3157298128772076
+              - 0.007124004727344868
+            - - -0.2105262257791897
+              - 0.003166522757656942
+            - - -0.10527501912515098
+              - 0.0007916754572736551
+            - - 4.286263797015736e-16
+              - 0.0
+            - - 0.10527501912515184
+              - 0.0007916754572736551
+            - - 0.21052622577919053
+              - 0.003166522757656942
+            - - 0.31572981287720847
+              - 0.007124004727344868
+            - - 0.42086198410551806
+              - 0.012663226211666156
+            - - 0.5258989593041931
+              - 0.01978293427756217
+            - - 0.6308169798459877
+              - 0.028481518496993097
+            - - 0.7355923140103606
+              - 0.03875701131120657
+            - - 0.8402012623514304
+              - 0.05060708847578077
+            - - 0.9446201630586204
+              - 0.0640290695863559
+            - - 1.0488253973088006
+              - 0.07901991868492342
+            - - 1.152793394608691
+              - 0.09557624494653627
+            - - 1.256500638126346
+              - 0.11369430344628917
+            - - 1.3599236700105015
+              - 0.1333699960063992
+            - - 1.4630390966965674
+              - 0.15459887212317636
+            - - 1.5658235941980934
+              - 0.17737612997370622
+            - - 1.6682539133824927
+              - 0.2016966175019821
+            - - 1.7703068852298278
+              - 0.22755483358426432
+            - - 1.8719594260734815
+              - 0.25494492927339785
+            - - 1.9731885428215272
+              - 0.2838607091218055
+            - - 2.0739713381575937
+              - 0.3142956325828461
+            - - 2.174285015720086
+              - 0.3462428154902506
+            - - 2.2741068852585604
+              - 0.37969503161526497
+            - - 2.3734143677660993
+              - 0.41464471430117555
+            - - 2.4721850005865225
+              - 0.4510839581748325
+            - - 2.570396442495288
+              - 0.48900452093479263
+            - - 2.668026478752915
+              - 0.5283978252156656
+            - - 2.765053026129803
+              - 0.5692549605282586
+            - - 2.8614541379013048
+              - 0.6115666852750588
+            - - 2.957208008811925
+              - 0.6553234288406307
+            - - 3.0522929800075085
+              - 0.7005152937564105
+            - - 3.1466875439343247
+              - 0.7471320579394476
+            - - 3.24037034920393
+              - 0.7951631770045715
+            - - 3.3333202054226954
+              - 0.8445977866494543
+            - - 3.425516087984925
+              - 0.8954247051120383
+            - - 3.5169371428284846
+              - 0.9476324356997772
+            - - 3.6075626911518284
+              - 1.001209169390103
+            - - 3.697372234091411
+              - 1.056142787501547
+            - - 3.7863454573583857
+              - 1.112420864434898
+            - - 3.874462235833545
+              - 1.1700306704837864
+            - - 3.961702638119492
+              - 1.2289591747140571
+            - - 4.048046931048976
+              - 1.2891930479112705
+            - - 4.133475584148405
+              - 1.350718665595684
+            - - 4.217969274055487
+              - 1.4135221111040064
+            - - 4.3015088888900515
+              - 1.4775891787372544
+            - - 4.384075532577024
+              - 1.542905376973982
+            - - 4.465650529120576
+              - 1.6094559317481574
+            - - 4.546215426828507
+              - 1.677225789790958
+            - - 4.625752002485896
+              - 1.7461996220357099
+            - - 4.704242265477058
+              - 1.8163618270852195
+            - - 4.781668461854888
+              - 1.8876965347406944
+            - - 4.858013078356701
+              - 1.9601876095914799
+            - - 4.933258846365586
+              - 2.033818654664765
+            - - 5.007388745816456
+              - 2.1085730151344695
+            - - 5.080386009045872
+              - 2.1844337820884503
+            - - 5.152234124584765
+              - 2.261383796353173
+            - - 5.222916840893209
+              - 2.3394056523749995
+            - - 5.292418170036421
+              - 2.418481702157205
+            - - 5.360722391301105
+              - 2.4985940592518254
+            - - 5.427814054751376
+              - 2.5797246028054506
+            - - 5.493677984723418
+              - 2.661854981658032
+            - - 5.558299283258128
+              - 2.7449666184937893
+            - - 5.621663333470913
+              - 2.829040714043267
+            - - 5.683755802857936
+              - 2.914058251335595
+            - - 5.744562646538029
+              - 2.999999999999999
+            pos:
+            - 0
+            - 2
+            - 0
+            rot:
+            - 90
+            - 0
+            - 0
+            shape: polygon
+            type: positive
+        - - height: 14.2
+            inclusion: 'true'
+            points:
+            - - -3.6
+              - 0.9428571428571428
+            - - 0
+              - 3
+            - - 2.1
+              - 3
+            - - 2.1
+              - 3.1
+            - - -3.6
+              - 3.1
+            pos:
+            - -7.1
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: negative
+        pos:
+        - 0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+      pos: &id003
+      - 32.0
+      - 131.59522880952835
+      - 54.50852851649728
+      rot: &id004
+      - -45
+      - 0
+      - 180
+      type: rotation
+      typetype: positive
+    - inclusion: 'true'
+      objects:
+      - - inclusion: 'true'
+          objects:
+          - module: oobb_rounded_rectangle_edges
+            module_kwargs:
+              radius: 7
+              radius_bottom: 1.5
+              radius_top: 1.5
+              size:
+              - 145.59522880952835
+              - 88.00852851649728
+              - 14
+            pos:
+            - 0
+            - 0
+            - 0
+            shape: raw_scad
+            source: "module oobb_rounded_rectangle_edges(size, radius, radius_top,\
+              \ radius_bottom) {\n      rt=radius_top; rb=radius_bottom; depth=size[2];\
+              \ n=16;\n      lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+              \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+              \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+              \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+              \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+              \    }"
+            type: positive
+          pos:
+          - 25.0
+          - 58.797614404764175
+          - 44.00426425824864
+          rot:
+          - 90
+          - 0
+          - 90
+          type: rotation
+          typetype: positive
+      - - inclusion: 'true'
+          pos:
+          - 18.0
+          - -15
+          - -1
+          rot:
+          - 0
+          - 0
+          - 0
+          shape: cube
+          size:
+          - 28
+          - 15
+          - 90.00852851649728
+          type: negative
+      - - height: 14.2
+          inclusion: 'true'
+          points:
+          - - 0
+            - 20.5
+          - - 30.0
+            - 20.5
+          - - 30.571725474304696
+            - 20.501754037290283
+          - - 31.143429423468422
+            - 20.507016083122636
+          - - 31.715090323160627
+            - 20.51578593938399
+          - - 32.286686650671534
+            - 20.528063275894226
+          - - 32.85819688572249
+            - 20.543847630418554
+          - - 33.42959951127615
+            - 20.56313840868495
+          - - 34.00087301434664
+            - 20.585934884406527
+          - - 34.57199588680943
+            - 20.61223619930884
+          - - 35.142946626211184
+            - 20.642041363162264
+          - - 35.713703736579276
+            - 20.675349253819235
+          - - 36.28424572923108
+            - 20.71215861725645
+          - - 36.85455112358305
+            - 20.75246806762223
+          - - 37.42459844795942
+            - 20.796276087288533
+          - - 37.99436624040062
+            - 20.84358102690817
+          - - 38.56383304947131
+            - 20.89438110547691
+          - - 39.13297743506799
+            - 20.948674410400514
+          - - 39.701777969226214
+            - 21.00645889756673
+          - - 40.27021323692737
+            - 21.067732391422282
+          - - 40.83826183690489
+            - 21.13249258505475
+          - - 41.40590238245007
+            - 21.20073704027945
+          - - 41.973113502217196
+            - 21.272463187731205
+          - - 42.5398738410282
+            - 21.347668326961127
+          - - 43.10616206067664
+            - 21.426349626538197
+          - - 43.67195684073113
+            - 21.50850412415599
+          - - 44.23723687933799
+            - 21.59412872674409
+          - - 44.801980894023266
+            - 21.683220210584594
+          - - 45.36616762249399
+            - 21.77577522143352
+          - - 45.929775823438725
+            - 21.871790274646997
+          - - 46.492784277327246
+            - 21.97126175531254
+          - - 47.055171787209495
+            - 22.07418591838514
+          - - 47.61691717951357
+            - 22.1805588888282
+          - - 48.177999304842956
+            - 22.290376661759538
+          - - 48.738397038772774
+            - 22.403635102602053
+          - - 49.29808928264506
+            - 22.520329947239475
+          - - 49.85705496436317
+            - 22.640456802176843
+          - - 50.41527303918514
+            - 22.764011144705975
+          - - 50.972722490515935
+            - 22.890988323075717
+          - - 51.529382330698795
+            - 23.021383556667047
+          - - 52.085231601805354
+            - 23.15519193617314
+          - - 52.640249376424734
+            - 23.292408423784124
+          - - 53.194414758451416
+            - 23.4330278533768
+          - - 53.74770688387197
+            - 23.577044930709135
+          - - 54.30010492155061
+            - 23.72445423361954
+          - - 54.851588074013435
+            - 23.87525021223111
+          - - 55.40213557823143
+            - 24.029427189160444
+          - - 55.951726706402255
+            - 24.186979359731524
+          - - 56.500340766730574
+            - 24.347900792194167
+          - - 57.04795710420706
+            - 24.512185427947415
+          - - 57.59455510138615
+            - 24.679827081767556
+          - - 58.14011417916218
+            - 24.8508194420411
+          - - 58.684613797544216
+            - 25.025156071002314
+          - - 59.22803345642939
+            - 25.202830404975657
+          - - 59.77035269637467
+            - 25.38383575462288
+          - - 60.311551099367215
+            - 25.568165305194853
+          - - 60.851608289593024
+            - 25.755812116788206
+          - - 61.39050393420412
+            - 25.946769124606533
+          - - 61.928217744084094
+            - 26.14102913922642
+          - - 62.464729474611886
+            - 26.338584846868102
+          - - 63.000018926424104
+            - 26.539428809670866
+          - - 63.53406594617544
+            - 26.743553465973022
+          - - 64.06685042729742
+            - 26.950951130596607
+          - - 64.59835231075547
+            - 27.161613995136804
+          - - 65.1285515858041
+            - 27.375534128255808
+          - - 65.65742829074026
+            - 27.592703475981537
+          - - 66.18496251365494
+            - 27.81311386201078
+          - - 66.71113439318279
+            - 28.03675698801706
+          - - 67.23592411924996
+            - 28.26362443396313
+          - - 67.75931193381987
+            - 28.493707658417833
+          - - 68.28127813163712
+            - 28.72699799887785
+          - - 68.80180306096938
+            - 28.963486672093694
+          - - 69.32086712434727
+            - 29.20316477440049
+          - - 69.83845077930216
+            - 29.446023282053147
+          - - 70.354534539102
+            - 29.69205305156612
+          - - 70.86909897348492
+            - 29.941244820057648
+          - - 71.38212470939078
+            - 30.19358920559847
+          - - 71.89359243169062
+            - 30.44907670756514
+          - - 72.40348288391377
+            - 30.707697706997564
+          - - 72.91177686897286
+            - 30.969442466961326
+          - - 73.41845524988668
+            - 31.234301132914112
+          - - 73.92349895050056
+            - 31.502263733076873
+          - - 74.4268889562046
+            - 31.773320178809172
+          - - 74.92860631464963
+            - 32.04746026498901
+          - - 75.42863213646066
+            - 32.324673670397104
+          - - 75.92694759594812
+            - 32.604949958105394
+          - - 76.4235339318166
+            - 32.8882785758701
+          - - 76.91837244787125
+            - 33.174648856528876
+          - - 77.41144451372159
+            - 33.4640500184025
+          - - 77.90273156548307
+            - 33.756471165700844
+          - - 78.39221510647583
+            - 34.05190128893294
+          - - 78.87987670792123
+            - 34.35032926532165
+          - - 79.36569800963557
+            - 34.651743859222336
+          - - 79.84966072072146
+            - 34.956133722545886
+          - - 80.33174662025638
+            - 35.263487395186004
+          - - 80.81193755797865
+            - 35.57379330545062
+          - - 81.29021545497088
+            - 35.88703977049761
+          - - 81.76656230434058
+            - 36.20321499677458
+          - - 82.24096017189811
+            - 36.522307080462994
+          - - 82.71339119683186
+            - 36.844304007926254
+          - - 83.1838375923808
+            - 37.16919365616204
+          - - 83.65228164650401
+            - 37.496963793258686
+          - - 84.11870572254762
+            - 37.82760207885582
+          - - 84.58309225990878
+            - 38.16109606460887
+          - - 85.04542377469684
+            - 38.49743319465773
+          - - 85.5056828603916
+            - 38.8366008060996
+          - - 85.9638521884986
+            - 39.17858612946557
+          - - 86.4199145092016
+            - 39.52337628920151
+          - - 86.87385265201199
+            - 39.87095830415279
+          - - 87.32564952641526
+            - 40.22131908805302
+          - - 87.77528812251447
+            - 40.57444545001668
+          - - 88.22275151167057
+            - 40.93032409503584
+          - - 88.66802284713988
+            - 41.28894162448067
+          - - 89.11108536470832
+            - 41.65028453660386
+          - - 89.55192238332248
+            - 42.01433922704902
+          - - 89.9905173057178
+            - 42.3810919893628
+          - - 90.42685361904333
+            - 42.750529015511006
+          - - 90.86091489548352
+            - 43.12263639639839
+          - - 91.2926847928766
+            - 43.49740012239238
+          - - 91.72214705533
+            - 43.87480608385053
+          - - 92.14928551383227
+            - 44.2548400716517
+          - - 92.57408408686186
+            - 44.637487777731025
+          - - 92.99652678099258
+            - 45.02273479561866
+          - - 93.4165976914958
+            - 45.41056662098211
+          - - 93.83428100293912
+            - 45.80096865217236
+          - - 94.24956098978197
+            - 46.193926190773595
+          - - 94.66242201696757
+            - 46.5894244421566
+          - - 95.07284854051156
+            - 46.98744851603571
+          - - 95.48082510808733
+            - 47.38798342702955
+          - - 95.8863363596077
+            - 47.79101409522508
+          - - 117.09953979520412
+            - 69.0042175308215
+          - - 131.59522880952835
+            - 54.50852851649728
+          - - 133.59522880952835
+            - 54.50852851649728
+          - - 133.59522880952835
+            - 89.00852851649728
+          - - -1
+            - 89.00852851649728
+          - - -1
+            - 20.5
+          pos:
+          - 24.9
+          - 0
+          - 0
+          rot:
+          - 90
+          - 0
+          - 90
+          shape: polygon
+          type: negative
+      - - inclusion: 'true'
+          module: rail_turn_sweep
+          module_kwargs:
+            angle: 45
+            axis: 113.67735045483278
+            extra: 0.1
+            lead: 30
+            section:
+            - - -8.0
+              - 19.5
+            - - -6.0
+              - 19.5
+            - - -2.873981627969279
+              - 15.00244409287373
+            - - -2.7915026232730296
+              - 14.888717663537205
+            - - -2.704526112039469
+              - 14.778392809406515
+            - - -2.613192225760722
+              - 14.671647279464787
+            - - -2.5176481162779476
+              - 14.568653055896363
+            - - -2.418047718698859
+              - 14.469576076999104
+            - - -2.314551503386445
+              - 14.374575969834293
+            - - -2.207326217418451
+              - 14.28380579304477
+            - - -2.0965446159341985
+              - 14.197411790255778
+            - - -1.9823851838015671
+              - 14.115533154455745
+            - - -1.8650318480525527
+              - 14.038301803736633
+            - - -1.744673681550745
+              - 13.965842168755197
+            - - -1.6215045983681415
+              - 13.89827099225755
+            - - -1.495723041362071
+              - 13.835697140990042
+            - - -1.3675316624556193
+              - 13.778221430299505
+            - - -1.2371369961366492
+              - 13.725936461705425
+            - - -1.1047491267014484
+              - 13.67892647370577
+            - - -0.9705813497791447
+              - 13.637267206056823
+            - - -0.8348498286822068
+              - 13.60102577774569
+            - - -0.6977732461366901
+              - 13.57026057885211
+            - - -0.5595724519533621
+              - 13.545021176473739
+            - - -0.4204701072073469
+              - 13.525348234866543
+            - - -0.2806903254995525
+              - 13.511273449928906
+            - - -0.14045831187788718
+              - 13.502819498135047
+            - - 2.143131898507868e-16
+              - 13.5
+            - - 0.14045831187788838
+              - 13.502819498135047
+            - - 0.28069032549955214
+              - 13.511273449928906
+            - - 0.4204701072073473
+              - 13.525348234866543
+            - - 0.5595724519533634
+              - 13.545021176473739
+            - - 0.6977732461366898
+              - 13.57026057885211
+            - - 0.8348498286822071
+              - 13.60102577774569
+            - - 0.9705813497791458
+              - 13.637267206056823
+            - - 1.1047491267014482
+              - 13.67892647370577
+            - - 1.2371369961366494
+              - 13.725936461705427
+            - - 1.3675316624556204
+              - 13.778221430299505
+            - - 1.495723041362071
+              - 13.835697140990042
+            - - 1.621504598368142
+              - 13.89827099225755
+            - - 1.7446736815507462
+              - 13.965842168755197
+            - - 1.8650318480525523
+              - 14.038301803736633
+            - - 1.9823851838015676
+              - 14.115533154455745
+            - - 2.0965446159342
+              - 14.197411790255778
+            - - 2.2073262174184505
+              - 14.28380579304477
+            - - 2.314551503386445
+              - 14.374575969834293
+            - - 2.41804771869886
+              - 14.469576076999106
+            - - 2.5176481162779476
+              - 14.56865305589636
+            - - 2.6131922257607223
+              - 14.671647279464787
+            - - 2.7045261120394697
+              - 14.778392809406515
+            - - 2.7915026232730296
+              - 14.888717663537205
+            - - 2.873981627969279
+              - 15.00244409287373
+            - - 6.0
+              - 19.5
+            - - 8.0
+              - 19.5
+            - - 8.0
+              - 22.5
+            - - -8.0
+              - 22.5
+          pos:
+          - 32.0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module rail_turn_sweep(section,lead,axis,angle,extra) {\n     \
+            \   n=ceil(angle*2);\n        m=len(section);\n        points=[for(i=[-1:n+1],\
+            \ p=section)\n            let(t=angle*max(0,min(n,i))/n, r=axis-p[1],\n\
+            \                b=i<0 ? -lead-extra : i>n ? lead+extra : 0)\n       \
+            \     [p[0],lead+r*sin(t)+b*cos(t),axis-r*cos(t)+b*sin(t)]];\n       \
+            \ sides=[for(i=[0:n+1],j=[0:m-1])\n            let(a=i*m+j,b=i*m+(j+1)%m)\
+            \ [a,b,b+m,a+m]];\n        polyhedron(points=points,faces=concat(\n  \
+            \          [[for(j=[m-1:-1:0]) j]],sides,\n            [[for(j=[0:m-1])\
+            \ (n+2)*m+j]]),convexity=8);\n    }"
+          type: negative
+      - inclusion: 'true'
+        objects:
+        - - h: 60.2
+            inclusion: 'true'
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.0
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6
+              height: 6
+              inclusion: 'true'
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.77
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 'true'
+            pos:
+            - 0
+            - 15
+            - 2.4530334201637896
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6
+            - 10.09393315967242
+            type: positive
+        - - inclusion: 'true'
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos:
+        - 32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 'true'
+        objects:
+        - - height: 14
+            inclusion: 'true'
+            points:
+            - - -0.1
+              - -0.1
+            - - 3.5
+              - -0.1
+            - - 3.5
+              - 1
+            - - 3.5
+              - 1
+            - - 0
+              - 3
+            - - -0.1
+              - 3.1
+            pos:
+            - -7.0
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: positive
+        pos:
+        - 32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 'true'
+        objects:
+        - - h: 60.2
+            inclusion: 'true'
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.0
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6
+              height: 6
+              inclusion: 'true'
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.77
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 'true'
+            pos:
+            - -14
+            - 15
+            - 2.4530334201637896
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6
+            - 10.09393315967242
+            type: positive
+        - - inclusion: 'true'
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos: *id003
+        rot: *id004
+        type: rotation
+        typetype: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 97.5
+          - 7.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 112.5
+          - 7.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 112.5
+          - 22.5
+          r: 3.0
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 105.0
+          - 15.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 120.0
+          - 15.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 'true'
+          pos:
+          - 24.9
+          - 120.0
+          - 30.0
+          r: 1.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+    - - inclusion: 'true'
+        objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 7
+            radius_bottom: 1.5
+            radius_top: 1.5
+            size:
+            - 74
+            - 14
+            - 3
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 0
+        - 37.5
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+    - - inclusion: 'true'
+        objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 7
+            radius_bottom: 1.5
+            radius_top: 1.5
+            size:
+            - 74
+            - 14
+            - 3
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 0
+        - 112.5
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - -15
+        - 37.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 0
+        - 37.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 15
+        - 37.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - -15
+        - 112.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 0
+        - 112.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 15
+        - 112.5
+        - -0.1
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - -7.5
+        - 37.5
+        - -0.1
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 7.5
+        - 37.5
+        - -0.1
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - -7.5
+        - 112.5
+        - -0.1
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 'true'
+        pos:
+        - 7.5
+        - 112.5
+        - -0.1
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+    typetype: positive
+  - inclusion: 3dpr
+    objects:
+    - inclusion: 3dpr
+      objects:
+      - inclusion: 3dpr
+        objects:
+        - - height: 5.5
+            inclusion: 3dpr
+            points:
+            - - -5.744562646538029
+              - 2.9999999999999982
+            - - -5.683755802857936
+              - 2.914058251335595
+            - - -5.621663333470912
+              - 2.8290407140432645
+            - - -5.558299283258128
+              - 2.7449666184937884
+            - - -5.493677984723419
+              - 2.661854981658032
+            - - -5.427814054751375
+              - 2.579724602805449
+            - - -5.360722391301104
+              - 2.4985940592518254
+            - - -5.292418170036422
+              - 2.418481702157205
+            - - -5.222916840893208
+              - 2.3394056523749995
+            - - -5.152234124584764
+              - 2.261383796353173
+            - - -5.080386009045873
+              - 2.1844337820884503
+            - - -5.007388745816455
+              - 2.1085730151344686
+            - - -4.933258846365585
+              - 2.0338186546647643
+            - - -4.858013078356702
+              - 1.9601876095914808
+            - - -4.781668461854888
+              - 1.8876965347406944
+            - - -4.704242265477057
+              - 1.8163618270852186
+            - - -4.625752002485895
+              - 1.746199622035708
+            - - -4.546215426828507
+              - 1.677225789790957
+            - - -4.465650529120575
+              - 1.6094559317481574
+            - - -4.384075532577024
+              - 1.542905376973983
+            - - -4.301508888890051
+              - 1.4775891787372544
+            - - -4.217969274055486
+              - 1.4135221111040064
+            - - -4.133475584148402
+              - 1.3507186655956822
+            - - -4.048046931048976
+              - 1.2891930479112705
+            - - -3.9617026381194913
+              - 1.2289591747140571
+            - - -3.8744622358335428
+              - 1.1700306704837846
+            - - -3.786345457358385
+              - 1.1124208644348972
+            - - -3.6973722340914117
+              - 1.056142787501547
+            - - -3.607562691151826
+              - 1.0012091693901022
+            - - -3.5169371428284837
+              - 0.9476324356997763
+            - - -3.4255160879849256
+              - 0.8954247051120383
+            - - -3.3333202054226927
+              - 0.8445977866494525
+            - - -3.2403703492039293
+              - 0.7951631770045715
+            - - -3.146687543934325
+              - 0.7471320579394476
+            - - -3.0522929800075063
+              - 0.7005152937564088
+            - - -2.957208008811924
+              - 0.6553234288406307
+            - - -2.861454137901304
+              - 0.6115666852750588
+            - - -2.765053026129801
+              - 0.5692549605282569
+            - - -2.668026478752914
+              - 0.5283978252156656
+            - - -2.570396442495287
+              - 0.48900452093479263
+            - - -2.4721850005865216
+              - 0.4510839581748325
+            - - -2.373414367766099
+              - 0.41464471430117555
+            - - -2.2741068852585595
+              - 0.37969503161526497
+            - - -2.174285015720085
+              - 0.3462428154902497
+            - - -2.073971338157593
+              - 0.3142956325828461
+            - - -1.9731885428215261
+              - 0.2838607091218055
+            - - -1.8719594260734806
+              - 0.25494492927339785
+            - - -1.770306885229827
+              - 0.22755483358426343
+            - - -1.6682539133824918
+              - 0.2016966175019821
+            - - -1.5658235941980923
+              - 0.17737612997370622
+            - - -1.4630390966965667
+              - 0.15459887212317547
+            - - -1.3599236700105006
+              - 0.13336999600639832
+            - - -1.2565006381263453
+              - 0.11369430344628917
+            - - -1.1527933946086903
+              - 0.09557624494653627
+            - - -1.0488253973088
+              - 0.07901991868492342
+            - - -0.9446201630586196
+              - 0.0640290695863559
+            - - -0.8402012623514296
+              - 0.05060708847578077
+            - - -0.7355923140103597
+              - 0.03875701131120657
+            - - -0.6308169798459868
+              - 0.028481518496993097
+            - - -0.5258989593041937
+              - 0.01978293427756217
+            - - -0.42086198410551723
+              - 0.012663226211665268
+            - - -0.3157298128772076
+              - 0.007124004727344868
+            - - -0.2105262257791897
+              - 0.003166522757656942
+            - - -0.10527501912515098
+              - 0.0007916754572736551
+            - - 4.286263797015736e-16
+              - 0.0
+            - - 0.10527501912515184
+              - 0.0007916754572736551
+            - - 0.21052622577919053
+              - 0.003166522757656942
+            - - 0.31572981287720847
+              - 0.007124004727344868
+            - - 0.42086198410551806
+              - 0.012663226211666156
+            - - 0.5258989593041931
+              - 0.01978293427756217
+            - - 0.6308169798459877
+              - 0.028481518496993097
+            - - 0.7355923140103606
+              - 0.03875701131120657
+            - - 0.8402012623514304
+              - 0.05060708847578077
+            - - 0.9446201630586204
+              - 0.0640290695863559
+            - - 1.0488253973088006
+              - 0.07901991868492342
+            - - 1.152793394608691
+              - 0.09557624494653627
+            - - 1.256500638126346
+              - 0.11369430344628917
+            - - 1.3599236700105015
+              - 0.1333699960063992
+            - - 1.4630390966965674
+              - 0.15459887212317636
+            - - 1.5658235941980934
+              - 0.17737612997370622
+            - - 1.6682539133824927
+              - 0.2016966175019821
+            - - 1.7703068852298278
+              - 0.22755483358426432
+            - - 1.8719594260734815
+              - 0.25494492927339785
+            - - 1.9731885428215272
+              - 0.2838607091218055
+            - - 2.0739713381575937
+              - 0.3142956325828461
+            - - 2.174285015720086
+              - 0.3462428154902506
+            - - 2.2741068852585604
+              - 0.37969503161526497
+            - - 2.3734143677660993
+              - 0.41464471430117555
+            - - 2.4721850005865225
+              - 0.4510839581748325
+            - - 2.570396442495288
+              - 0.48900452093479263
+            - - 2.668026478752915
+              - 0.5283978252156656
+            - - 2.765053026129803
+              - 0.5692549605282586
+            - - 2.8614541379013048
+              - 0.6115666852750588
+            - - 2.957208008811925
+              - 0.6553234288406307
+            - - 3.0522929800075085
+              - 0.7005152937564105
+            - - 3.1466875439343247
+              - 0.7471320579394476
+            - - 3.24037034920393
+              - 0.7951631770045715
+            - - 3.3333202054226954
+              - 0.8445977866494543
+            - - 3.425516087984925
+              - 0.8954247051120383
+            - - 3.5169371428284846
+              - 0.9476324356997772
+            - - 3.6075626911518284
+              - 1.001209169390103
+            - - 3.697372234091411
+              - 1.056142787501547
+            - - 3.7863454573583857
+              - 1.112420864434898
+            - - 3.874462235833545
+              - 1.1700306704837864
+            - - 3.961702638119492
+              - 1.2289591747140571
+            - - 4.048046931048976
+              - 1.2891930479112705
+            - - 4.133475584148405
+              - 1.350718665595684
+            - - 4.217969274055487
+              - 1.4135221111040064
+            - - 4.3015088888900515
+              - 1.4775891787372544
+            - - 4.384075532577024
+              - 1.542905376973982
+            - - 4.465650529120576
+              - 1.6094559317481574
+            - - 4.546215426828507
+              - 1.677225789790958
+            - - 4.625752002485896
+              - 1.7461996220357099
+            - - 4.704242265477058
+              - 1.8163618270852195
+            - - 4.781668461854888
+              - 1.8876965347406944
+            - - 4.858013078356701
+              - 1.9601876095914799
+            - - 4.933258846365586
+              - 2.033818654664765
+            - - 5.007388745816456
+              - 2.1085730151344695
+            - - 5.080386009045872
+              - 2.1844337820884503
+            - - 5.152234124584765
+              - 2.261383796353173
+            - - 5.222916840893209
+              - 2.3394056523749995
+            - - 5.292418170036421
+              - 2.418481702157205
+            - - 5.360722391301105
+              - 2.4985940592518254
+            - - 5.427814054751376
+              - 2.5797246028054506
+            - - 5.493677984723418
+              - 2.661854981658032
+            - - 5.558299283258128
+              - 2.7449666184937893
+            - - 5.621663333470913
+              - 2.829040714043267
+            - - 5.683755802857936
+              - 2.914058251335595
+            - - 5.744562646538029
+              - 2.999999999999999
+            pos:
+            - 0
+            - 2
+            - 0
+            rot:
+            - 90
+            - 0
+            - 0
+            shape: polygon
+            type: positive
+        - - height: 14.2
+            inclusion: 3dpr
+            points:
+            - - -3.6
+              - 0.9428571428571428
+            - - 0
+              - 3
+            - - 2.1
+              - 3
+            - - 2.1
+              - 3.1
+            - - -3.6
+              - 3.1
+            pos:
+            - -7.1
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: negative
+        pos:
+        - 0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+      pos: &id005
+      - -32.0
+      - 131.772005504825
+      - 54.58175182120064
+      rot: &id006
+      - -45
+      - 0
+      - 180
+      type: rotation
+      typetype: positive
+    - inclusion: 3dpr
+      objects:
+      - - inclusion: 3dpr
+          objects:
+          - module: oobb_rounded_rectangle_edges
+            module_kwargs:
+              radius: 7
+              radius_bottom: 1.5
+              radius_top: 1.5
+              size:
+              - 145.772005504825
+              - 88.33175182120064
+              - 14
+            pos:
+            - 0
+            - 0
+            - 0
+            shape: raw_scad
+            source: "module oobb_rounded_rectangle_edges(size, radius, radius_top,\
+              \ radius_bottom) {\n      rt=radius_top; rb=radius_bottom; depth=size[2];\
+              \ n=16;\n      lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+              \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+              \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+              \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+              \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+              \    }"
+            type: positive
+          pos:
+          - -39.0
+          - 58.886002752412494
+          - 44.16587591060032
+          rot:
+          - 90
+          - 0
+          - 90
+          type: rotation
+          typetype: positive
+      - - inclusion: 3dpr
+          pos:
+          - -46.0
+          - -15
+          - -1
+          rot:
+          - 0
+          - 0
+          - 0
+          shape: cube
+          size:
+          - 28
+          - 15
+          - 90.33175182120064
+          type: negative
+      - - height: 14.2
+          inclusion: 3dpr
+          points:
+          - - 0
+            - 20.75
+          - - 30.0
+            - 20.75
+          - - 30.571725474304696
+            - 20.751754037290283
+          - - 31.143429423468422
+            - 20.757016083122636
+          - - 31.715090323160627
+            - 20.76578593938399
+          - - 32.286686650671534
+            - 20.778063275894226
+          - - 32.85819688572249
+            - 20.793847630418554
+          - - 33.42959951127615
+            - 20.81313840868495
+          - - 34.00087301434664
+            - 20.835934884406527
+          - - 34.57199588680943
+            - 20.86223619930884
+          - - 35.142946626211184
+            - 20.892041363162264
+          - - 35.713703736579276
+            - 20.925349253819235
+          - - 36.28424572923108
+            - 20.96215861725645
+          - - 36.85455112358305
+            - 21.00246806762223
+          - - 37.42459844795942
+            - 21.046276087288533
+          - - 37.99436624040062
+            - 21.09358102690817
+          - - 38.56383304947131
+            - 21.14438110547691
+          - - 39.13297743506799
+            - 21.198674410400514
+          - - 39.701777969226214
+            - 21.25645889756673
+          - - 40.27021323692737
+            - 21.317732391422282
+          - - 40.83826183690489
+            - 21.38249258505475
+          - - 41.40590238245007
+            - 21.45073704027945
+          - - 41.973113502217196
+            - 21.522463187731205
+          - - 42.5398738410282
+            - 21.597668326961127
+          - - 43.10616206067664
+            - 21.676349626538197
+          - - 43.67195684073113
+            - 21.75850412415599
+          - - 44.23723687933799
+            - 21.84412872674409
+          - - 44.801980894023266
+            - 21.933220210584594
+          - - 45.36616762249399
+            - 22.02577522143352
+          - - 45.929775823438725
+            - 22.121790274646997
+          - - 46.492784277327246
+            - 22.22126175531254
+          - - 47.055171787209495
+            - 22.32418591838514
+          - - 47.61691717951357
+            - 22.4305588888282
+          - - 48.177999304842956
+            - 22.540376661759538
+          - - 48.738397038772774
+            - 22.653635102602053
+          - - 49.29808928264506
+            - 22.770329947239475
+          - - 49.85705496436317
+            - 22.890456802176843
+          - - 50.41527303918514
+            - 23.014011144705975
+          - - 50.972722490515935
+            - 23.140988323075717
+          - - 51.529382330698795
+            - 23.271383556667047
+          - - 52.085231601805354
+            - 23.40519193617314
+          - - 52.640249376424734
+            - 23.542408423784124
+          - - 53.194414758451416
+            - 23.6830278533768
+          - - 53.74770688387197
+            - 23.827044930709135
+          - - 54.30010492155061
+            - 23.97445423361954
+          - - 54.851588074013435
+            - 24.12525021223111
+          - - 55.40213557823143
+            - 24.279427189160444
+          - - 55.951726706402255
+            - 24.436979359731524
+          - - 56.500340766730574
+            - 24.597900792194167
+          - - 57.04795710420706
+            - 24.762185427947415
+          - - 57.59455510138615
+            - 24.929827081767556
+          - - 58.14011417916218
+            - 25.1008194420411
+          - - 58.684613797544216
+            - 25.275156071002314
+          - - 59.22803345642939
+            - 25.452830404975657
+          - - 59.77035269637467
+            - 25.63383575462288
+          - - 60.311551099367215
+            - 25.818165305194853
+          - - 60.851608289593024
+            - 26.005812116788206
+          - - 61.39050393420412
+            - 26.196769124606533
+          - - 61.928217744084094
+            - 26.39102913922642
+          - - 62.464729474611886
+            - 26.588584846868102
+          - - 63.000018926424104
+            - 26.789428809670866
+          - - 63.53406594617544
+            - 26.993553465973022
+          - - 64.06685042729742
+            - 27.200951130596607
+          - - 64.59835231075547
+            - 27.411613995136804
+          - - 65.1285515858041
+            - 27.625534128255808
+          - - 65.65742829074026
+            - 27.842703475981537
+          - - 66.18496251365494
+            - 28.06311386201078
+          - - 66.71113439318279
+            - 28.28675698801706
+          - - 67.23592411924996
+            - 28.51362443396313
+          - - 67.75931193381987
+            - 28.743707658417833
+          - - 68.28127813163712
+            - 28.97699799887785
+          - - 68.80180306096938
+            - 29.213486672093694
+          - - 69.32086712434727
+            - 29.45316477440049
+          - - 69.83845077930216
+            - 29.696023282053147
+          - - 70.354534539102
+            - 29.94205305156612
+          - - 70.86909897348492
+            - 30.191244820057648
+          - - 71.38212470939078
+            - 30.44358920559847
+          - - 71.89359243169062
+            - 30.69907670756514
+          - - 72.40348288391377
+            - 30.957697706997564
+          - - 72.91177686897286
+            - 31.219442466961326
+          - - 73.41845524988668
+            - 31.484301132914112
+          - - 73.92349895050056
+            - 31.752263733076873
+          - - 74.4268889562046
+            - 32.02332017880917
+          - - 74.92860631464963
+            - 32.29746026498901
+          - - 75.42863213646066
+            - 32.574673670397104
+          - - 75.92694759594812
+            - 32.854949958105394
+          - - 76.4235339318166
+            - 33.1382785758701
+          - - 76.91837244787125
+            - 33.424648856528876
+          - - 77.41144451372159
+            - 33.7140500184025
+          - - 77.90273156548307
+            - 34.006471165700844
+          - - 78.39221510647583
+            - 34.30190128893294
+          - - 78.87987670792123
+            - 34.60032926532165
+          - - 79.36569800963557
+            - 34.901743859222336
+          - - 79.84966072072146
+            - 35.206133722545886
+          - - 80.33174662025638
+            - 35.513487395186004
+          - - 80.81193755797865
+            - 35.82379330545062
+          - - 81.29021545497088
+            - 36.13703977049761
+          - - 81.76656230434058
+            - 36.45321499677458
+          - - 82.24096017189811
+            - 36.772307080462994
+          - - 82.71339119683186
+            - 37.094304007926254
+          - - 83.1838375923808
+            - 37.41919365616204
+          - - 83.65228164650401
+            - 37.746963793258686
+          - - 84.11870572254762
+            - 38.07760207885582
+          - - 84.58309225990878
+            - 38.41109606460887
+          - - 85.04542377469684
+            - 38.74743319465773
+          - - 85.5056828603916
+            - 39.0866008060996
+          - - 85.9638521884986
+            - 39.42858612946557
+          - - 86.4199145092016
+            - 39.77337628920151
+          - - 86.87385265201199
+            - 40.12095830415279
+          - - 87.32564952641526
+            - 40.47131908805302
+          - - 87.77528812251447
+            - 40.82444545001668
+          - - 88.22275151167057
+            - 41.18032409503584
+          - - 88.66802284713988
+            - 41.53894162448067
+          - - 89.11108536470832
+            - 41.90028453660386
+          - - 89.55192238332248
+            - 42.26433922704902
+          - - 89.9905173057178
+            - 42.6310919893628
+          - - 90.42685361904333
+            - 43.000529015511006
+          - - 90.86091489548352
+            - 43.37263639639839
+          - - 91.2926847928766
+            - 43.74740012239238
+          - - 91.72214705533
+            - 44.12480608385053
+          - - 92.14928551383227
+            - 44.5048400716517
+          - - 92.57408408686186
+            - 44.887487777731025
+          - - 92.99652678099258
+            - 45.27273479561866
+          - - 93.4165976914958
+            - 45.66056662098211
+          - - 93.83428100293912
+            - 46.05096865217236
+          - - 94.24956098978197
+            - 46.443926190773595
+          - - 94.66242201696757
+            - 46.8394244421566
+          - - 95.07284854051156
+            - 47.23744851603571
+          - - 95.48082510808733
+            - 47.63798342702955
+          - - 95.8863363596077
+            - 48.04101409522508
+          - - 117.09953979520412
+            - 69.2542175308215
+          - - 131.772005504825
+            - 54.58175182120064
+          - - 133.772005504825
+            - 54.58175182120064
+          - - 133.772005504825
+            - 89.33175182120064
+          - - -1
+            - 89.33175182120064
+          - - -1
+            - 20.75
+          pos:
+          - -39.1
+          - 0
+          - 0
+          rot:
+          - 90
+          - 0
+          - 90
+          shape: polygon
+          type: negative
+      - - inclusion: 3dpr
+          module: rail_turn_sweep
+          module_kwargs:
+            angle: 45
+            axis: 113.92735045483278
+            extra: 0.1
+            lead: 30
+            section:
+            - - -8.0
+              - 19.75
+            - - -6.0
+              - 19.75
+            - - -2.873981627969279
+              - 15.25244409287373
+            - - -2.7915026232730296
+              - 15.138717663537205
+            - - -2.704526112039469
+              - 15.028392809406515
+            - - -2.613192225760722
+              - 14.921647279464787
+            - - -2.5176481162779476
+              - 14.818653055896363
+            - - -2.418047718698859
+              - 14.719576076999104
+            - - -2.314551503386445
+              - 14.624575969834293
+            - - -2.207326217418451
+              - 14.53380579304477
+            - - -2.0965446159341985
+              - 14.447411790255778
+            - - -1.9823851838015671
+              - 14.365533154455745
+            - - -1.8650318480525527
+              - 14.288301803736633
+            - - -1.744673681550745
+              - 14.215842168755197
+            - - -1.6215045983681415
+              - 14.14827099225755
+            - - -1.495723041362071
+              - 14.085697140990042
+            - - -1.3675316624556193
+              - 14.028221430299505
+            - - -1.2371369961366492
+              - 13.975936461705425
+            - - -1.1047491267014484
+              - 13.92892647370577
+            - - -0.9705813497791447
+              - 13.887267206056823
+            - - -0.8348498286822068
+              - 13.85102577774569
+            - - -0.6977732461366901
+              - 13.82026057885211
+            - - -0.5595724519533621
+              - 13.795021176473739
+            - - -0.4204701072073469
+              - 13.775348234866543
+            - - -0.2806903254995525
+              - 13.761273449928906
+            - - -0.14045831187788718
+              - 13.752819498135047
+            - - 2.143131898507868e-16
+              - 13.75
+            - - 0.14045831187788838
+              - 13.752819498135047
+            - - 0.28069032549955214
+              - 13.761273449928906
+            - - 0.4204701072073473
+              - 13.775348234866543
+            - - 0.5595724519533634
+              - 13.795021176473739
+            - - 0.6977732461366898
+              - 13.82026057885211
+            - - 0.8348498286822071
+              - 13.85102577774569
+            - - 0.9705813497791458
+              - 13.887267206056823
+            - - 1.1047491267014482
+              - 13.92892647370577
+            - - 1.2371369961366494
+              - 13.975936461705427
+            - - 1.3675316624556204
+              - 14.028221430299505
+            - - 1.495723041362071
+              - 14.085697140990042
+            - - 1.621504598368142
+              - 14.14827099225755
+            - - 1.7446736815507462
+              - 14.215842168755197
+            - - 1.8650318480525523
+              - 14.288301803736633
+            - - 1.9823851838015676
+              - 14.365533154455745
+            - - 2.0965446159342
+              - 14.447411790255778
+            - - 2.2073262174184505
+              - 14.53380579304477
+            - - 2.314551503386445
+              - 14.624575969834293
+            - - 2.41804771869886
+              - 14.719576076999106
+            - - 2.5176481162779476
+              - 14.81865305589636
+            - - 2.6131922257607223
+              - 14.921647279464787
+            - - 2.7045261120394697
+              - 15.028392809406515
+            - - 2.7915026232730296
+              - 15.138717663537205
+            - - 2.873981627969279
+              - 15.25244409287373
+            - - 6.0
+              - 19.75
+            - - 8.0
+              - 19.75
+            - - 8.0
+              - 22.75
+            - - -8.0
+              - 22.75
+          pos:
+          - -32.0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module rail_turn_sweep(section,lead,axis,angle,extra) {\n     \
+            \   n=ceil(angle*2);\n        m=len(section);\n        points=[for(i=[-1:n+1],\
+            \ p=section)\n            let(t=angle*max(0,min(n,i))/n, r=axis-p[1],\n\
+            \                b=i<0 ? -lead-extra : i>n ? lead+extra : 0)\n       \
+            \     [p[0],lead+r*sin(t)+b*cos(t),axis-r*cos(t)+b*sin(t)]];\n       \
+            \ sides=[for(i=[0:n+1],j=[0:m-1])\n            let(a=i*m+j,b=i*m+(j+1)%m)\
+            \ [a,b,b+m,a+m]];\n        polyhedron(points=points,faces=concat(\n  \
+            \          [[for(j=[m-1:-1:0]) j]],sides,\n            [[for(j=[0:m-1])\
+            \ (n+2)*m+j]]),convexity=8);\n    }"
+          type: negative
+      - inclusion: 3dpr
+        objects:
+        - - h: 60.2
+            inclusion: 3dpr
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.25
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6.5
+              height: 6.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.914249999999999
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6.5
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.8
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 3dpr
+            pos:
+            - -14
+            - 15
+            - 2.3281092556678846
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6.5
+            - 10.34378148866423
+            type: positive
+        - - inclusion: 3dpr
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos:
+        - -32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 3dpr
+        objects:
+        - - height: 14.4
+            inclusion: 3dpr
+            points:
+            - - -0.1
+              - -0.30000000000000004
+            - - 3.7
+              - -0.30000000000000004
+            - - 3.7
+              - 1.2
+            - - 3.5
+              - 1.2
+            - - 0
+              - 3.2
+            - - -0.1
+              - 3.3000000000000003
+            pos:
+            - -7.2
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: positive
+        pos:
+        - -32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 3dpr
+        objects:
+        - - h: 60.2
+            inclusion: 3dpr
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.25
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6.5
+              height: 6.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.914249999999999
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6.5
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.8
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 3dpr
+            pos:
+            - 0
+            - 15
+            - 2.3281092556678846
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6.5
+            - 10.34378148866423
+            type: positive
+        - - inclusion: 3dpr
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos: *id005
+        rot: *id006
+        type: rotation
+        typetype: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 97.5
+          - 7.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 112.5
+          - 7.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 112.5
+          - 22.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 105.0
+          - 15.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 120.0
+          - 15.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - -39.1
+          - 120.0
+          - 30.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+    - inclusion: 3dpr
+      objects:
+      - inclusion: 3dpr
+        objects:
+        - - height: 5.5
+            inclusion: 3dpr
+            points:
+            - - -5.744562646538029
+              - 2.9999999999999982
+            - - -5.683755802857936
+              - 2.914058251335595
+            - - -5.621663333470912
+              - 2.8290407140432645
+            - - -5.558299283258128
+              - 2.7449666184937884
+            - - -5.493677984723419
+              - 2.661854981658032
+            - - -5.427814054751375
+              - 2.579724602805449
+            - - -5.360722391301104
+              - 2.4985940592518254
+            - - -5.292418170036422
+              - 2.418481702157205
+            - - -5.222916840893208
+              - 2.3394056523749995
+            - - -5.152234124584764
+              - 2.261383796353173
+            - - -5.080386009045873
+              - 2.1844337820884503
+            - - -5.007388745816455
+              - 2.1085730151344686
+            - - -4.933258846365585
+              - 2.0338186546647643
+            - - -4.858013078356702
+              - 1.9601876095914808
+            - - -4.781668461854888
+              - 1.8876965347406944
+            - - -4.704242265477057
+              - 1.8163618270852186
+            - - -4.625752002485895
+              - 1.746199622035708
+            - - -4.546215426828507
+              - 1.677225789790957
+            - - -4.465650529120575
+              - 1.6094559317481574
+            - - -4.384075532577024
+              - 1.542905376973983
+            - - -4.301508888890051
+              - 1.4775891787372544
+            - - -4.217969274055486
+              - 1.4135221111040064
+            - - -4.133475584148402
+              - 1.3507186655956822
+            - - -4.048046931048976
+              - 1.2891930479112705
+            - - -3.9617026381194913
+              - 1.2289591747140571
+            - - -3.8744622358335428
+              - 1.1700306704837846
+            - - -3.786345457358385
+              - 1.1124208644348972
+            - - -3.6973722340914117
+              - 1.056142787501547
+            - - -3.607562691151826
+              - 1.0012091693901022
+            - - -3.5169371428284837
+              - 0.9476324356997763
+            - - -3.4255160879849256
+              - 0.8954247051120383
+            - - -3.3333202054226927
+              - 0.8445977866494525
+            - - -3.2403703492039293
+              - 0.7951631770045715
+            - - -3.146687543934325
+              - 0.7471320579394476
+            - - -3.0522929800075063
+              - 0.7005152937564088
+            - - -2.957208008811924
+              - 0.6553234288406307
+            - - -2.861454137901304
+              - 0.6115666852750588
+            - - -2.765053026129801
+              - 0.5692549605282569
+            - - -2.668026478752914
+              - 0.5283978252156656
+            - - -2.570396442495287
+              - 0.48900452093479263
+            - - -2.4721850005865216
+              - 0.4510839581748325
+            - - -2.373414367766099
+              - 0.41464471430117555
+            - - -2.2741068852585595
+              - 0.37969503161526497
+            - - -2.174285015720085
+              - 0.3462428154902497
+            - - -2.073971338157593
+              - 0.3142956325828461
+            - - -1.9731885428215261
+              - 0.2838607091218055
+            - - -1.8719594260734806
+              - 0.25494492927339785
+            - - -1.770306885229827
+              - 0.22755483358426343
+            - - -1.6682539133824918
+              - 0.2016966175019821
+            - - -1.5658235941980923
+              - 0.17737612997370622
+            - - -1.4630390966965667
+              - 0.15459887212317547
+            - - -1.3599236700105006
+              - 0.13336999600639832
+            - - -1.2565006381263453
+              - 0.11369430344628917
+            - - -1.1527933946086903
+              - 0.09557624494653627
+            - - -1.0488253973088
+              - 0.07901991868492342
+            - - -0.9446201630586196
+              - 0.0640290695863559
+            - - -0.8402012623514296
+              - 0.05060708847578077
+            - - -0.7355923140103597
+              - 0.03875701131120657
+            - - -0.6308169798459868
+              - 0.028481518496993097
+            - - -0.5258989593041937
+              - 0.01978293427756217
+            - - -0.42086198410551723
+              - 0.012663226211665268
+            - - -0.3157298128772076
+              - 0.007124004727344868
+            - - -0.2105262257791897
+              - 0.003166522757656942
+            - - -0.10527501912515098
+              - 0.0007916754572736551
+            - - 4.286263797015736e-16
+              - 0.0
+            - - 0.10527501912515184
+              - 0.0007916754572736551
+            - - 0.21052622577919053
+              - 0.003166522757656942
+            - - 0.31572981287720847
+              - 0.007124004727344868
+            - - 0.42086198410551806
+              - 0.012663226211666156
+            - - 0.5258989593041931
+              - 0.01978293427756217
+            - - 0.6308169798459877
+              - 0.028481518496993097
+            - - 0.7355923140103606
+              - 0.03875701131120657
+            - - 0.8402012623514304
+              - 0.05060708847578077
+            - - 0.9446201630586204
+              - 0.0640290695863559
+            - - 1.0488253973088006
+              - 0.07901991868492342
+            - - 1.152793394608691
+              - 0.09557624494653627
+            - - 1.256500638126346
+              - 0.11369430344628917
+            - - 1.3599236700105015
+              - 0.1333699960063992
+            - - 1.4630390966965674
+              - 0.15459887212317636
+            - - 1.5658235941980934
+              - 0.17737612997370622
+            - - 1.6682539133824927
+              - 0.2016966175019821
+            - - 1.7703068852298278
+              - 0.22755483358426432
+            - - 1.8719594260734815
+              - 0.25494492927339785
+            - - 1.9731885428215272
+              - 0.2838607091218055
+            - - 2.0739713381575937
+              - 0.3142956325828461
+            - - 2.174285015720086
+              - 0.3462428154902506
+            - - 2.2741068852585604
+              - 0.37969503161526497
+            - - 2.3734143677660993
+              - 0.41464471430117555
+            - - 2.4721850005865225
+              - 0.4510839581748325
+            - - 2.570396442495288
+              - 0.48900452093479263
+            - - 2.668026478752915
+              - 0.5283978252156656
+            - - 2.765053026129803
+              - 0.5692549605282586
+            - - 2.8614541379013048
+              - 0.6115666852750588
+            - - 2.957208008811925
+              - 0.6553234288406307
+            - - 3.0522929800075085
+              - 0.7005152937564105
+            - - 3.1466875439343247
+              - 0.7471320579394476
+            - - 3.24037034920393
+              - 0.7951631770045715
+            - - 3.3333202054226954
+              - 0.8445977866494543
+            - - 3.425516087984925
+              - 0.8954247051120383
+            - - 3.5169371428284846
+              - 0.9476324356997772
+            - - 3.6075626911518284
+              - 1.001209169390103
+            - - 3.697372234091411
+              - 1.056142787501547
+            - - 3.7863454573583857
+              - 1.112420864434898
+            - - 3.874462235833545
+              - 1.1700306704837864
+            - - 3.961702638119492
+              - 1.2289591747140571
+            - - 4.048046931048976
+              - 1.2891930479112705
+            - - 4.133475584148405
+              - 1.350718665595684
+            - - 4.217969274055487
+              - 1.4135221111040064
+            - - 4.3015088888900515
+              - 1.4775891787372544
+            - - 4.384075532577024
+              - 1.542905376973982
+            - - 4.465650529120576
+              - 1.6094559317481574
+            - - 4.546215426828507
+              - 1.677225789790958
+            - - 4.625752002485896
+              - 1.7461996220357099
+            - - 4.704242265477058
+              - 1.8163618270852195
+            - - 4.781668461854888
+              - 1.8876965347406944
+            - - 4.858013078356701
+              - 1.9601876095914799
+            - - 4.933258846365586
+              - 2.033818654664765
+            - - 5.007388745816456
+              - 2.1085730151344695
+            - - 5.080386009045872
+              - 2.1844337820884503
+            - - 5.152234124584765
+              - 2.261383796353173
+            - - 5.222916840893209
+              - 2.3394056523749995
+            - - 5.292418170036421
+              - 2.418481702157205
+            - - 5.360722391301105
+              - 2.4985940592518254
+            - - 5.427814054751376
+              - 2.5797246028054506
+            - - 5.493677984723418
+              - 2.661854981658032
+            - - 5.558299283258128
+              - 2.7449666184937893
+            - - 5.621663333470913
+              - 2.829040714043267
+            - - 5.683755802857936
+              - 2.914058251335595
+            - - 5.744562646538029
+              - 2.999999999999999
+            pos:
+            - 0
+            - 2
+            - 0
+            rot:
+            - 90
+            - 0
+            - 0
+            shape: polygon
+            type: positive
+        - - height: 14.2
+            inclusion: 3dpr
+            points:
+            - - -3.6
+              - 0.9428571428571428
+            - - 0
+              - 3
+            - - 2.1
+              - 3
+            - - 2.1
+              - 3.1
+            - - -3.6
+              - 3.1
+            pos:
+            - -7.1
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: negative
+        pos:
+        - 0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+      pos: &id007
+      - 32.0
+      - 131.772005504825
+      - 54.58175182120064
+      rot: &id008
+      - -45
+      - 0
+      - 180
+      type: rotation
+      typetype: positive
+    - inclusion: 3dpr
+      objects:
+      - - inclusion: 3dpr
+          objects:
+          - module: oobb_rounded_rectangle_edges
+            module_kwargs:
+              radius: 7
+              radius_bottom: 1.5
+              radius_top: 1.5
+              size:
+              - 145.772005504825
+              - 88.33175182120064
+              - 14
+            pos:
+            - 0
+            - 0
+            - 0
+            shape: raw_scad
+            source: "module oobb_rounded_rectangle_edges(size, radius, radius_top,\
+              \ radius_bottom) {\n      rt=radius_top; rb=radius_bottom; depth=size[2];\
+              \ n=16;\n      lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+              \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+              \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+              \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+              \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+              \    }"
+            type: positive
+          pos:
+          - 25.0
+          - 58.886002752412494
+          - 44.16587591060032
+          rot:
+          - 90
+          - 0
+          - 90
+          type: rotation
+          typetype: positive
+      - - inclusion: 3dpr
+          pos:
+          - 18.0
+          - -15
+          - -1
+          rot:
+          - 0
+          - 0
+          - 0
+          shape: cube
+          size:
+          - 28
+          - 15
+          - 90.33175182120064
+          type: negative
+      - - height: 14.2
+          inclusion: 3dpr
+          points:
+          - - 0
+            - 20.75
+          - - 30.0
+            - 20.75
+          - - 30.571725474304696
+            - 20.751754037290283
+          - - 31.143429423468422
+            - 20.757016083122636
+          - - 31.715090323160627
+            - 20.76578593938399
+          - - 32.286686650671534
+            - 20.778063275894226
+          - - 32.85819688572249
+            - 20.793847630418554
+          - - 33.42959951127615
+            - 20.81313840868495
+          - - 34.00087301434664
+            - 20.835934884406527
+          - - 34.57199588680943
+            - 20.86223619930884
+          - - 35.142946626211184
+            - 20.892041363162264
+          - - 35.713703736579276
+            - 20.925349253819235
+          - - 36.28424572923108
+            - 20.96215861725645
+          - - 36.85455112358305
+            - 21.00246806762223
+          - - 37.42459844795942
+            - 21.046276087288533
+          - - 37.99436624040062
+            - 21.09358102690817
+          - - 38.56383304947131
+            - 21.14438110547691
+          - - 39.13297743506799
+            - 21.198674410400514
+          - - 39.701777969226214
+            - 21.25645889756673
+          - - 40.27021323692737
+            - 21.317732391422282
+          - - 40.83826183690489
+            - 21.38249258505475
+          - - 41.40590238245007
+            - 21.45073704027945
+          - - 41.973113502217196
+            - 21.522463187731205
+          - - 42.5398738410282
+            - 21.597668326961127
+          - - 43.10616206067664
+            - 21.676349626538197
+          - - 43.67195684073113
+            - 21.75850412415599
+          - - 44.23723687933799
+            - 21.84412872674409
+          - - 44.801980894023266
+            - 21.933220210584594
+          - - 45.36616762249399
+            - 22.02577522143352
+          - - 45.929775823438725
+            - 22.121790274646997
+          - - 46.492784277327246
+            - 22.22126175531254
+          - - 47.055171787209495
+            - 22.32418591838514
+          - - 47.61691717951357
+            - 22.4305588888282
+          - - 48.177999304842956
+            - 22.540376661759538
+          - - 48.738397038772774
+            - 22.653635102602053
+          - - 49.29808928264506
+            - 22.770329947239475
+          - - 49.85705496436317
+            - 22.890456802176843
+          - - 50.41527303918514
+            - 23.014011144705975
+          - - 50.972722490515935
+            - 23.140988323075717
+          - - 51.529382330698795
+            - 23.271383556667047
+          - - 52.085231601805354
+            - 23.40519193617314
+          - - 52.640249376424734
+            - 23.542408423784124
+          - - 53.194414758451416
+            - 23.6830278533768
+          - - 53.74770688387197
+            - 23.827044930709135
+          - - 54.30010492155061
+            - 23.97445423361954
+          - - 54.851588074013435
+            - 24.12525021223111
+          - - 55.40213557823143
+            - 24.279427189160444
+          - - 55.951726706402255
+            - 24.436979359731524
+          - - 56.500340766730574
+            - 24.597900792194167
+          - - 57.04795710420706
+            - 24.762185427947415
+          - - 57.59455510138615
+            - 24.929827081767556
+          - - 58.14011417916218
+            - 25.1008194420411
+          - - 58.684613797544216
+            - 25.275156071002314
+          - - 59.22803345642939
+            - 25.452830404975657
+          - - 59.77035269637467
+            - 25.63383575462288
+          - - 60.311551099367215
+            - 25.818165305194853
+          - - 60.851608289593024
+            - 26.005812116788206
+          - - 61.39050393420412
+            - 26.196769124606533
+          - - 61.928217744084094
+            - 26.39102913922642
+          - - 62.464729474611886
+            - 26.588584846868102
+          - - 63.000018926424104
+            - 26.789428809670866
+          - - 63.53406594617544
+            - 26.993553465973022
+          - - 64.06685042729742
+            - 27.200951130596607
+          - - 64.59835231075547
+            - 27.411613995136804
+          - - 65.1285515858041
+            - 27.625534128255808
+          - - 65.65742829074026
+            - 27.842703475981537
+          - - 66.18496251365494
+            - 28.06311386201078
+          - - 66.71113439318279
+            - 28.28675698801706
+          - - 67.23592411924996
+            - 28.51362443396313
+          - - 67.75931193381987
+            - 28.743707658417833
+          - - 68.28127813163712
+            - 28.97699799887785
+          - - 68.80180306096938
+            - 29.213486672093694
+          - - 69.32086712434727
+            - 29.45316477440049
+          - - 69.83845077930216
+            - 29.696023282053147
+          - - 70.354534539102
+            - 29.94205305156612
+          - - 70.86909897348492
+            - 30.191244820057648
+          - - 71.38212470939078
+            - 30.44358920559847
+          - - 71.89359243169062
+            - 30.69907670756514
+          - - 72.40348288391377
+            - 30.957697706997564
+          - - 72.91177686897286
+            - 31.219442466961326
+          - - 73.41845524988668
+            - 31.484301132914112
+          - - 73.92349895050056
+            - 31.752263733076873
+          - - 74.4268889562046
+            - 32.02332017880917
+          - - 74.92860631464963
+            - 32.29746026498901
+          - - 75.42863213646066
+            - 32.574673670397104
+          - - 75.92694759594812
+            - 32.854949958105394
+          - - 76.4235339318166
+            - 33.1382785758701
+          - - 76.91837244787125
+            - 33.424648856528876
+          - - 77.41144451372159
+            - 33.7140500184025
+          - - 77.90273156548307
+            - 34.006471165700844
+          - - 78.39221510647583
+            - 34.30190128893294
+          - - 78.87987670792123
+            - 34.60032926532165
+          - - 79.36569800963557
+            - 34.901743859222336
+          - - 79.84966072072146
+            - 35.206133722545886
+          - - 80.33174662025638
+            - 35.513487395186004
+          - - 80.81193755797865
+            - 35.82379330545062
+          - - 81.29021545497088
+            - 36.13703977049761
+          - - 81.76656230434058
+            - 36.45321499677458
+          - - 82.24096017189811
+            - 36.772307080462994
+          - - 82.71339119683186
+            - 37.094304007926254
+          - - 83.1838375923808
+            - 37.41919365616204
+          - - 83.65228164650401
+            - 37.746963793258686
+          - - 84.11870572254762
+            - 38.07760207885582
+          - - 84.58309225990878
+            - 38.41109606460887
+          - - 85.04542377469684
+            - 38.74743319465773
+          - - 85.5056828603916
+            - 39.0866008060996
+          - - 85.9638521884986
+            - 39.42858612946557
+          - - 86.4199145092016
+            - 39.77337628920151
+          - - 86.87385265201199
+            - 40.12095830415279
+          - - 87.32564952641526
+            - 40.47131908805302
+          - - 87.77528812251447
+            - 40.82444545001668
+          - - 88.22275151167057
+            - 41.18032409503584
+          - - 88.66802284713988
+            - 41.53894162448067
+          - - 89.11108536470832
+            - 41.90028453660386
+          - - 89.55192238332248
+            - 42.26433922704902
+          - - 89.9905173057178
+            - 42.6310919893628
+          - - 90.42685361904333
+            - 43.000529015511006
+          - - 90.86091489548352
+            - 43.37263639639839
+          - - 91.2926847928766
+            - 43.74740012239238
+          - - 91.72214705533
+            - 44.12480608385053
+          - - 92.14928551383227
+            - 44.5048400716517
+          - - 92.57408408686186
+            - 44.887487777731025
+          - - 92.99652678099258
+            - 45.27273479561866
+          - - 93.4165976914958
+            - 45.66056662098211
+          - - 93.83428100293912
+            - 46.05096865217236
+          - - 94.24956098978197
+            - 46.443926190773595
+          - - 94.66242201696757
+            - 46.8394244421566
+          - - 95.07284854051156
+            - 47.23744851603571
+          - - 95.48082510808733
+            - 47.63798342702955
+          - - 95.8863363596077
+            - 48.04101409522508
+          - - 117.09953979520412
+            - 69.2542175308215
+          - - 131.772005504825
+            - 54.58175182120064
+          - - 133.772005504825
+            - 54.58175182120064
+          - - 133.772005504825
+            - 89.33175182120064
+          - - -1
+            - 89.33175182120064
+          - - -1
+            - 20.75
+          pos:
+          - 24.9
+          - 0
+          - 0
+          rot:
+          - 90
+          - 0
+          - 90
+          shape: polygon
+          type: negative
+      - - inclusion: 3dpr
+          module: rail_turn_sweep
+          module_kwargs:
+            angle: 45
+            axis: 113.92735045483278
+            extra: 0.1
+            lead: 30
+            section:
+            - - -8.0
+              - 19.75
+            - - -6.0
+              - 19.75
+            - - -2.873981627969279
+              - 15.25244409287373
+            - - -2.7915026232730296
+              - 15.138717663537205
+            - - -2.704526112039469
+              - 15.028392809406515
+            - - -2.613192225760722
+              - 14.921647279464787
+            - - -2.5176481162779476
+              - 14.818653055896363
+            - - -2.418047718698859
+              - 14.719576076999104
+            - - -2.314551503386445
+              - 14.624575969834293
+            - - -2.207326217418451
+              - 14.53380579304477
+            - - -2.0965446159341985
+              - 14.447411790255778
+            - - -1.9823851838015671
+              - 14.365533154455745
+            - - -1.8650318480525527
+              - 14.288301803736633
+            - - -1.744673681550745
+              - 14.215842168755197
+            - - -1.6215045983681415
+              - 14.14827099225755
+            - - -1.495723041362071
+              - 14.085697140990042
+            - - -1.3675316624556193
+              - 14.028221430299505
+            - - -1.2371369961366492
+              - 13.975936461705425
+            - - -1.1047491267014484
+              - 13.92892647370577
+            - - -0.9705813497791447
+              - 13.887267206056823
+            - - -0.8348498286822068
+              - 13.85102577774569
+            - - -0.6977732461366901
+              - 13.82026057885211
+            - - -0.5595724519533621
+              - 13.795021176473739
+            - - -0.4204701072073469
+              - 13.775348234866543
+            - - -0.2806903254995525
+              - 13.761273449928906
+            - - -0.14045831187788718
+              - 13.752819498135047
+            - - 2.143131898507868e-16
+              - 13.75
+            - - 0.14045831187788838
+              - 13.752819498135047
+            - - 0.28069032549955214
+              - 13.761273449928906
+            - - 0.4204701072073473
+              - 13.775348234866543
+            - - 0.5595724519533634
+              - 13.795021176473739
+            - - 0.6977732461366898
+              - 13.82026057885211
+            - - 0.8348498286822071
+              - 13.85102577774569
+            - - 0.9705813497791458
+              - 13.887267206056823
+            - - 1.1047491267014482
+              - 13.92892647370577
+            - - 1.2371369961366494
+              - 13.975936461705427
+            - - 1.3675316624556204
+              - 14.028221430299505
+            - - 1.495723041362071
+              - 14.085697140990042
+            - - 1.621504598368142
+              - 14.14827099225755
+            - - 1.7446736815507462
+              - 14.215842168755197
+            - - 1.8650318480525523
+              - 14.288301803736633
+            - - 1.9823851838015676
+              - 14.365533154455745
+            - - 2.0965446159342
+              - 14.447411790255778
+            - - 2.2073262174184505
+              - 14.53380579304477
+            - - 2.314551503386445
+              - 14.624575969834293
+            - - 2.41804771869886
+              - 14.719576076999106
+            - - 2.5176481162779476
+              - 14.81865305589636
+            - - 2.6131922257607223
+              - 14.921647279464787
+            - - 2.7045261120394697
+              - 15.028392809406515
+            - - 2.7915026232730296
+              - 15.138717663537205
+            - - 2.873981627969279
+              - 15.25244409287373
+            - - 6.0
+              - 19.75
+            - - 8.0
+              - 19.75
+            - - 8.0
+              - 22.75
+            - - -8.0
+              - 22.75
+          pos:
+          - 32.0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module rail_turn_sweep(section,lead,axis,angle,extra) {\n     \
+            \   n=ceil(angle*2);\n        m=len(section);\n        points=[for(i=[-1:n+1],\
+            \ p=section)\n            let(t=angle*max(0,min(n,i))/n, r=axis-p[1],\n\
+            \                b=i<0 ? -lead-extra : i>n ? lead+extra : 0)\n       \
+            \     [p[0],lead+r*sin(t)+b*cos(t),axis-r*cos(t)+b*sin(t)]];\n       \
+            \ sides=[for(i=[0:n+1],j=[0:m-1])\n            let(a=i*m+j,b=i*m+(j+1)%m)\
+            \ [a,b,b+m,a+m]];\n        polyhedron(points=points,faces=concat(\n  \
+            \          [[for(j=[m-1:-1:0]) j]],sides,\n            [[for(j=[0:m-1])\
+            \ (n+2)*m+j]]),convexity=8);\n    }"
+          type: negative
+      - inclusion: 3dpr
+        objects:
+        - - h: 60.2
+            inclusion: 3dpr
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.25
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6.5
+              height: 6.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.914249999999999
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6.5
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.8
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 3dpr
+            pos:
+            - 0
+            - 15
+            - 2.3281092556678846
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6.5
+            - 10.34378148866423
+            type: positive
+        - - inclusion: 3dpr
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos:
+        - 32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 3dpr
+        objects:
+        - - height: 14.4
+            inclusion: 3dpr
+            points:
+            - - -0.1
+              - -0.30000000000000004
+            - - 3.7
+              - -0.30000000000000004
+            - - 3.7
+              - 1.2
+            - - 3.5
+              - 1.2
+            - - 0
+              - 3.2
+            - - -0.1
+              - 3.3000000000000003
+            pos:
+            - -7.2
+            - 0
+            - 0
+            rot:
+            - 90
+            - 0
+            - 90
+            shape: polygon
+            type: positive
+        pos:
+        - 32.0
+        - 0
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: negative
+      - inclusion: 3dpr
+        objects:
+        - - h: 60.2
+            inclusion: 3dpr
+            pos:
+            - 0
+            - -0.1
+            - 7.5
+            r: 3.25
+            rot:
+            - -90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+        - - objects:
+            - depth: 6.5
+              height: 6.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - 0
+              - 0
+              r: 5.914249999999999
+              shape: polyg
+              sides: 6
+              type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - -0.3
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - -0.6
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            - - - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -5.0
+                        - 6.5
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 10
+                        - 0.3
+                        type: positive
+                - - - - depth: 6.5
+                        inclusion: 3dpr
+                        pos:
+                        - -2.875
+                        - -2.875
+                        - 6.8
+                        rotX: 0
+                        rotY: 0
+                        rotZ: 0
+                        shape: cube
+                        size:
+                        - 5.75
+                        - 5.75
+                        - 0.3
+                        type: positive
+            pos:
+            - 0
+            - 15
+            - 7.5
+            rot:
+            - -90
+            - 0
+            - 0
+            type: rotation
+            typetype: positive
+        - - inclusion: 3dpr
+            pos:
+            - -14
+            - 15
+            - 2.3281092556678846
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14
+            - 6.5
+            - 10.34378148866423
+            type: positive
+        - - inclusion: 3dpr
+            pos:
+            - -7.1
+            - 60
+            - 1.25
+            rot:
+            - 0
+            - 0
+            - 0
+            shape: cube
+            size:
+            - 14.2
+            - 10
+            - 12.5
+            type: positive
+        pos: *id007
+        rot: *id008
+        type: rotation
+        typetype: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 97.5
+          - 7.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 112.5
+          - 7.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 112.5
+          - 22.5
+          r: 3.25
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 105.0
+          - 15.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 120.0
+          - 15.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      - - h: 14.2
+          inclusion: 3dpr
+          pos:
+          - 24.9
+          - 120.0
+          - 30.0
+          r: 1.8
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+    - - inclusion: 3dpr
+        objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 7
+            radius_bottom: 1.5
+            radius_top: 1.5
+            size:
+            - 74
+            - 14
+            - 3
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 0
+        - 37.5
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+    - - inclusion: 3dpr
+        objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 7
+            radius_bottom: 1.5
+            radius_top: 1.5
+            size:
+            - 74
+            - 14
+            - 3
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 0
+        - 112.5
+        - 0
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: positive
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -15
+        - 37.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 0
+        - 37.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 15
+        - 37.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -15
+        - 112.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 0
+        - 112.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 15
+        - 112.5
+        - -0.1
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -7.5
+        - 37.5
+        - -0.1
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 7.5
+        - 37.5
+        - -0.1
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -7.5
+        - 112.5
+        - -0.1
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 7.5
+        - 112.5
+        - -0.1
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+    typetype: positive
+  components_objects: []
+  components_string: []
+  corner_radius: 7
+  depth: 19.5
+  description: C:\gh\oomlout oobb part wheel rail threaded rod version 5 rail turn
+    up 4x0x0
+  description_extra: 19.5_depth
+  description_main: 4_width
+  directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  edge_radius: 1.5
+  end_keys: true
+  filter: rail_turn_up
+  groove_depth: 6
+  groove_mouth: 12
+  groove_radius: 3.5
+  hole_centre_height: 7.5
+  hole_diameter: 6
+  hole_diameter_print: null
+  id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  id_no_class: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  id_no_size: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  id_no_type: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  id_oobb: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  key_anchor: 2
+  key_bottom: 0
+  key_depth: 3.5
+  key_height: 3
+  key_interface: rounded_foot_notch_female_start_male_finish
+  key_print_clearance: 0.2
+  key_tip_height: 1
+  key_width: 14
+  kwargs:
+    beam_depth: 3
+    beam_width: 14
+    corner_radius: 7
+    depth: 19.5
+    edge_radius: 1.5
+    end_keys: true
+    filter: rail_turn_up
+    groove_depth: 6
+    groove_mouth: 12
+    groove_radius: 3.5
+    hole_centre_height: 7.5
+    hole_diameter: 6
+    hole_diameter_print: null
+    key_anchor: 2
+    key_bottom: 0
+    key_depth: 3.5
+    key_height: 3
+    key_interface: rounded_foot_notch_female_start_male_finish
+    key_print_clearance: 0.2
+    key_tip_height: 1
+    key_width: 14
+    modes:
+    - 'true'
+    - 3dpr
+    native_export_status: scad_only_vertical_sweep
+    navigation: true
+    nut_depth_extra: 1
+    nut_front: 15
+    nut_overhang: true
+    oobb_name: rail_turn_up
+    oomp_mode: project
+    oomp_run: true
+    overwrite: true
+    print_orientation: flat_base_down
+    save_type: all
+    side_holes: true
+    source_filter: rail_turn_up
+    status: prototype
+    taxonomy_1: oopp
+    taxonomy_10: filament_reel
+    taxonomy_11: 64_mm_track_spacing
+    taxonomy_2: part
+    taxonomy_3: wheel
+    taxonomy_4: rail
+    taxonomy_5: threaded_rod
+    taxonomy_6: rail_turn_up
+    taxonomy_7: 4_width
+    taxonomy_8: 200_mm_diameter
+    taxonomy_9: 45_degree
+    track_family: filament_reel
+    track_spacing: 64
+    track_spacing_datum: groove_centre_to_groove_centre
+    turn_angle: 45
+    turn_bearing: 60
+    turn_clearance: 0
+    turn_diameter: 200
+    turn_tangent: 30
+    turn_tread: 2.2
+    turn_window: 10
+    typ: all
+    web: 3
+    width: 4
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  manufacturer: ''
+  md5: 17ef6889d1d364940672dd5d60cb1c55
+  md5_10: 17ef6889d1
+  md5_10_upper: 17EF6889D1
+  md5_5: 17ef6
+  md5_5_upper: 17EF6
+  md5_6: 17ef68
+  md5_6_alpha: xmcopb
+  md5_6_alpha_legacy: xmco
+  md5_6_alpha_upper: XMCOPB
+  md5_6_upper: 17EF68
+  name: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter 45
+    Degree Filament Reel 64 Mm Track Spacing
+  name_no_class: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+    45 Degree Filament Reel 64 Mm Track Spacing
+  name_no_size: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+    45 Degree Filament Reel 64 Mm Track Spacing
+  name_no_type: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+    45 Degree Filament Reel 64 Mm Track Spacing
+  name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
+    45 Degree Filament Reel 64 Mm Track Spacing
+  name_short: C:\Gh\Oomlout Wheel Rail Threaded Rod
+  name_space: oopp part wheel rail threaded rod rail turn up 4 width 200 mm diameter
+    45 degree filament reel 64 mm track spacing
+  name_text: Oobb Part C:\Gh\Oomlout Oobb Part Wheel Rail Threaded Rod Version 5 Rail
+    Turn Up 4 Width 19D5 Depth
+  name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 4 WIDTH 200 MM DIAMETER
+    45 DEGREE FILAMENT REEL 64 MM TRACK SPACING
+  native_export_status: scad_only_vertical_sweep
+  nut_depth_extra: 1
+  nut_front: 15
+  nut_overhang: true
+  oobb_details:
+    beam_depth: 3
+    beam_width: 14
+    corner_radius: 7
+    depth: 19.5
+    edge_radius: 1.5
+    end_keys: true
+    groove_depth: 6
+    groove_mouth: 12
+    groove_radius: 3.5
+    hole_centre_height: 7.5
+    hole_diameter: 6
+    hole_diameter_print: null
+    key_anchor: 2
+    key_bottom: 0
+    key_depth: 3.5
+    key_height: 3
+    key_interface: rounded_foot_notch_female_start_male_finish
+    key_print_clearance: 0.2
+    key_tip_height: 1
+    key_width: 14
+    native_export_status: scad_only_vertical_sweep
+    nut_depth_extra: 1
+    nut_front: 15
+    nut_overhang: true
+    oobb_name: rail_turn_up
+    oobb_type: rail_turn_up
+    print_orientation: flat_base_down
+    run_scad: true
+    run_solidcraft: false
+    side_holes: true
+    status: prototype
+    taxonomy_1: oopp
+    taxonomy_10: filament_reel
+    taxonomy_11: 64_mm_track_spacing
+    taxonomy_2: part
+    taxonomy_3: wheel
+    taxonomy_4: rail
+    taxonomy_5: threaded_rod
+    taxonomy_6: rail_turn_up
+    taxonomy_7: 4_width
+    taxonomy_8: 200_mm_diameter
+    taxonomy_9: 45_degree
+    track_family: filament_reel
+    track_spacing: 64
+    track_spacing_datum: groove_centre_to_groove_centre
+    turn_angle: 45
+    turn_bearing: 60
+    turn_clearance: 0
+    turn_diameter: 200
+    turn_tangent: 30
+    turn_tread: 2.2
+    turn_window: 10
+    web: 3
+    width: 4
+  oobb_name: rail_turn_up
+  oobb_type: rail_turn_up
+  oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    - command: text_jinja_template
+      convert_to_pdf: false
+      convert_to_png: false
+      dict_data:
+        beam_depth: 3
+        beam_width: 14
+        corner_radius: 7
+        depth: 19.5
+        directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+        edge_radius: 1.5
+        end_keys: true
+        groove_depth: 6
+        groove_mouth: 12
+        groove_radius: 3.5
+        hole_centre_height: 7.5
+        hole_diameter: 6
+        hole_diameter_print: null
+        key_anchor: 2
+        key_bottom: 0
+        key_depth: 3.5
+        key_height: 3
+        key_interface: rounded_foot_notch_female_start_male_finish
+        key_print_clearance: 0.2
+        key_tip_height: 1
+        key_width: 14
+        name: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+        name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm
+          Diameter 45 Degree Filament Reel 64 Mm Track Spacing
+        name_space: oopp part wheel rail threaded rod rail turn up 4 width 200 mm
+          diameter 45 degree filament reel 64 mm track spacing
+        name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 4 WIDTH 200 MM
+          DIAMETER 45 DEGREE FILAMENT REEL 64 MM TRACK SPACING
+        native_export_status: scad_only_vertical_sweep
+        nut_depth_extra: 1
+        nut_front: 15
+        nut_overhang: true
+        oobb_details:
+          beam_depth: 3
+          beam_width: 14
+          corner_radius: 7
+          depth: 19.5
+          edge_radius: 1.5
+          end_keys: true
+          groove_depth: 6
+          groove_mouth: 12
+          groove_radius: 3.5
+          hole_centre_height: 7.5
+          hole_diameter: 6
+          hole_diameter_print: null
+          key_anchor: 2
+          key_bottom: 0
+          key_depth: 3.5
+          key_height: 3
+          key_interface: rounded_foot_notch_female_start_male_finish
+          key_print_clearance: 0.2
+          key_tip_height: 1
+          key_width: 14
+          native_export_status: scad_only_vertical_sweep
+          nut_depth_extra: 1
+          nut_front: 15
+          nut_overhang: true
+          oobb_name: rail_turn_up
+          oobb_type: rail_turn_up
+          print_orientation: flat_base_down
+          run_scad: true
+          run_solidcraft: false
+          side_holes: true
+          status: prototype
+          taxonomy_1: oopp
+          taxonomy_10: filament_reel
+          taxonomy_11: 64_mm_track_spacing
+          taxonomy_2: part
+          taxonomy_3: wheel
+          taxonomy_4: rail
+          taxonomy_5: threaded_rod
+          taxonomy_6: rail_turn_up
+          taxonomy_7: 4_width
+          taxonomy_8: 200_mm_diameter
+          taxonomy_9: 45_degree
+          track_family: filament_reel
+          track_spacing: 64
+          track_spacing_datum: groove_centre_to_groove_centre
+          turn_angle: 45
+          turn_bearing: 60
+          turn_clearance: 0
+          turn_diameter: 200
+          turn_tangent: 30
+          turn_tread: 2.2
+          turn_window: 10
+          web: 3
+          width: 4
+        oobb_name: rail_turn_up
+        oobb_type: rail_turn_up
+        print_orientation: flat_base_down
+        run_scad: true
+        run_solidcraft: false
+        side_holes: true
+        status: prototype
+        taxonomy_1: oopp
+        taxonomy_10: filament_reel
+        taxonomy_11: 64_mm_track_spacing
+        taxonomy_12: ''
+        taxonomy_13: ''
+        taxonomy_14: ''
+        taxonomy_15: ''
+        taxonomy_2: part
+        taxonomy_3: wheel
+        taxonomy_4: rail
+        taxonomy_5: threaded_rod
+        taxonomy_6: rail_turn_up
+        taxonomy_7: 4_width
+        taxonomy_8: 200_mm_diameter
+        taxonomy_9: 45_degree
+        track_family: filament_reel
+        track_spacing: 64
+        track_spacing_datum: groove_centre_to_groove_centre
+        turn_angle: 45
+        turn_bearing: 60
+        turn_clearance: 0
+        turn_diameter: 200
+        turn_tangent: 30
+        turn_tread: 2.2
+        turn_window: 10
+        url_chat: ''
+        web: 3
+        width: 4
+      dict_data_files: {}
+      dict_data_files_exists: {}
+      file_output: label_oomp.svg
+      file_template: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+  oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+  part_number: ''
+  print_orientation: flat_base_down
+  project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
+  run_scad: true
+  run_solidcraft: false
+  short_name: ''
+  side_holes: true
+  size: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5_rail_turn_up
+  status: prototype
+  taxonomy_1: oopp
+  taxonomy_10: filament_reel
+  taxonomy_10_capital: Filament Reel
+  taxonomy_10_first_letter: f
+  taxonomy_10_first_letter_upper: F
+  taxonomy_10_length_1: f
+  taxonomy_10_length_2: fi
+  taxonomy_10_length_3: fil
+  taxonomy_10_length_4: fila
+  taxonomy_10_length_5: filam
+  taxonomy_10_upper: FILAMENT_REEL
+  taxonomy_10_upper_length_1: F
+  taxonomy_10_upper_length_2: FI
+  taxonomy_10_upper_length_3: FIL
+  taxonomy_10_upper_length_4: FILA
+  taxonomy_10_upper_length_5: FILAM
+  taxonomy_11: 64_mm_track_spacing
+  taxonomy_11_capital: 64 mm Track Spacing
+  taxonomy_11_first_letter: '6'
+  taxonomy_11_first_letter_upper: '6'
+  taxonomy_11_length_1: '6'
+  taxonomy_11_length_2: '64'
+  taxonomy_11_length_3: '64_'
+  taxonomy_11_length_4: 64_m
+  taxonomy_11_length_5: 64_mm
+  taxonomy_11_upper: 64_MM_TRACK_SPACING
+  taxonomy_11_upper_length_1: '6'
+  taxonomy_11_upper_length_2: '64'
+  taxonomy_11_upper_length_3: '64_'
+  taxonomy_11_upper_length_4: 64_M
+  taxonomy_11_upper_length_5: 64_MM
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oopp
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oop
+  taxonomy_1_length_4: oopp
+  taxonomy_1_length_5: oopp
+  taxonomy_1_upper: OOPP
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOP
+  taxonomy_1_upper_length_4: OOPP
+  taxonomy_1_upper_length_5: OOPP
+  taxonomy_2: part
+  taxonomy_2_capital: Part
+  taxonomy_2_first_letter: p
+  taxonomy_2_first_letter_upper: P
+  taxonomy_2_length_1: p
+  taxonomy_2_length_2: pa
+  taxonomy_2_length_3: par
+  taxonomy_2_length_4: part
+  taxonomy_2_length_5: part
+  taxonomy_2_upper: PART
+  taxonomy_2_upper_length_1: P
+  taxonomy_2_upper_length_2: PA
+  taxonomy_2_upper_length_3: PAR
+  taxonomy_2_upper_length_4: PART
+  taxonomy_2_upper_length_5: PART
+  taxonomy_3: wheel
+  taxonomy_3_capital: Wheel
+  taxonomy_3_first_letter: w
+  taxonomy_3_first_letter_upper: W
+  taxonomy_3_length_1: w
+  taxonomy_3_length_2: wh
+  taxonomy_3_length_3: whe
+  taxonomy_3_length_4: whee
+  taxonomy_3_length_5: wheel
+  taxonomy_3_upper: WHEEL
+  taxonomy_3_upper_length_1: W
+  taxonomy_3_upper_length_2: WH
+  taxonomy_3_upper_length_3: WHE
+  taxonomy_3_upper_length_4: WHEE
+  taxonomy_3_upper_length_5: WHEEL
+  taxonomy_4: rail
+  taxonomy_4_capital: Rail
+  taxonomy_4_first_letter: r
+  taxonomy_4_first_letter_upper: R
+  taxonomy_4_length_1: r
+  taxonomy_4_length_2: ra
+  taxonomy_4_length_3: rai
+  taxonomy_4_length_4: rail
+  taxonomy_4_length_5: rail
+  taxonomy_4_upper: RAIL
+  taxonomy_4_upper_length_1: R
+  taxonomy_4_upper_length_2: RA
+  taxonomy_4_upper_length_3: RAI
+  taxonomy_4_upper_length_4: RAIL
+  taxonomy_4_upper_length_5: RAIL
+  taxonomy_5: threaded_rod
+  taxonomy_5_capital: Threaded Rod
+  taxonomy_5_first_letter: t
+  taxonomy_5_first_letter_upper: T
+  taxonomy_5_length_1: t
+  taxonomy_5_length_2: th
+  taxonomy_5_length_3: thr
+  taxonomy_5_length_4: thre
+  taxonomy_5_length_5: threa
+  taxonomy_5_upper: THREADED_ROD
+  taxonomy_5_upper_length_1: T
+  taxonomy_5_upper_length_2: TH
+  taxonomy_5_upper_length_3: THR
+  taxonomy_5_upper_length_4: THRE
+  taxonomy_5_upper_length_5: THREA
+  taxonomy_6: rail_turn_up
+  taxonomy_6_capital: Rail Turn Up
+  taxonomy_6_first_letter: r
+  taxonomy_6_first_letter_upper: R
+  taxonomy_6_length_1: r
+  taxonomy_6_length_2: ra
+  taxonomy_6_length_3: rai
+  taxonomy_6_length_4: rail
+  taxonomy_6_length_5: rail_
+  taxonomy_6_upper: RAIL_TURN_UP
+  taxonomy_6_upper_length_1: R
+  taxonomy_6_upper_length_2: RA
+  taxonomy_6_upper_length_3: RAI
+  taxonomy_6_upper_length_4: RAIL
+  taxonomy_6_upper_length_5: RAIL_
+  taxonomy_7: 4_width
+  taxonomy_7_capital: 4 Width
+  taxonomy_7_first_letter: '4'
+  taxonomy_7_first_letter_upper: '4'
+  taxonomy_7_length_1: '4'
+  taxonomy_7_length_2: '4_'
+  taxonomy_7_length_3: 4_w
+  taxonomy_7_length_4: 4_wi
+  taxonomy_7_length_5: 4_wid
+  taxonomy_7_upper: 4_WIDTH
+  taxonomy_7_upper_length_1: '4'
+  taxonomy_7_upper_length_2: '4_'
+  taxonomy_7_upper_length_3: 4_W
+  taxonomy_7_upper_length_4: 4_WI
+  taxonomy_7_upper_length_5: 4_WID
+  taxonomy_8: 200_mm_diameter
+  taxonomy_8_capital: 200 mm Diameter
+  taxonomy_8_first_letter: '2'
+  taxonomy_8_first_letter_upper: '2'
+  taxonomy_8_length_1: '2'
+  taxonomy_8_length_2: '20'
+  taxonomy_8_length_3: '200'
+  taxonomy_8_length_4: '200_'
+  taxonomy_8_length_5: 200_m
+  taxonomy_8_upper: 200_MM_DIAMETER
+  taxonomy_8_upper_length_1: '2'
+  taxonomy_8_upper_length_2: '20'
+  taxonomy_8_upper_length_3: '200'
+  taxonomy_8_upper_length_4: '200_'
+  taxonomy_8_upper_length_5: 200_M
+  taxonomy_9: 45_degree
+  taxonomy_9_capital: 45 Degree
+  taxonomy_9_first_letter: '4'
+  taxonomy_9_first_letter_upper: '4'
+  taxonomy_9_length_1: '4'
+  taxonomy_9_length_2: '45'
+  taxonomy_9_length_3: '45_'
+  taxonomy_9_length_4: 45_d
+  taxonomy_9_length_5: 45_de
+  taxonomy_9_upper: 45_DEGREE
+  taxonomy_9_upper_length_1: '4'
+  taxonomy_9_upper_length_2: '45'
+  taxonomy_9_upper_length_3: '45_'
+  taxonomy_9_upper_length_4: 45_D
+  taxonomy_9_upper_length_5: 45_DE
+  track_family: filament_reel
+  track_spacing: 64
+  track_spacing_datum: groove_centre_to_groove_centre
+  turn_angle: 45
+  turn_bearing: 60
+  turn_clearance: 0
+  turn_diameter: 200
+  turn_tangent: 30
+  turn_tread: 2.2
+  turn_window: 10
+  type: part
+  url_chat: ''
+  web: 3
+  width: 4
+  width_mm: 59
+track_family: filament_reel
+track_spacing: 64
+track_spacing_datum: groove_centre_to_groove_centre
+turn_angle: 45
+turn_bearing: 60
+turn_clearance: 0
+turn_diameter: 200
+turn_tangent: 30
+turn_tread: 2.2
+turn_window: 10
+url_chat: ''
+web: 3
+width: 4

@@ -1,0 +1,367 @@
+{
+  "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree",
+  "nominal": {
+    "beam_depth": 3,
+    "beam_width": 14,
+    "corner_radius": 7,
+    "depth": 19.5,
+    "edge_radius": 1.5,
+    "end_keys": true,
+    "groove_depth": 6,
+    "groove_mouth": 12,
+    "groove_radius": 3.5,
+    "hole_centre_height": 7.5,
+    "hole_diameter": 6,
+    "hole_diameter_print": null,
+    "key_anchor": 2,
+    "key_bottom": 0,
+    "key_depth": 3.5,
+    "key_height": 3,
+    "key_interface": "rounded_foot_notch_female_start_male_finish",
+    "key_print_clearance": 0.2,
+    "key_tip_height": 1,
+    "key_width": 14,
+    "native_export_status": "scad_only_vertical_sweep",
+    "nut_depth_extra": 1,
+    "nut_front": 15,
+    "nut_overhang": true,
+    "oobb_name": "rail_turn_up",
+    "oobb_type": "rail_turn_up",
+    "print_orientation": "flat_base_down",
+    "run_scad": true,
+    "run_solidcraft": false,
+    "status": "prototype",
+    "taxonomy_1": "oopp",
+    "taxonomy_2": "part",
+    "taxonomy_3": "wheel",
+    "taxonomy_4": "rail",
+    "taxonomy_5": "threaded_rod",
+    "taxonomy_6": "rail_turn_up",
+    "taxonomy_7": "1_width",
+    "taxonomy_8": "200_mm_diameter",
+    "taxonomy_9": "45_degree",
+    "turn_angle": 45,
+    "turn_bearing": 60,
+    "turn_clearance": 0,
+    "turn_diameter": 200,
+    "turn_tangent": 30,
+    "turn_tread": 2.2,
+    "turn_window": 10,
+    "web": 3,
+    "width": 1,
+    "mode": "true",
+    "width_mm": 14,
+    "body_height": 19.5,
+    "key_clearance_actual": 0,
+    "key_socket_width": 14,
+    "key_socket_depth": 3.5,
+    "key_socket_top": 3,
+    "key_min_web": 1,
+    "key_z_offset": 0,
+    "key_bottom_height": 0,
+    "key_socket_floor": 0,
+    "key_socket_top_height": 3,
+    "rail_width_mm": 14,
+    "rail_centres": [
+      0
+    ],
+    "track_spacing": null,
+    "beam_rows": [],
+    "beam_holes": [],
+    "beam_bond": 0.25,
+    "groove_enabled": true,
+    "groove_floor": 13.5,
+    "groove_centre": 17.0,
+    "tangent_x": 2.873981627969279,
+    "tangent_z": 15.00244409287373,
+    "hole_diameter_actual": 6,
+    "window_radius": 6.25,
+    "floor_radius": 100.17735045483278,
+    "tread_lift": 0.17735045483277023,
+    "axis_height": 113.67735045483278,
+    "exit_foot": [
+      131.59522880952835,
+      54.50852851649728
+    ],
+    "cos": 0.7071067811865476,
+    "sin": 0.7071067811865476,
+    "nut_depth": 6,
+    "nut_radius": 5.77,
+    "nut_slot_height": 10.09393315967242,
+    "side_m6": [
+      [
+        97.5,
+        7.5
+      ],
+      [
+        112.5,
+        7.5
+      ],
+      [
+        112.5,
+        22.5
+      ]
+    ],
+    "side_m3": [
+      [
+        105.0,
+        15.0
+      ],
+      [
+        120.0,
+        15.0
+      ],
+      [
+        120.0,
+        30.0
+      ]
+    ],
+    "windows": [
+      [
+        [
+          60,
+          1.25
+        ],
+        [
+          70,
+          1.25
+        ],
+        [
+          70,
+          13.75
+        ],
+        [
+          60,
+          13.75
+        ]
+      ],
+      [
+        [
+          88.2849384618523,
+          12.96600512178761
+        ],
+        [
+          81.21387064998683,
+          5.894937309922135
+        ],
+        [
+          72.375035885155,
+          14.733772074753979
+        ],
+        [
+          79.44610369702048,
+          21.804839886619455
+        ]
+      ]
+    ],
+    "beam_m3": [],
+    "pitch": 15,
+    "grid_radius_m6": 3.0,
+    "grid_radius_m3": 1.5
+  },
+  "nominal_checks": {
+    "file": "true.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        134.07010254368126,
+        68.29711074753942
+      ]
+    ],
+    "volume_mm3": 47335.51957241854,
+    "probes": 650,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "a5c2398f066121e739e7e53aa0e8efce02706358a0695e2889abe2c5fe0f588c"
+  },
+  "printable": {
+    "beam_depth": 3,
+    "beam_width": 14,
+    "corner_radius": 7,
+    "depth": 19.5,
+    "edge_radius": 1.5,
+    "end_keys": true,
+    "groove_depth": 6,
+    "groove_mouth": 12,
+    "groove_radius": 3.5,
+    "hole_centre_height": 7.5,
+    "hole_diameter": 6,
+    "hole_diameter_print": null,
+    "key_anchor": 2,
+    "key_bottom": 0,
+    "key_depth": 3.5,
+    "key_height": 3,
+    "key_interface": "rounded_foot_notch_female_start_male_finish",
+    "key_print_clearance": 0.2,
+    "key_tip_height": 1,
+    "key_width": 14,
+    "native_export_status": "scad_only_vertical_sweep",
+    "nut_depth_extra": 1,
+    "nut_front": 15,
+    "nut_overhang": true,
+    "oobb_name": "rail_turn_up",
+    "oobb_type": "rail_turn_up",
+    "print_orientation": "flat_base_down",
+    "run_scad": true,
+    "run_solidcraft": false,
+    "status": "prototype",
+    "taxonomy_1": "oopp",
+    "taxonomy_2": "part",
+    "taxonomy_3": "wheel",
+    "taxonomy_4": "rail",
+    "taxonomy_5": "threaded_rod",
+    "taxonomy_6": "rail_turn_up",
+    "taxonomy_7": "1_width",
+    "taxonomy_8": "200_mm_diameter",
+    "taxonomy_9": "45_degree",
+    "turn_angle": 45,
+    "turn_bearing": 60,
+    "turn_clearance": 0,
+    "turn_diameter": 200,
+    "turn_tangent": 30,
+    "turn_tread": 2.2,
+    "turn_window": 10,
+    "web": 3,
+    "width": 1,
+    "mode": "3dpr",
+    "width_mm": 14,
+    "body_height": 19.75,
+    "key_clearance_actual": 0.2,
+    "key_socket_width": 14.4,
+    "key_socket_depth": 3.7,
+    "key_socket_top": 3.2,
+    "key_min_web": 1,
+    "key_z_offset": 0,
+    "key_bottom_height": 0,
+    "key_socket_floor": -0.2,
+    "key_socket_top_height": 3.2,
+    "rail_width_mm": 14,
+    "rail_centres": [
+      0
+    ],
+    "track_spacing": null,
+    "beam_rows": [],
+    "beam_holes": [],
+    "beam_bond": 0.25,
+    "groove_enabled": true,
+    "groove_floor": 13.75,
+    "groove_centre": 17.25,
+    "tangent_x": 2.873981627969279,
+    "tangent_z": 15.25244409287373,
+    "hole_diameter_actual": 6.5,
+    "window_radius": 6.25,
+    "floor_radius": 100.17735045483278,
+    "tread_lift": 0.17735045483277023,
+    "axis_height": 113.92735045483278,
+    "exit_foot": [
+      131.772005504825,
+      54.58175182120064
+    ],
+    "cos": 0.7071067811865476,
+    "sin": 0.7071067811865476,
+    "nut_depth": 6.5,
+    "nut_radius": 5.914249999999999,
+    "nut_slot_height": 10.34378148866423,
+    "side_m6": [
+      [
+        97.5,
+        7.5
+      ],
+      [
+        112.5,
+        7.5
+      ],
+      [
+        112.5,
+        22.5
+      ]
+    ],
+    "side_m3": [
+      [
+        105.0,
+        15.0
+      ],
+      [
+        120.0,
+        15.0
+      ],
+      [
+        120.0,
+        30.0
+      ]
+    ],
+    "windows": [
+      [
+        [
+          60,
+          1.25
+        ],
+        [
+          70,
+          1.25
+        ],
+        [
+          70,
+          13.75
+        ],
+        [
+          60,
+          13.75
+        ]
+      ],
+      [
+        [
+          88.46171515714894,
+          13.039228426490972
+        ],
+        [
+          81.39064734528347,
+          5.968160614625496
+        ],
+        [
+          72.55181258045164,
+          14.80699537945734
+        ],
+        [
+          79.62288039231711,
+          21.878063191322816
+        ]
+      ]
+    ],
+    "beam_m3": [],
+    "pitch": 15,
+    "grid_radius_m6": 3.25,
+    "grid_radius_m3": 1.8
+  },
+  "printable_checks": {
+    "file": "3dpr.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        134.2468792389779,
+        68.54711074771896
+      ]
+    ],
+    "volume_mm3": 46885.09958029673,
+    "probes": 650,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "7013571e0e9e71e244afa5ff7b7e0c1c8f5aa304300080badd730be8b3b3c486"
+  }
+}

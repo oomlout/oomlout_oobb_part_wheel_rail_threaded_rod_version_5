@@ -14,7 +14,7 @@ import working_oomp_populate
 class RailAdditionsTests(unittest.TestCase):
     def test_taller_profiles_have_upper_longitudinal_bore_and_all_lower_cross_rows(self):
         for mode,depth in (('true',34.5),('3dpr',34.75)):
-            for height,rows in ((1,[0]),(3,[-15,0,15]),(5,[-30,-15,0,15,30])):
+            for height,rows in ((1,[0]),(3,[-15,0,15]),(5,[-30,-15,0,15,30]),(10,[(i-4.5)*15 for i in range(10)]),(15,[(i-7)*15 for i in range(15)])):
                 d=dimensions(mode=mode,height=height,hole_centre_height=22.5,
                     cross_hole_centre_height=7.5,side_hole_layout='all')
                 self.assertEqual(d['body_height'],depth)
@@ -42,10 +42,10 @@ class RailAdditionsTests(unittest.TestCase):
             for d in ddict_parts:
                 if d.get('side_hole_layout')=='all': ddict_taller.append(d)
                 if d['oobb_type']=='rail_end': ddict_stops.append(d)
-            self.assertEqual(len(ddict_taller),9)
+            self.assertEqual(len(ddict_taller),15)
             self.assertEqual(len(ddict_stops),3)
             self.assertEqual({(d['width'],d.get('track_spacing'),d['height']) for d in ddict_taller},
-                {(w,g,h) for w,g in ((1,None),(4,60),(4,64)) for h in (1,3,5)})
+                {(w,g,h) for w,g in ((1,None),(4,60),(4,64)) for h in (1,3,5,10,15)})
             for d in ddict_taller:
                 self.assertEqual(d['hole_centre_height'],22.5)
                 self.assertEqual(d['cross_hole_centre_height'],7.5)

@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: feba4f115db858b0fc9a80cfc9e144c9890c14ea1bede1af96b6b6a7af6ffc15
+  sha256: db6f1f4c9bf67256336aa99e173540582373029374e38fb45b3e6f2735acaab7
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -13,7 +13,7 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/3dpr.stl
     source_sha256:
-    - cf5963a982483bef63be98de110ccc32577ba78a5ea5cf4fd27933ace9d15f93
+    - cc930e181c8b435974d35c23f9a48608f572c3015fcad8e73f30e54a5a4bb21c
     objects:
     - name: End stop 1 x 1
       filament: 2
@@ -41,7 +41,7 @@ template: source_file/print_profiles/rails_p1s.3mf
 template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
 slice_validation:
 - file: working.3mf
-  sha256: feba4f115db858b0fc9a80cfc9e144c9890c14ea1bede1af96b6b6a7af6ffc15
+  sha256: db6f1f4c9bf67256336aa99e173540582373029374e38fb45b3e6f2735acaab7
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -49,5 +49,5 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 390534
+    gcode_bytes: 405033
     warnings: ''

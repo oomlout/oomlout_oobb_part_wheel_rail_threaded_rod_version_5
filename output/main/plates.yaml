@@ -1,10 +1,10 @@
 project: oomlout oobb part wheel rail threaded rod version 5
 source_paths_relative_to: repository root
 max_plates_per_file: 9
-total_plates: 25
+total_plates: 41
 files:
 - file: working.3mf
-  sha256: 75c021fe3bd5bd674f9a21d3ae1683a2411a99c807377f5fa236ce67bb2a76e2
+  sha256: dc2a9f833cd0d4553dce8fc34532a8613b381a59a9ebe687df2d95e2cf6b33c0
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -13,7 +13,7 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height/3dpr.stl
     source_sha256:
-    - dd8467fee5bfac0e16aa053d63a1617cf4a12643fedb109e480510fce1e41720
+    - f15822b1dd9aeeaf61c4cae4d78ea01176795707a31f10f2e436b43e4f026633
     objects:
     - name: Straight 1 x 1
       filament: 2
@@ -26,7 +26,7 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height/3dpr.stl
     source_sha256:
-    - 057fca457456eb91f6072bd48681b201e5eaf62e24a7ca9fea3ea73e875ede22
+    - 3af86f83c621e586816254d65459c7207fb6578ec554192ff0961a80a2ddef95
     objects:
     - name: Straight 1 x 3
       filament: 2
@@ -39,7 +39,7 @@ files:
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height/3dpr.stl
     source_sha256:
-    - af13ddea6e7705257edc4e866edc75ea737529bb6c4cc400cb50cb5a07f444f2
+    - 8d2e6f616e2840c01db370026b1861fb0b0104aae103e5d87808f2350cc672a8
     objects:
     - name: Straight 1 x 5
       filament: 2
@@ -47,300 +47,518 @@ files:
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 4
     catalogue_plate: 4
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
-    name: Straight 4 x 1 - 60 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height
+    name: Straight 1 x 10
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/3dpr.stl
     source_sha256:
-    - 29317d2623f51201998093987ca3fa0db9ac756ad6fe9b69721e9c9e6e2e02e1
+    - 1d4dacf1215b17f6e99b8730a134edf262a9fbd385ff5f9227c147c841b3fa8b
     objects:
-    - name: Straight 4 x 1 - 60 mm
+    - name: Straight 1 x 10
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 5
     catalogue_plate: 5
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height
-    name: Straight 4 x 3 - 60 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height
+    name: Straight 1 x 15
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height/3dpr.stl
     source_sha256:
-    - 29279435c92d261b463f03e598319081aeea65dadd2343753dc5f809a519244c
+    - 14cc953387cf3fbf97f8abf3773c45e56efc862af6384bd4f5798b23353b92a3
     objects:
-    - name: Straight 4 x 3 - 60 mm
+    - name: Straight 1 x 15
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 6
     catalogue_plate: 6
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
-    name: Straight 4 x 5 - 60 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
+    name: Straight 4 x 1 - 60 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height/3dpr.stl
     source_sha256:
-    - 0a25cd872a8cfb7da6d3af70197220ee09026f388878e9ae45075a8fd716e86d
+    - a8ea4e24f4e34efca61fec08f8bb008c75b3870e8d79f665275b33208b5731b0
     objects:
-    - name: Straight 4 x 5 - 60 mm
+    - name: Straight 4 x 1 - 60 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 7
     catalogue_plate: 7
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing
-    name: Straight 4 x 1 - 64 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height
+    name: Straight 4 x 3 - 60 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height/3dpr.stl
     source_sha256:
-    - 0335fe390ae112dbb60d110d4e55d17615745ed33b1571547e0309365ef18417
+    - aed6024ba5a3913bc22ac146f115ed79003ae0f5414432a7bf7f6ae264e543ca
     objects:
-    - name: Straight 4 x 1 - 64 mm
+    - name: Straight 4 x 3 - 60 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 8
     catalogue_plate: 8
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing
-    name: Straight 4 x 3 - 64 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
+    name: Straight 4 x 5 - 60 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height/3dpr.stl
     source_sha256:
-    - af6d3b9bbea2b668a07822ca5d6f6b0a7e0af2e291fe5807c3eb4748552f1e5c
+    - 59704398bd7de4ae137a97473c0ce3bf3b0ce663e78fe1025b8d012c5e33136e
     objects:
-    - name: Straight 4 x 3 - 64 mm
+    - name: Straight 4 x 5 - 60 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 9
     catalogue_plate: 9
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing
-    name: Straight 4 x 5 - 64 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height
+    name: Straight 4 x 10 - 60 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height/3dpr.stl
     source_sha256:
-    - 2fb89cca467a5fda2fe7f6cbe06e955d2152619e25738737b10c6bf339b3f37e
+    - c1d83f719bd7b43bd3fc761d8633137f319287927ab36a01d8bd9034e2dd5557
     objects:
-    - name: Straight 4 x 5 - 64 mm
+    - name: Straight 4 x 10 - 60 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
 - file: working_2.3mf
-  sha256: 1b175f56d4de02d16ddc332ce64356e146f3e3c97b4a29adf8d4840068199cfb
+  sha256: 643f17f5f63e8066dd9d6699eeafbcc364588af5b3770d91b3d422a201a88361
   plates:
   - plate: 1
     catalogue_plate: 10
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth
-    name: Straight 1 x 1 - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height
+    name: Straight 4 x 15 - 60 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height/3dpr.stl
     source_sha256:
-    - b6e60cf1512414776a68a73cc26c22e5fbbb80d6433abab3730df839e69775a6
+    - 89cf5c39e37b947e43cd87f6a49d40fbeb080a7bd415f24c84390880c25694d4
     objects:
-    - name: Straight 1 x 1 - 34.5 mm deep
+    - name: Straight 4 x 15 - 60 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 2
     catalogue_plate: 11
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth
-    name: Straight 1 x 3 - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing
+    name: Straight 4 x 1 - 64 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl
     source_sha256:
-    - 5f4d48b9ee9bcc4870074726eb50f95dbc6b19f40f1bd9e93ca2cf99943bfffe
+    - 2bb08349227cf54d825af62c6980a051c9832fd70b85c2c00f876cad890bebfa
     objects:
-    - name: Straight 1 x 3 - 34.5 mm deep
+    - name: Straight 4 x 1 - 64 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 3
     catalogue_plate: 12
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
-    name: Straight 1 x 5 - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing
+    name: Straight 4 x 3 - 64 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing/3dpr.stl
     source_sha256:
-    - 36c585b77ce8202c0ec63b47e1cd6aded38bddf70cb6f79bc362f6c100968645
+    - e06a1b4c7394672c552a315eda08c3e12116e04fe762581ebea168ca03cb6db1
     objects:
-    - name: Straight 1 x 5 - 34.5 mm deep
+    - name: Straight 4 x 3 - 64 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 4
     catalogue_plate: 13
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth
-    name: Straight 4 x 1 - 60 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing
+    name: Straight 4 x 5 - 64 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl
     source_sha256:
-    - 2e6db6ab8c0f85bc07e2a803d7f4ab1198e6a0e36e09e9c88deda81b11c26633
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
     objects:
-    - name: Straight 4 x 1 - 60 mm - 34.5 mm deep
+    - name: Straight 4 x 5 - 64 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 5
     catalogue_plate: 14
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
-    name: Straight 4 x 3 - 60 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing
+    name: Straight 4 x 10 - 64 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing/3dpr.stl
     source_sha256:
-    - 97066c4375ca0773c54c448899c410a29e00da58e6d4e6389bded02ce1648fd2
+    - 2406492c6f1eaef0c3c19dd4a9da5ac9d432c928b913773f2b087b177435b3e4
     objects:
-    - name: Straight 4 x 3 - 60 mm - 34.5 mm deep
+    - name: Straight 4 x 10 - 64 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 6
     catalogue_plate: 15
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth
-    name: Straight 4 x 5 - 60 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing
+    name: Straight 4 x 15 - 64 mm
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing/3dpr.stl
     source_sha256:
-    - 7c9cf2ce548fadbb81de800baf603dcee7b2701857c7f492f840e1e413363c71
+    - 9a9dc8894dee6526dc5f70abf3ecc13365f5b5c1ec19ca65cf68403761be394f
     objects:
-    - name: Straight 4 x 5 - 60 mm - 34.5 mm deep
+    - name: Straight 4 x 15 - 64 mm
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 7
     catalogue_plate: 16
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
-    name: Straight 4 x 1 - 64 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth
+    name: Straight 1 x 1 - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - abd98700078eb77f13a3f07d8462ecf1e152759d8e04b7bb62c58ebfc0df4cb8
+    - 00662dced8891bbf5279b8fea127a1ed0948aada69403e30685b714b1a9c7e43
     objects:
-    - name: Straight 4 x 1 - 64 mm - 34.5 mm deep
+    - name: Straight 1 x 1 - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 8
     catalogue_plate: 17
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
-    name: Straight 4 x 3 - 64 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth
+    name: Straight 1 x 3 - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - 837ee7ac8d2fed85fb3b4e823c56104e371be7a05c5487ee9784a718dc73ddeb
+    - 48c2506b436746422a7d7eb920c6ff5eb550093ca9fc26a0fcf92cb21b545fd6
     objects:
-    - name: Straight 4 x 3 - 64 mm - 34.5 mm deep
+    - name: Straight 1 x 3 - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 9
     catalogue_plate: 18
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
-    name: Straight 4 x 5 - 64 mm - 34.5 mm deep
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth
+    name: Straight 1 x 5 - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - 4b34c2d8e095be8a7a6a9e9c0068b5585132d4eb4a75be6ff1a9caef4a8af001
+    - 09388adf6b5c104469ed1e25263dd59196a5cec2f4f06dade7bf67acac2a8576
     objects:
-    - name: Straight 4 x 5 - 64 mm - 34.5 mm deep
+    - name: Straight 1 x 5 - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
 - file: working_3.3mf
-  sha256: 62c0bab57fd7a07da3301e01fa7e14a67d308a77089d320aed609586f65b0874
+  sha256: fc54ed1686fc8702e85a9cf7f3a6917c3ea5b54ecad8f72751e9f63f54c2a8fb
   plates:
   - plate: 1
     catalogue_plate: 19
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
-    name: End stop 1 x 1
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth
+    name: Straight 1 x 10 - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - cf5963a982483bef63be98de110ccc32577ba78a5ea5cf4fd27933ace9d15f93
+    - e2d44a762575d473fa0948e7debfa9b26d0c3a4df8161c51af52caba859498e2
     objects:
-    - name: End stop 1 x 1
+    - name: Straight 1 x 10 - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 2
     catalogue_plate: 20
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height
-    name: End stop 4 x 1 - 60 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth
+    name: Straight 1 x 15 - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - 6fdfe0b979cef2edaa918695d4a5d6304d79534243c0d409c6079735e6f14d1a
+    - 1a99bdba43c2900a7cdfb30336e4c39b8dd00a150475954710d42f1d4b46257c
     objects:
-    - name: End stop 4 x 1 - 60 mm
+    - name: Straight 1 x 15 - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 3
     catalogue_plate: 21
-    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
-    name: End stop 4 x 1 - 64 mm
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth
+    name: Straight 4 x 1 - 60 mm - 34.5 mm deep
     source_stls:
-    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth/3dpr.stl
     source_sha256:
-    - 7a04e278ff9e310c82d4f718593d967fbc2a10c588807b0c0bf80a6c1349899d
+    - a0c30dea64df2d52d78c0163458288e1a32ba279170f92ab4a7b3516736ec7cb
     objects:
-    - name: End stop 4 x 1 - 64 mm
+    - name: Straight 4 x 1 - 60 mm - 34.5 mm deep
       filament: 2
     printed_pieces: 1
     notes: Female/joined end down; male keys at the top. One connected printed piece.
   - plate: 4
     catalogue_plate: 22
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
+    name: Straight 4 x 3 - 60 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - 7dbf213d7bacadfd7729ae1fe99ceb223d89c19acd22ca2d61d0cacce9d1596a
+    objects:
+    - name: Straight 4 x 3 - 60 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth
+    name: Straight 4 x 5 - 60 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - 8329943421794aea2c2df7fb95a8f56350e44a534d2ce2d4aa37835a3c058702
+    objects:
+    - name: Straight 4 x 5 - 60 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth
+    name: Straight 4 x 10 - 60 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - 2e39de3cd658397690c3a8f08c4aafedb50a605dfb1caa456635e01c8f331c8e
+    objects:
+    - name: Straight 4 x 10 - 60 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth
+    name: Straight 4 x 15 - 60 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - be04f890c68b83b688a080ebd379db9d381455e380b0f0ee1e789bc94d7bc19d
+    objects:
+    - name: Straight 4 x 15 - 60 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
+    name: Straight 4 x 1 - 64 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - f22f339377f3725731b7a259ac6726f2902c3ed0c3381600244c376a85b197e2
+    objects:
+    - name: Straight 4 x 1 - 64 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
+    name: Straight 4 x 3 - 64 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - 891e78e51f028362fcafb92f0d5ae49e0b57e69f7aa6de915aeb022932944f9d
+    objects:
+    - name: Straight 4 x 3 - 64 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+- file: working_4.3mf
+  sha256: 537206897f89e5b1c978f929056267bd49c82bbf719237a6cdf0d4e64819b0b4
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
+    name: Straight 4 x 5 - 64 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - ebc341f1df1d115da74ee0bbef925dfbd9261b1ede465c684e2dac940d3ec8b3
+    objects:
+    - name: Straight 4 x 5 - 64 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
+    name: Straight 4 x 10 - 64 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - d1dd5ea3e85d5f7567f48eda12c48acd4b9262a51c044326c0eb26932b0f2933
+    objects:
+    - name: Straight 4 x 10 - 64 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
+    name: Straight 4 x 15 - 64 mm - 34.5 mm deep
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl
+    source_sha256:
+    - cf225d0ffb05aece2c03a148664a883653269f20b18578e382f1de28fc86a079
+    objects:
+    - name: Straight 4 x 15 - 64 mm - 34.5 mm deep
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
+    name: End stop 1 x 1
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/3dpr.stl
+    source_sha256:
+    - cc930e181c8b435974d35c23f9a48608f572c3015fcad8e73f30e54a5a4bb21c
+    objects:
+    - name: End stop 1 x 1
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height
+    name: End stop 4 x 1 - 60 mm
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/3dpr.stl
+    source_sha256:
+    - fecc088ce0dfaaf590baae0a15504c1010254d4220f7adf691d9aaff7952e709
+    objects:
+    - name: End stop 4 x 1 - 60 mm
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
+    name: End stop 4 x 1 - 64 mm
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl
+    source_sha256:
+    - 3751c2960bab1a32f60bb7b313682611b264f89fa066be496a9f0ee9f77d0b43
+    objects:
+    - name: End stop 4 x 1 - 64 mm
+      filament: 2
+    printed_pieces: 1
+    notes: Female/joined end down; male keys at the top. One connected printed piece.
+  - plate: 7
+    catalogue_plate: 34
     part_id: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate
     name: R90 corner 64 mm - base plate
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl
     source_sha256:
-    - f78ea498398e583e2e67b05fe05f217370f0b67060b7fdb73318664bb9548648
+    - 5b458f2441be95145f0f02c1dd57dfc6ed4ae27a4514c8a85de0f563b38ac66a
     objects:
     - name: R90 corner 64 mm - base plate
       filament: 2
     printed_pieces: 1
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
-      use.
-  - plate: 5
-    catalogue_plate: 23
+      use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
+  - plate: 8
+    catalogue_plate: 35
     part_id: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
     name: R90 corner 64 mm - mounting tabs
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl
     source_sha256:
-    - af1761a0266bd0cb1e911fad4098acec798fa3e920a34c1ada0a788d715e9931
+    - 4401dd7a6a582ac53dd82456366ef443d60de3b166b24790a769bbe630a2d14c
     objects:
     - name: R90 corner 64 mm - mounting tabs
       filament: 2
     printed_pieces: 1
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
-      use.
-  - plate: 6
-    catalogue_plate: 24
+      use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
+  - plate: 9
+    catalogue_plate: 36
     part_id: oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate
     name: R90 corner 60 mm - base plate
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl
     source_sha256:
-    - d70b420b840544d4aaae979be93abe24ec38e35e158707e61c46d4dd572b5b22
+    - 719f031f0cc6fb930bbae2f7d1f92a07fc631881a6fb0ff611f2838c998d2fa7
     objects:
     - name: R90 corner 60 mm - base plate
       filament: 2
     printed_pieces: 1
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
-      use.
-  - plate: 7
-    catalogue_plate: 25
+      use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
+- file: working_5.3mf
+  sha256: 5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63
+  plates:
+  - plate: 1
+    catalogue_plate: 37
     part_id: oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
     name: R90 corner 60 mm - mounting tabs
     source_stls:
     - parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl
     source_sha256:
-    - b2dec78802c450fc840140ea251d2711e0894a5e99d56da2955885a582a7e331
+    - 809c7b3e4a13cdef239a856e028e984f085853517bc18970541d4d89711c13bd
     objects:
     - name: R90 corner 60 mm - mounting tabs
       filament: 2
     printed_pieces: 1
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
-      use.
+      use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree
+    name: Upturn 45 deg - 200 mm - single
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree/3dpr.stl
+    source_sha256:
+    - 7013571e0e9e71e244afa5ff7b7e0c1c8f5aa304300080badd730be8b3b3c486
+    objects:
+    - name: Upturn 45 deg - 200 mm - single
+      filament: 2
+    printed_pieces: 1
+    notes: Flat foot down. Inspect the two nut windows per rail and the rising outlet
+      key.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
+    name: Upturn 45 deg - 200 mm - 64 mm pair
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/3dpr.stl
+    source_sha256:
+    - eb2fc073bee0c05ecfd27fe0276318491db5e4bfe1198e2971005032f2dcc85c
+    objects:
+    - name: Upturn 45 deg - 200 mm - 64 mm pair
+      filament: 2
+    printed_pieces: 1
+    notes: Flat foot down. Inspect the two nut windows per rail and the rising outlet
+      key.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
+    name: Upturn 90 deg - 200 mm - single
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree/3dpr.stl
+    source_sha256:
+    - b2aa57288e5e7f1a88532965e834a05cf792384ac32cddfa038e6c4c36aecc2f
+    objects:
+    - name: Upturn 90 deg - 200 mm - single
+      filament: 2
+    printed_pieces: 1
+    notes: Flat foot down. Inspect the two nut windows per rail and the rising outlet
+      key.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing
+    name: Upturn 90 deg - 200 mm - 64 mm pair
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/3dpr.stl
+    source_sha256:
+    - 823efb6b8fa0dd9e271bc6d83375f65d22bae376ebdae8e0648b893a36e60348
+    objects:
+    - name: Upturn 90 deg - 200 mm - 64 mm pair
+      filament: 2
+    printed_pieces: 1
+    notes: Flat foot down. Inspect the two nut windows per rail and the rising outlet
+      key.
 makerworld:
   design_type: Original
   description: A modular 3D-printable two-track system for O-ring wheels, filament
@@ -381,8 +599,16 @@ makerworld:
     description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
   - file: working_3.3mf
-    name: oomlout oobb part wheel rail threaded rod version 5 · 19–25
-    description: Catalogue plates 19–25. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+    name: oomlout oobb part wheel rail threaded rod version 5 · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: oomlout oobb part wheel rail threaded rod version 5 · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: oomlout oobb part wheel rail threaded rod version 5 · 37–41
+    description: Catalogue plates 37–41. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
@@ -390,7 +616,7 @@ template: source_file/print_profiles/rails_p1s.3mf
 template_sha256: e342f7a6a9caa9ae3e11a4459ea51c4824b46ce2779f28c02231c1316eec4c3b
 slice_validation:
 - file: working.3mf
-  sha256: 75c021fe3bd5bd674f9a21d3ae1683a2411a99c807377f5fa236ce67bb2a76e2
+  sha256: dc2a9f833cd0d4553dce8fc34532a8613b381a59a9ebe687df2d95e2cf6b33c0
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -398,66 +624,66 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 389789
+    gcode_bytes: 397811
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1089456
+    gcode_bytes: 1122344
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1828420
+    gcode_bytes: 1801078
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 879171
+    gcode_bytes: 3685136
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2338605
+    gcode_bytes: 5442644
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3867337
+    gcode_bytes: 935370
     warnings: ''
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 862532
+    gcode_bytes: 2425683
     warnings: ''
   - plate: 8
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2366298
+    gcode_bytes: 3925641
     warnings: ''
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3877471
+    gcode_bytes: 7718035
     warnings: ''
 - file: working_2.3mf
-  sha256: 1b175f56d4de02d16ddc332ce64356e146f3e3c97b4a29adf8d4840068199cfb
+  sha256: 643f17f5f63e8066dd9d6699eeafbcc364588af5b3770d91b3d422a201a88361
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -465,66 +691,66 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 465372
+    gcode_bytes: 11679432
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1295893
+    gcode_bytes: 916966
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2136474
+    gcode_bytes: 2422858
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1006271
+    gcode_bytes: 3907639
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2619502
+    gcode_bytes: 7776915
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 4314808
+    gcode_bytes: 11736266
     warnings: ''
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1021191
+    gcode_bytes: 506541
     warnings: ''
   - plate: 8
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2742408
+    gcode_bytes: 1334336
     warnings: ''
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 4496797
+    gcode_bytes: 2227057
     warnings: ''
 - file: working_3.3mf
-  sha256: 62c0bab57fd7a07da3301e01fa7e14a67d308a77089d320aed609586f65b0874
+  sha256: fc54ed1686fc8702e85a9cf7f3a6917c3ea5b54ecad8f72751e9f63f54c2a8fb
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -532,47 +758,167 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 390534
+    gcode_bytes: 4366235
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 900398
+    gcode_bytes: 6612127
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 916241
+    gcode_bytes: 1071487
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5626153
+    gcode_bytes: 2686981
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 4209418
+    gcode_bytes: 4183072
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5301467
+    gcode_bytes: 8477566
     warnings: ''
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3945149
+    gcode_bytes: 12802641
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1098914
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2827496
+    warnings: ''
+- file: working_4.3mf
+  sha256: 537206897f89e5b1c978f929056267bd49c82bbf719237a6cdf0d4e64819b0b4
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4439856
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 8635819
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 12947874
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 405032
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 928293
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 939329
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7262900
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5965743
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6982917
+    warnings: ''
+- file: working_5.3mf
+  sha256: 5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5825497
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3306079
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6596519
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5128991
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10186946
     warnings: ''

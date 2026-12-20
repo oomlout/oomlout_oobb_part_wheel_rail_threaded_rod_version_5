@@ -1,0 +1,256 @@
+{
+  "status": "PASS",
+  "corners_checked": 4,
+  "corners": [
+    {
+      "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate",
+      "layers_mm": {
+        "5.60": {
+          "radial": 0.0,
+          "tangent": 131.72266061863795,
+          "diagonal": 0.0
+        },
+        "5.80": {
+          "radial": 115.91716725062206,
+          "tangent": 131.71703700119173,
+          "diagonal": 0.3010066444449378
+        },
+        "6.00": {
+          "radial": 559.9748122369339,
+          "tangent": 131.73750801280428,
+          "diagonal": 0.29401530572403556
+        },
+        "6.20": {
+          "radial": 1104.6498006784695,
+          "tangent": 0.0,
+          "diagonal": 0.0
+        },
+        "6.40": {
+          "radial": 536.5527174074103,
+          "tangent": 877.8835869795048,
+          "diagonal": 0.0
+        },
+        "6.60": {
+          "radial": 422.1882805714472,
+          "tangent": 461.17857835307785,
+          "diagonal": 636.8921363385571
+        },
+        "6.80": {
+          "radial": 422.18222619923023,
+          "tangent": 461.1771641395158,
+          "diagonal": 636.8557276022916
+        }
+      },
+      "early_crosswise_mm": 675.8919794875559,
+      "early_total_mm": 1071.6642070703588,
+      "early_crosswise_fraction": 0.630693807844215,
+      "gcode_origin_mm": [
+        45.5,
+        208.5,
+        0.0
+      ],
+      "project_sha256": "bc944141f4413e409c71d9164ffa40a5f271a7ddfd81023d0835427ee6069468",
+      "gcode_sha256": "0c936311e2e7089f46a1097be7c0a56f99d84521ac5e3b7f21d9ef4712913641"
+    },
+    {
+      "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+      "layers_mm": {
+        "5.60": {
+          "radial": 0.0,
+          "tangent": 131.7243885246747,
+          "diagonal": 0.0
+        },
+        "5.80": {
+          "radial": 115.91690229630954,
+          "tangent": 131.7170372260435,
+          "diagonal": 0.3010066444449378
+        },
+        "6.00": {
+          "radial": 559.9748126770404,
+          "tangent": 131.73750648929797,
+          "diagonal": 0.29401530572403556
+        },
+        "6.20": {
+          "radial": 1104.1649573338887,
+          "tangent": 0.0,
+          "diagonal": 0.0
+        },
+        "6.40": {
+          "radial": 536.131358836423,
+          "tangent": 966.3074232565867,
+          "diagonal": 0.0
+        },
+        "6.60": {
+          "radial": 421.88436762129305,
+          "tangent": 550.8616384119044,
+          "diagonal": 634.0476549283712
+        },
+        "6.80": {
+          "radial": 421.88436762129305,
+          "tangent": 550.8665881546535,
+          "diagonal": 634.0476549283712
+        }
+      },
+      "early_crosswise_mm": 675.89171497335,
+      "early_total_mm": 1071.665669163535,
+      "early_crosswise_fraction": 0.6306927005517516,
+      "gcode_origin_mm": [
+        43.75,
+        212.0,
+        0.0
+      ],
+      "project_sha256": "f99eea4056c1083a96b066d5b5bae7eaa42de23c39f14b50c5582418e6a47f8e",
+      "gcode_sha256": "5bc766e4a9d3fefd3f1fb06aabb7b9d02f87f73e765fc6470c7575cc5fd89eda"
+    },
+    {
+      "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate",
+      "layers_mm": {
+        "5.60": {
+          "radial": 0.0,
+          "tangent": 128.60156563699306,
+          "diagonal": 0.0
+        },
+        "5.80": {
+          "radial": 113.15464568174283,
+          "tangent": 128.60699848136127,
+          "diagonal": 1.3917138983438866
+        },
+        "6.00": {
+          "radial": 542.9930979234364,
+          "tangent": 128.62776729411357,
+          "diagonal": 1.6337083790980456
+        },
+        "6.20": {
+          "radial": 1078.5335604017318,
+          "tangent": 0.0,
+          "diagonal": 0.0
+        },
+        "6.40": {
+          "radial": 523.5489223680112,
+          "tangent": 855.5269160697113,
+          "diagonal": 0.0
+        },
+        "6.60": {
+          "radial": 467.0339876140074,
+          "tangent": 494.1868348473914,
+          "diagonal": 643.5567853721509
+        },
+        "6.80": {
+          "radial": 467.0339876140074,
+          "tangent": 494.1868348473914,
+          "diagonal": 643.5312606389306
+        }
+      },
+      "early_crosswise_mm": 656.1477436051792,
+      "early_total_mm": 1045.009497295089,
+      "early_crosswise_fraction": 0.6278868711753887,
+      "gcode_origin_mm": [
+        45.5,
+        208.5,
+        0.0
+      ],
+      "project_sha256": "dd8c0169bda6d6fdf5d5cebbc1f6e5d4364d94b68ca16bb3d8d477758665d730",
+      "gcode_sha256": "a190aa6f0d0e1604ce73a8acd3814b808a7edd00cb5febca664b7cb2de52677d"
+    },
+    {
+      "part_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
+      "layers_mm": {
+        "5.60": {
+          "radial": 0.0,
+          "tangent": 128.60156605097606,
+          "diagonal": 0.0
+        },
+        "5.80": {
+          "radial": 113.15556845822935,
+          "tangent": 128.60699862826135,
+          "diagonal": 1.3917138983438866
+        },
+        "6.00": {
+          "radial": 542.9936736138781,
+          "tangent": 128.62776587425202,
+          "diagonal": 1.6347134752607517
+        },
+        "6.20": {
+          "radial": 1077.8089213472188,
+          "tangent": 0.0,
+          "diagonal": 0.0
+        },
+        "6.40": {
+          "radial": 523.5472517546984,
+          "tangent": 935.9968791754051,
+          "diagonal": 0.0
+        },
+        "6.60": {
+          "radial": 454.1632125319536,
+          "tangent": 628.1640138432256,
+          "diagonal": 629.73936014453
+        },
+        "6.80": {
+          "radial": 454.16321253195355,
+          "tangent": 628.1640138432255,
+          "diagonal": 629.7381353756924
+        }
+      },
+      "early_crosswise_mm": 656.1492420721074,
+      "early_total_mm": 1045.0119999992014,
+      "early_crosswise_fraction": 0.6278868013693707,
+      "gcode_origin_mm": [
+        43.75,
+        212.0,
+        0.0
+      ],
+      "project_sha256": "5919de534ef8db41e259a8ca2136faca7a42b48b1396210fc1bed9daaac97a56",
+      "gcode_sha256": "627a6be3d0fa3027c2fed9bbef441d052f16a7d8995c7e1489e39c5dc3a8a7ed"
+    }
+  ],
+  "smooth_reference": {
+    "layers_mm": {
+      "5.60": {
+        "radial": 0.0,
+        "tangent": 489.8338886258549,
+        "diagonal": 0.0
+      },
+      "5.80": {
+        "radial": 0.0,
+        "tangent": 979.8120040302383,
+        "diagonal": 0.0
+      },
+      "6.00": {
+        "radial": 0.0,
+        "tangent": 1205.7401748847285,
+        "diagonal": 0.0
+      },
+      "6.20": {
+        "radial": 454.16198781036695,
+        "tangent": 628.1640138432255,
+        "diagonal": 629.7362035818965
+      },
+      "6.40": {
+        "radial": 454.16321253195355,
+        "tangent": 628.1640138432255,
+        "diagonal": 629.7374282921588
+      },
+      "6.60": {
+        "radial": 454.1632125319536,
+        "tangent": 628.1640138432256,
+        "diagonal": 629.73936014453
+      },
+      "6.80": {
+        "radial": 454.1632125319536,
+        "tangent": 628.1640138432256,
+        "diagonal": 629.7381353756922
+      }
+    },
+    "early_crosswise_mm": 0.0,
+    "early_total_mm": 2675.386067540822,
+    "early_crosswise_fraction": 0.0,
+    "gcode_origin_mm": [
+      43.75,
+      212.0,
+      0.0
+    ],
+    "project_sha256": "5e39a7b87881769a1ec918f6625b7d4b3b4ff96a306fd91195c98765bb4430e4",
+    "gcode_sha256": "261c0568f392bb133fb95a6a475e6f348e02f591ff87d88bf75002059d3222a5"
+  },
+  "scope": "Actual extrusion direction and source-hash checks. This does not prove physical surface quality."
+}

@@ -81,8 +81,8 @@ def write_sections(**kwargs):
 
 
 def write_plan(folder,**kwargs):
-    scale=kwargs.get("plan_scale",5)
     d=dimensions(**kwargs)
+    scale=min(kwargs.get("plan_scale",5),480/d["total_length_mm"])
     def x(value):
         return 290+scale*value
     def y(value):
@@ -101,9 +101,13 @@ def write_plan(folder,**kwargs):
             svg+=f'<path d="M{x(centre-7)},{y(row)} H{x(centre+7)}" stroke="#914e7d" stroke-width="{6*scale}" stroke-dasharray="4 3" opacity=".5"/>'
     for px,py in d["beam_holes"]:
         svg+=f'<circle cx="{x(px)}" cy="{y(py)}" r="{3*scale}" fill="white" stroke="#243a3b"/>'
+    half_grid=kwargs.get("height",1)*15/2
     for tick in range(-3,4):
         value=tick*15
-        svg+=f'<path d="M{x(value)},{y(-45)} V{y(45)} M{x(-45)},{y(value)} H{x(45)}" stroke="#50676b" stroke-opacity=".22" fill="none"/>'
+        svg+=f'<path d="M{x(value)},{y(-half_grid)} V{y(half_grid)}" stroke="#50676b" stroke-opacity=".22" fill="none"/>'
+    for row in range(int(kwargs.get("height",1))):
+        value=(row-(kwargs.get("height",1)-1)/2)*15
+        svg+=f'<path d="M{x(-45)},{y(value)} H{x(45)}" stroke="#50676b" stroke-opacity=".22" fill="none"/>'
     notes=[]
     notes.append(f"Length {d['length_mm']:g} mm; overall width {d['width_mm']:g} mm")
     notes.append("15 mm OOBB grid; purple = hidden bores")
@@ -144,8 +148,8 @@ def verify_mesh(path, **kwargs):
         placement=trimesh.transformations.rotation_matrix(math.pi/2,[1,0,0])
         placement[2,3]=d["length_mm"]/2
         mesh.apply_transform(np.linalg.inv(placement))
-    # Take a section through a skipped end row, away from transverse cutters.
-    sample_y=-d["length_mm"]/2+(d["key_socket_depth"] if d["end_keys"] else 0)+.75
+    # Sample near the male body end, clear of its last transverse row and female pocket.
+    sample_y=d["length_mm"]/2-1
     section = mesh.section(plane_normal=[0,1,0], plane_origin=[0,sample_y,0])
     if section is None:
         raise ValueError(f"Missing middle section: {path}")
@@ -192,8 +196,8 @@ def verify_mesh(path, **kwargs):
                 raise ValueError(f"Incorrect side-hole centres or diameter: {path}")
     upper=expected_section.area*d["length_mm"]*len(d["rail_centres"])
     if d["end_keys"]:
-        removed=expected_section.intersection(box(-d["key_socket_width"]/2,d['key_socket_floor'],d["key_socket_width"]/2,d["key_socket_top_height"])).area*d["key_socket_depth"]
-        added=d["key_width"]*d["key_height"]*d["key_depth"]/2
+        from working_end_key import key_volumes
+        added,removed=key_volumes(d,expected_section)
         upper+=(added-removed)*len(d["rail_centres"])
     if paired:
         upper+=(d["track_spacing"]-d["rail_width_mm"])*d["beam_width"]*d["beam_depth"]*len(d["beam_rows"])
@@ -211,14 +215,21 @@ def verify_mesh(path, **kwargs):
             high=d["length_mm"]/2
             key_z=d["key_bottom_height"]+d["key_height"]/4
             probe("female_key_socket",[centre,low+d["key_depth"]/2,key_z],False)
-            probe("key_socket_closed_rear",[centre,low+d["key_socket_depth"]+.4,key_z],True)
+            probe("key_socket_closed_rear",[centre,low+d["key_socket_depth"]+.05,key_z],True)
             probe("key_socket_retained_roof",[centre,low+d["key_depth"]/2,d["key_socket_top_height"]+.4],True)
             probe("projecting_key",[centre,high+d["key_depth"]/2,key_z],True)
+            for across in (-4.5,4.5):
+                probe('full_width_notch_open',[centre+across,low+d['key_depth']/2,d['key_z_offset']+1.8],False)
+            for across in (0,2,4):
+                foot=d['corner_radius']-(d['corner_radius']**2-across**2)**.5+d['key_z_offset']
+                probe('rounded_tongue_underside_void',[centre+across,high+d['key_depth']/2,foot-.15],False)
+                probe('rounded_tongue_underside_solid',[centre+across,high+d['key_depth']/2,foot+.15],True)
+
             probe("key_exposed_above",[centre,high+d["key_depth"]/2,d["key_bottom_height"]+d["key_height"]+.3],False)
             if d['key_z_offset']:
                 probe('key_socket_retained_floor',[centre,low+d['key_depth']/2,d['key_socket_floor']-.3],True)
-                probe('no_old_lower_female_key',[centre,low+d['key_depth']/2,d['key_bottom']],True)
-                probe('no_old_lower_male_key',[centre,high+d['key_depth']/2,d['key_bottom']],False)
+                probe('no_old_lower_female_key',[centre,low+d['key_depth']/2,.5],True)
+                probe('no_old_lower_male_key',[centre,high+d['key_depth']/2,.5],False)
             probe("no_reversed_female_key",[centre,low-d["key_depth"]/2,key_z],False)
             for x,along,z in mating_samples(d):
                 probe("mating_tongue_material",[centre+x,high+along,z],True)
@@ -338,7 +349,7 @@ def verify_mixed_height_joins(**kwargs):
     return report
 
 
-def main(**kwargs):
+def render_parts(entries, **kwargs):
     render = kwargs.get("render_presentation", True)
     force_render = kwargs.get("force_render", False)
     import oobb
@@ -346,8 +357,6 @@ def main(**kwargs):
     spec = importlib.util.spec_from_file_location("_oobb_catalogue_style", scripts / "catalogue.py")
     style = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(style)
-    entries = rail_parts(**kwargs)
-    verify_all(**kwargs)
     ddict_jobs = []
     for entry in entries:
         folder = entry["folder"]
@@ -363,6 +372,14 @@ def main(**kwargs):
         subprocess.run([style.find_blender(None), "--background", "--python", str(scripts / "render_catalogue.py"), "--", str(job_file)], check=True)
         for job in ddict_jobs:
             (Path(job["directory"]) / "render_key.txt").write_text(job["key"])
+    return style
+
+
+def main(**kwargs):
+    render = kwargs.get("render_presentation", True)
+    entries = rail_parts(**kwargs)
+    verify_all(**kwargs)
+    style = render_parts(entries, **kwargs)
     rows = []
     for entry in entries:
         folder, part = entry["folder"], entry["part"]
@@ -392,7 +409,7 @@ AI-generated images and instructions. Errors possible.
 
 {arrangement}, {true['length_mm']:g} mm body length, for wheels with Ø6 mm O-ring cord. Each rail is {true['rail_width_mm']:g} mm wide. The running groove is {true['groove_depth']:g} mm deep, with an R{true['groove_radius']:g} root and tangent flared sides opening to {true['groove_mouth']:g} mm.
 
-**End keys:** each rail has a bottom-open female pocket at the negative-Y start and a projecting male tongue at the positive-Y finish. Tongues are {printed['key_width']:g} mm wide, {printed['key_height']:g} mm high at the root, start {printed['key_bottom']:g} mm above the bottom, and project {printed['key_depth']:g} mm beyond the body. A sloped upper face tapers to the tip (45° at default dimensions), also suitable for the common corner interface. The print pocket adds {printed['key_clearance_actual']:g} mm on each side, above and behind the tongue. Overall keyed length is {printed['total_length_mm']:g} mm; body faces and hole grid positions are unchanged. Print female end down, with the male tongue at the top. [Key interface SVG](end_key.svg).
+**End keys:** each rail has a full-width open female notch at the negative-Y start and a projecting male tongue at the positive-Y finish. Tongues are {printed['key_width']:g} mm wide, {printed['key_height']:g} mm high at the root, start {printed['key_bottom']:g} mm above the bottom, and project {printed['key_depth']:g} mm beyond the body. A sloped upper face tapers to the tip ({math.degrees(math.atan2(printed['key_height']-printed['key_tip_height'],printed['key_depth'])):.1f}° at these dimensions), also suitable for the common corner interface. The print pocket adds {printed['key_clearance_actual']:g} mm on each side, above and behind the tongue. Overall keyed length is {printed['total_length_mm']:g} mm; body faces and hole grid positions are unchanged. Print female end down, with the male tongue at the top. [Key interface SVG](end_key.svg).
 
 Each rail has **{len(true['side_hole_rows'])} transverse M6 through-holes**, at Y = {true['side_hole_rows']} mm and Z = {true['hole_centre_height']:g} mm in assembled coordinates. They cross the longitudinal bore; the first and last 15 mm rows are skipped. Side holes use shared OOBB Ø6 nominal / Ø6.5 print clearance. {beam_description}
 
@@ -439,7 +456,7 @@ The body is 14 mm wide. The groove is 6 mm deep, with an R3.5 root and a 12 mm m
 
 Both widths come in lengths 1, 3 and 5 (14, 44 and 74 mm). Lengths 3 and 5 have respectively one and three transverse M6 holes per rail, intersecting the longitudinal bore after skipping the first/last grid rows. Paired sections have a single lip-level connecting beam at one end only. All straight parts print standing on an end, with the paired sections' joined end on the bed.
 
-Every rail, including both tracks of paired sections and corners, has a common underside key: female at its start, male at its finish. A 2 mm projecting tongue makes straight overall lengths 16, 46 and 76 mm; the nominal body lengths and mounting grids remain unchanged. Print pockets have 0.2 mm clearance per side, above and behind. The tongue's upper face slopes at 45° by default for the corner print orientation. Each part includes an `end_key.svg` drawing.
+Every rail, including both tracks of paired sections and corners, has a common underside key: female at its start, male at its finish. A 3.5 mm projecting rounded-foot tongue makes straight overall lengths 17.5, 47.5, 77.5, 152.5 and 227.5 mm; the nominal body lengths and mounting grids remain unchanged. Print pockets have 0.2 mm clearance per side, above and behind. The tongue's upper face slopes at 29.7° by default for the corner print orientation. Each part includes an `end_key.svg` drawing.
 
 Nominal geometry is 19.5 mm tall with a Ø6 mm bore. Shared OOBB print clearance gives a Ø6.5 mm bore and 19.75 mm body, retaining the full 3 mm web. These are straight rails; they do not establish a minimum cornering radius.
 
@@ -463,6 +480,8 @@ Rebuild everything from this folder with `python action_make_all.py`. The stages
         (PROJECT / "README.md").write_text(root, encoding="utf-8")
     from working_corner_publish import main as publish_corners
     publish_corners(**kwargs)
+    from working_turn_publish import main as publish_turns
+    publish_turns(**kwargs)
 
 
 if __name__ == "__main__":
