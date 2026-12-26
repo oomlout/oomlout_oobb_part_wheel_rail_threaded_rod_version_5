@@ -1,3 +1,4 @@
+assembly_required: false
 bip_39_2_word_array:
 - paper
 - forest
@@ -37,9 +38,11 @@ bip_39_full_space: paper forest open spring vacuum dwarf reduce imitate erupt lo
   acid during
 bip_39_full_underscore: paper_forest_open_spring_vacuum_dwarf_reduce_imitate_erupt_loan_acid_during
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_enabled: false
 groove_mouth: 12
@@ -172,7 +175,9 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
       end_keys: true
@@ -400,6 +405,7 @@ taxonomy_8_upper_length_4: 1_HE
 taxonomy_8_upper_length_5: 1_HEI
 taxonomy_9: ''
 thing:
+  assembly_required: false
   bip_39_2_word_array:
   - paper
   - forest
@@ -1302,12 +1308,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail end 1x1x0
   description_extra: 19.5_depth
   description_main: 1_width_1_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_enabled: false
   groove_mouth: 12
@@ -1360,7 +1368,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: false
     slice_profiles: true
     taxonomy_1: oopp
@@ -1444,7 +1452,9 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height
         end_keys: true

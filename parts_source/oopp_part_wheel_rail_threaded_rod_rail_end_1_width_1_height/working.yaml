@@ -1,4 +1,6 @@
+assembly_required: false
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 end_keys: true
 groove_depth: 6

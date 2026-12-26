@@ -1,3 +1,4 @@
+assembly_required: false
 bip_39_2_word_array:
 - burger
 - regular
@@ -38,9 +39,11 @@ bip_39_full_space: burger regular sword all pole assault silk nice drift mouse c
 bip_39_full_underscore: burger_regular_sword_all_pole_assault_silk_nice_drift_mouse_credit_trim
 corner_radius: 7
 cross_hole_centre_height: 7.5
+cut_stock: false
 depth: 34.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -188,8 +191,10 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       corner_radius: 7
       cross_hole_centre_height: 7.5
+      cut_stock: false
       depth: 34.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth
       end_keys: true
@@ -441,6 +446,7 @@ taxonomy_9_upper_length_3: 34D
 taxonomy_9_upper_length_4: 34D5
 taxonomy_9_upper_length_5: 34D5_
 thing:
+  assembly_required: false
   bip_39_2_word_array:
   - burger
   - regular
@@ -1742,12 +1748,14 @@ thing:
   components_string: []
   corner_radius: 7
   cross_hole_centre_height: 7.5
+  cut_stock: false
   depth: 34.5
   description: default rail length 1x10x0
   description_extra: 34.5_depth
   description_main: 1_width_10_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -1803,7 +1811,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_hole_layout: all
     side_holes: true
     slice_profiles: true
@@ -1899,8 +1907,10 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         corner_radius: 7
         cross_hole_centre_height: 7.5
+        cut_stock: false
         depth: 34.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth
         end_keys: true

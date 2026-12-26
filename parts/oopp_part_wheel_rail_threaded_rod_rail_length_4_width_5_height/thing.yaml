@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -41,9 +42,11 @@ bip_39_full_space: sign exit forward survey word zoo hub reopen dice peace weath
   stumble
 bip_39_full_underscore: sign_exit_forward_survey_word_zoo_hub_reopen_dice_peace_weather_stumble
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -187,11 +190,13 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
       end_keys: true
@@ -427,6 +432,7 @@ taxonomy_8_upper_length_4: 5_HE
 taxonomy_8_upper_length_5: 5_HEI
 taxonomy_9: ''
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -2647,12 +2653,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail length 4x5x0
   description_extra: 19.5_depth
   description_main: 4_width_5_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -2707,7 +2715,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: true
     slice_profiles: true
     taxonomy_1: oopp
@@ -2800,11 +2808,13 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height
         end_keys: true

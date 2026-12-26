@@ -1,14 +1,17 @@
 """Build the illustrated example-track booklet and its identical offline viewer."""
-import base64
+import working_cut
+import working_track
+from working_printed_pieces import book_part
+from oomp_labels import alpha_codes, digest_for
+from presentation.scripts.lib.assembly_offline import publish_offline_guide
 import csv
 import json
 from pathlib import Path
 import sys
 import shutil
-import subprocess
 
 import fitz
-from PIL import Image,ImageOps,ImageDraw
+from PIL import Image,ImageDraw
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader,simpleSplit
@@ -20,7 +23,7 @@ from assembly_book_sheets import draw_parts_page,draw_workshop_page,sheet_fonts
 
 
 def main(**kwargs):
-    page_dpi=kwargs.get('page_dpi',120)
+    page_dpi=kwargs.get('page_dpi',144)
     p=ROOT/'presentation'
     data=json.loads((p/'project.json').read_text(encoding='utf-8'))
     raw=p/'raw'
@@ -30,35 +33,53 @@ def main(**kwargs):
     bold,regular,mono,_=fonts
     style={'page_mm':[297,210],'margin_mm':10,'border_width_pt':.6,'component_border_width_pt':.45,
         'gutter_mm':6,'font_body_pt':10,'quantity_pt':11,'font_url_prefix_pt':8,'font_code_pt':9}
-    inventory={'printed':data['printed_parts'],'hardware':[]}
-    for item,key in zip(data['hardware'],('rod1000','rod300','nut')):
-        inventory['hardware'].append({**item,'key':key})
-    book={'style':style,'configuration_title':'64 mm example track',
+    folder,kit=working_track.design()
+    working_track.pictures()
+    dest=folder/'assembly'
+    dest.mkdir(exist_ok=True)
+    inventory={'printed':[],'hardware':[]}
+    for row,spec in zip(json.loads((folder/'pieces.json').read_bytes()),kit['oobb_details']['printed_pieces'],strict=True):
+        item=book_part(row,working_track.PROJECT)
+        component=spec['component']
+        item.update(ref='P2' if component=='corner' else 'P1',oomp_id=kit['oobb_details']['components'][component])
+        if component!=item['key']:
+            shutil.copyfile(raw/f"part_{component}.png",raw/f"part_{item['key']}.png")
+        inventory['printed'].append(item)
+    for item,key in zip(data['hardware'],('rod1000','rod300','nut'),strict=True):
+        code=alpha_codes(digest_for(item['id']))[1]
+        inventory['hardware'].append(dict(item,key=key,identity_source=item['url'],md5_6_alpha=code,
+                                          short_url='https://oom.lt/a/'+code))
+    book={'style':style,'configuration_title':'64 mm track   /   R90',
         'book':{'parts_title':'Parts','summary_title':'Printed parts','hardware_title':'Purchased hardware'},
-        'summary_inventory':inventory}
-    plan=page_plan(step_count=len(data['steps']))
-    manifest={'configuration_title':book['configuration_title'],'page_plan':plan,
-        'summary_inventory':inventory,'steps':data['steps'],'physical_printed_pieces':data['geometry']['printed_count'],
-        'physical_hardware_pieces':12,'revision':'2026-12-09',
-        'scope':'Example track only. The illustrative reel and car are excluded from the printable BOM.'}
-    ddict_step_inventory=[]
-    ddict_step_inventory.append({'P1':data['printed_parts'][0]['quantity'],'P2':1,'H1':2,'H2':2})
-    ddict_step_inventory.append({'H3':4})
-    ddict_step_inventory.append({})
-    ddict_step_inventory.append({'H3':4})
-    manifest['step_inventory']=ddict_step_inventory
-    (p/'assembly_manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
-    with (p/'parts.csv').open('w',newline='',encoding='utf-8') as stream:
-        writer=csv.DictWriter(stream,fieldnames=['ref','kind','name','quantity','oomp_id','source_or_url','notes'])
-        writer.writeheader()
+        'summary_inventory':inventory,'cut':working_cut.schedule(folder,kit)}
+    plan=page_plan(step_count=len(data['steps']),cut_sheet_count=2)
+    book['book_pages']=plan
+    working_cut.publish(folder,book)
+    totals={item['ref']:item['quantity'] for item in data['printed_parts']+data['hardware']}
+    steps=[]
+    for step in data['steps']:
+        steps.append({key:4 if key=='H3' else totals[key] for key in step['add']})
+    if len(steps)!=4 or any(sum(s.get(k,0) for s in steps)!=n for k,n in totals.items()):
+        raise ValueError('Assembly parts differ from the bill of materials')
+    manifest=dict(configuration_title=book['configuration_title'],page_plan=plan,kit_id=folder.name,
+        summary_inventory=inventory,steps=data['steps'],step_inventory=steps,cut_list=book['cut'],
+        physical_printed_pieces=len(inventory['printed']),physical_hardware_pieces=sum(i['quantity'] for i in inventory['hardware']),
+        scope='The illustrative reel and car are excluded from the track kit.')
+    (dest/'assembly_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
+    with (dest/'parts.csv').open('w',newline='',encoding='utf8') as stream:
+        writer=csv.writer(stream,lineterminator='\n')
+        writer.writerow(['ref','kind','name','quantity','oomp_id','source_or_url','notes','index','alpha_url','bip_url','md5_url','oomp_url'])
         for kind,items in inventory.items():
             for item in items:
-                writer.writerow({'ref':item['ref'],'kind':kind,'name':item['name'],'quantity':item['quantity'],
-                    'oomp_id':item['oomp_id'],'source_or_url':item.get('stl',item.get('url','')),'notes':item.get('use','')})
+                links=item.get('links',{})
+                writer.writerow([item['ref'],kind,item['name'],item['quantity'],item['oomp_id'],item['identity_source'],
+                                 item.get('use',''),item.get('index',''),item['short_url'],links.get('bip',''),
+                                 links.get('md5',''),links.get('oomp','')])
     width,height=297*mm,210*mm
-    pdf=Canvas(str(p/'assembly-guide.pdf'),pagesize=(width,height))
+    pdf_path=dest/'assembly_instructions.pdf'
+    pdf=Canvas(str(pdf_path),pagesize=(width,height),invariant=1)
     pdf.setTitle('OOBB wheel rail - 64 mm example track')
-    pdf.setAuthor('Martin McDoozle / AI-assisted documentation')
+    pdf.setAuthor('OOBB')
 
     def paragraph(text,x,y,w,size=11):
         pdf.setFont(regular,size)
@@ -83,6 +104,7 @@ def main(**kwargs):
         kind=page['kind']
         if kind=='cover':
             header('OOBB wheel rail')
+            pdf.linkURL(working_track.PROJECT,(35,height-53,225,height-20),thickness=0)
             paragraph('Build the 64 mm straight-and-bend example',36,height-73,width-72,15)
             image('hero_reel',35,72,width-70,height-168)
             paragraph('Eight straight sections, one R90 corner. M6 threaded-rod joins.',36,55,width-72,11)
@@ -91,20 +113,17 @@ def main(**kwargs):
             image('printed_details',30,80,485,430)
             y=height-100
             for text in ('64 mm between groove centres.','Five 74 mm body-length straights form the approach; three form the exit.',
-                'R90 inner groove radius; 154 mm outer groove radius.','6 mm deep grooves and matching underside keys.',
-                'Corner nut pockets start 15 mm behind each join face.','Cut two M6 rods to 400 mm and two to 250 mm; deburr the ends.',
+                'R90 inner groove radius and 154 mm outer groove radius.','6 mm deep grooves and matching underside keys.',
+                'Corner nut pockets start 15 mm behind each join face.',
+                f"Cut A1 and A2 to {book['cut'][0]['finished_length_mm']} mm and B1 and B2 to {book['cut'][2]['finished_length_mm']} mm. Deburr the ends.",
                 'Print straights female/joined end down. Print the corner track-face-down.',
                 'The unchanged OOMP Bambu Lab RSP001 model is 200 mm diameter and 67 mm wide. Cornering and loads need a physical trial.'):
                 y=paragraph(text,535,y,268,11)-13
-            paragraph('Design brief: Martin McDoozle. OOBB and OOMP sources: oomlout. Revision 2026-12-15.',36,52,width-72,9)
+            paragraph('Select a part name to open its source. The adjacent code opens its oom.lt short link.',36,52,width-72,10)
         elif kind=='parts':
             draw_parts_page(pdf,data=book,raw=raw)
-            for index,item in enumerate(data['hardware']):
-                x=40+index*250
-                label=item['ref']+' - '+item['id'].replace('hardware_','').replace('_',' ')
-                pdf.setFont(regular,8)
-                pdf.drawString(x,18,label)
-                pdf.linkURL(item['url'],(x,16,x+235,27),relative=0,thickness=0)
+        elif kind in ('cut_list','cut_sheet'):
+            working_cut.draw(pdf,book,page)
         elif kind=='instructions':
             header('Build the track')
             cell_w=(width-90)/2
@@ -118,21 +137,42 @@ def main(**kwargs):
                 pdf.rect(x,top-cell_h,cell_w,cell_h)
                 pdf.setFont(bold,18)
                 pdf.drawString(x+12,top-24,str(index+1))
-                image(step['image'],x+26,top-cell_h+48,cell_w-38,cell_h-78)
-                paragraph(step['action'],x+12,top-cell_h+34,cell_w-24,9.5)
+                additions=steps[index]
+                entries=[item for group in inventory.values() for item in group if item['ref'] in additions]
+                inset=112 if entries else 0
+                image(step['image'],x+10,top-cell_h+52,cell_w-20-inset,cell_h-80)
+                if entries:
+                    left=x+cell_w-inset
+                    pdf.setFont(bold,9)
+                    pdf.drawString(left,top-16,'Parts for this step')
+                    for i,item in enumerate(entries):
+                        y=top-31-i*13
+                        name=item['key'].replace('_',' ').title()
+                        qty=min(item['quantity'],additions[item['ref']])
+                        label={'rod1000':'A1 + A2','rod300':'B1 + B2','nut':f'{qty} × M6'}.get(item['key'],name)
+                        pdf.setFont(regular,7.5)
+                        pdf.drawString(left,y,label)
+                        pdf.linkURL(item['identity_source'],(left,y-2,left+48,y+8),thickness=0)
+                        pdf.setFont(mono,8)
+                        pdf.drawRightString(x+cell_w-10,y,item['md5_6_alpha'])
+                        pdf.linkURL(item['short_url'],(x+cell_w-58,y-2,x+cell_w-10,y+8),thickness=0)
+                    if entries[0]['key']=='nut':
+                        image('part_nut',left+7,top-102,70,55)
+                paragraph(step['action'],x+12,top-cell_h+33,cell_w-24,9.5)
         elif kind=='summary':
-            header('5. Finished track')
-            image('step_4_finished',35,95,width-70,height-178)
-            paragraph('Check the underside keys are seated and the nuts are accessible. Roll the chosen reel by hand on the straight first.',36,77,width-72,12)
-            paragraph('R90 cornering remains a prototype. Reel: OOMP Bambu Lab RSP001 catalogue mesh; car: illustrative assembly.',36,48,width-72,10)
+            header('5')
+            image('step_4_finished',35,35,width-70,height-93)
         elif kind=='spacer':
             draw_workshop_page(pdf,data=book,page=page)
         else:
             header('Make it your own')
-            paragraph('Rebuild every printable part, printer project and illustration:',40,height-115,width-80,16)
+            paragraph('Rebuild the parts, printer projects and illustrations',40,height-115,width-80,16)
             pdf.setFont(mono,17)
-            pdf.drawString(40,height-155,'python action_make_all.py')
-            paragraph('Edit populate declarations and the working_* routines. Keep generated geometry as outputs.',40,height-200,width-80,12)
+            pdf.drawString(40,height-155,'python action_make_all.py --slice')
+            paragraph('Edit config/part_details/<id>/working.yaml and the working_* routines.',40,height-200,width-80,12)
+            paragraph('Track design and build instructions',40,260,width-80,14)
+            paragraph(working_track.PROJECT,40,235,width-80)
+            pdf.linkURL(working_track.PROJECT,(40,231,width-40,250),thickness=0)
             paragraph('Hardware catalogue',40,190,width-80,14)
             url='https://github.com/oomlout/oomp_hardware_bolt_version_5'
             pdf.setFont(regular,11)
@@ -149,47 +189,37 @@ def main(**kwargs):
         pdf.drawRightString(width-35,7,str(number))
         pdf.showPage()
     pdf.save()
-    executable=shutil.which('pdftoppm')
-    if executable:
-        subprocess.run([executable,'-r',str(page_dpi),'-png',str(p/'assembly-guide.pdf'),str(pages/'page')],check=True)
-    else:
-        document=fitz.open(p/'assembly-guide.pdf')
-        for index,page in enumerate(document,1):
-            page.get_pixmap(matrix=fitz.Matrix(page_dpi/72,page_dpi/72),alpha=False).save(pages/f'page-{index}.png')
-    document=fitz.open(p/'assembly-guide.pdf')
     slides=[]
-    images={}
-    thumb_rows=[]
-    for index,(page,record) in enumerate(zip(document,plan),1):
+    sheet=Image.new('RGB',(440*3,325*4),'#d8dcda')
+    document=fitz.open(pdf_path)
+    for index,(page,record) in enumerate(zip(document,plan,strict=True),1):
         image_path=pages/f'page-{index}.png'
-        images[str(index)]='data:image/png;base64,'+base64.b64encode(image_path.read_bytes()).decode()
-        links=[]
-        for link in page.get_links():
-            if link.get('uri'):
-                rect=link['from']
-                links.append({'url':link['uri'],'rect':[rect.x0/width,rect.y0/height,rect.width/width,rect.height/height]})
-        slides.append({'id':f'page-{index}','image':str(index),'number':index,'label':record.get('title',record['kind'].title()),
-            'kind':record['kind'],'steps':[1,2,3,4] if record['kind']=='instructions' else [],'links':links})
+        page.get_pixmap(dpi=page_dpi,alpha=False).save(image_path)
+        label=record.get('title',record['kind'].replace('_',' ').title())
+        if record['kind']=='cut_sheet':
+            label+=' '+str(record['number'])
+        slides.append(dict(id=f'page-{index:02d}',number=index,label=label,kind=record['kind'],
+                           steps=[1,2,3,4] if record['kind']=='instructions' else []))
         with Image.open(image_path) as im:
             im.thumbnail((420,297))
             tile=Image.new('RGB',(440,325),'white')
             tile.paste(im,((440-im.width)//2,5))
-            ImageDraw.Draw(tile).text((12,305),f'{index}. {slides[-1]["label"]}',fill='black')
-            thumb_rows.append(tile)
-    sheet=Image.new('RGB',(440*2,325*4),'#d8dcda')
-    for i,tile in enumerate(thumb_rows): sheet.paste(tile,((i%2)*440,(i//2)*325))
+            ImageDraw.Draw(tile).text((12,305),f'{index}. {label}',fill='black')
+            sheet.paste(tile,(((index-1)%3)*440,((index-1)//3)*325))
     sheet.save(p/'contact_sheet.png')
-    template=ROOT/'presentation/templates/assembly_page_viewer.html'
-    html=template.read_text(encoding='utf-8').replace('__TITLE__','OOBB rail - example track guide')
-    html=html.replace('__PROJECT_URL__','https://github.com/oomlout/oomlout_oobb_version_5').replace('>GitHub</a>','>OOBB base</a>')
-    html=html.replace('__DATA__',json.dumps({'slides':slides,'images':images,'step_count':4}))
-    (p/'assembly_instructions.html').write_text(html,encoding='utf-8')
+    publish_offline_guide(pdf=pdf_path,title='OOBB rail / 64 mm track',slides=slides,step_count=len(steps),
+                          project_url=working_track.PROJECT,dpi=page_dpi,attachments={
+                              'Save cut sheet':folder/'cutting.pdf','Save cut list':folder/'cut_list.csv'})
+    shutil.copyfile(pdf_path,p/'assembly-guide.pdf')
+    for name in ('assembly_instructions.html','parts.csv','assembly_manifest.json'):
+        shutil.copyfile(dest/name,p/name)
     # Independent extraction catches missing text and clipped text runs.
     errors=[]
     for index,page in enumerate(document,1):
         if 'AI-generated' not in page.get_text(): errors.append(f'Missing AI footer {index}')
         for x0,y0,x1,y1,*rest in page.get_text('words'):
             if min(x0,y0)<0 or x1>width+.2 or y1>height+.2: errors.append(f'Clipped text page {index}')
+    document.close()
     report={'status':'PASS' if not errors else 'FAIL','pages':len(plan),'printed_pieces':data['geometry']['printed_count'],'hardware_pieces':12,
         'steps':4,'page_order':[r['kind'] for r in plan],'errors':errors,'scope':'Digital document checks; physical build untested.'}
     (p/'qa/guide_validation.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

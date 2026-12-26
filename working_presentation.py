@@ -35,7 +35,8 @@ def font(size):
 
 def publish_images(**kwargs):
     root=Path(kwargs.get('root',ROOT))
-    turns=json.loads((root/'presentation/project.json').read_text()).get('turn_examples',{})
+    data=json.loads((root/'presentation/project.json').read_text(encoding='utf8'))
+    turns=data.get('turn_examples',{})
     directory=root/'presentation/images'
     thumbs=directory/'thumbnails'
     thumbs.mkdir(parents=True,exist_ok=True)
@@ -61,6 +62,8 @@ def publish_images(**kwargs):
             canvas.save(thumbs/f'{name}.png',optimize=True)
     for path in (root/'parts').glob('*/working.yaml'):
         folder=path.parent
+        if folder.name == data['kit_id']:
+            continue
         image=folder/('corner_presentation.png' if 'corner_version' in folder.name else 'rail_presentation.png')
         with Image.open(image) as source:
             source.thumbnail((480,480),Image.Resampling.LANCZOS)
@@ -132,8 +135,9 @@ def main(**kwargs):
         cache.write_text(key)
     audit_scenes()
     publish_images()
-    from working_guide import main as guide
-    guide()
+    if kwargs.get("write_guide", True):
+        from working_guide import main as guide
+        guide(**kwargs)
 
 
 if __name__=='__main__':

@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -41,9 +42,11 @@ bip_39_full_space: ability account tank plunge rescue shop ignore genre estate e
   amused daughter
 bip_39_full_underscore: ability_account_tank_plunge_rescue_shop_ignore_genre_estate_exit_amused_daughter
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_enabled: false
 groove_mouth: 12
@@ -201,11 +204,13 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
       end_keys: true
@@ -476,6 +481,7 @@ taxonomy_9_upper_length_3: FIL
 taxonomy_9_upper_length_4: FILA
 taxonomy_9_upper_length_5: FILAM
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -2348,12 +2354,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail end 4x1x0
   description_extra: 19.5_depth
   description_main: 4_width_1_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_enabled: false
   groove_mouth: 12
@@ -2410,7 +2418,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: false
     slice_profiles: true
     taxonomy_1: oopp
@@ -2515,11 +2523,13 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing
         end_keys: true

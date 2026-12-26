@@ -1,3 +1,4 @@
+assembly_required: false
 base_depth: 3
 base_units: 10
 bip_39_2_word_array:
@@ -49,11 +50,12 @@ corner_radius_candidates: &id001
 - 120
 corner_radius_inner: 90
 corner_radius_reference: inner_groove_centreline
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
 edge_radius: 1.5
 end_keys: true
-filter: corner_version_1
+filter: ''
 full_plate_pattern: 10x10_m6
 groove_depth: 6
 groove_mouth: 12
@@ -105,7 +107,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: corner_version_1
+  filter: ''
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
@@ -163,6 +165,7 @@ kwargs:
   rear_bearing_depth: 5
   rear_face_clearance: 1
   side_holes: true
+  slice_profiles: true
   socket_depth: 90
   socket_depth_inner: 75
   status: prototype
@@ -329,6 +332,7 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       base_depth: 3
       base_units: 10
       corner_angle: 90
@@ -342,6 +346,7 @@ oomlout_ai_roboclick_1:
       - 120
       corner_radius_inner: 90
       corner_radius_reference: inner_groove_centreline
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
       edge_radius: 1.5
@@ -542,6 +547,7 @@ rear_face_clearance: 1
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 socket_depth: 90
 socket_depth_inner: 75
 status: prototype
@@ -734,6 +740,7 @@ taxonomy_9_upper_length_3: '90_'
 taxonomy_9_upper_length_4: 90_M
 taxonomy_9_upper_length_5: 90_MM
 thing:
+  assembly_required: false
   base_depth: 3
   base_units: 10
   bip_39_2_word_array:
@@ -11896,6 +11903,7 @@ thing:
   - 120
   corner_radius_inner: 90
   corner_radius_reference: inner_groove_centreline
+  cut_stock: false
   depth: 19.5
   description: default corner version 1 10x10x0
   description_extra: 19.5_depth
@@ -11903,7 +11911,7 @@ thing:
   directory: parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
   edge_radius: 1.5
   end_keys: true
-  filter: corner_version_1
+  filter: ''
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
@@ -11955,7 +11963,7 @@ thing:
     depth: 19.5
     edge_radius: 1.5
     end_keys: true
-    filter: corner_version_1
+    filter: ''
     full_plate_pattern: 10x10_m6
     groove_depth: 6
     groove_mouth: 12
@@ -12012,8 +12020,9 @@ thing:
     radius_selection_status: r90_locked
     rear_bearing_depth: 5
     rear_face_clearance: 1
-    save_type: all
+    save_type: none
     side_holes: true
+    slice_profiles: true
     socket_depth: 90
     socket_depth_inner: 75
     status: prototype
@@ -12183,6 +12192,7 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         base_depth: 3
         base_units: 10
         corner_angle: 90
@@ -12196,6 +12206,7 @@ thing:
         - 120
         corner_radius_inner: 90
         corner_radius_reference: inner_groove_centreline
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
         edge_radius: 1.5
@@ -12398,6 +12409,7 @@ thing:
   short_name: ''
   side_holes: true
   size: default_corner_version_1
+  slice_profiles: true
   socket_depth: 90
   socket_depth_inner: 75
   status: prototype

@@ -285,5 +285,12 @@
     "corner": false,
     "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_turn_up/4_width/200_mm_diameter/90_degree/filament_reel/64_mm_track_spacing",
     "stl_sha256": "823efb6b8fa0dd9e271bc6d83375f65d22bae376ebdae8e0648b893a36e60348"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "label": "64 mm wheel rail kit with R90 bend",
+    "corner": false,
+    "navigation": "navigation_oobb/oopp/part/wheel/rail/threaded_rod/track_kit/filament_reel/64_mm_track_spacing/90_mm_inner_radius/5_approach/3_exit",
+    "stl_sha256": "598c39f4213edbdf97ae7582a666699f6cc1968d88b5501e926cf1a211f48901"
   }
 ]

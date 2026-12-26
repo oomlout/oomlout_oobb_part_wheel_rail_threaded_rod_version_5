@@ -23,8 +23,8 @@
     },
     {
       "path": "output/main/working_5.3mf",
-      "sha256": "5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63",
-      "sliced_plates": 5
+      "sha256": "f7f4be2fb881fc194d05cfd940eefd4f160a92085d66e9188e8a62a3ed5c04e6",
+      "sliced_plates": 6
     },
     {
       "path": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/working.3mf",
@@ -230,19 +230,30 @@
       "path": "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/working.3mf",
       "sha256": "7dde6fe59995123be0cf1a0aa14c26380d12942cb98603742e021005c88ebef3",
       "sliced_plates": 1
+    },
+    {
+      "path": "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf",
+      "sha256": "184e66d6cd72e28a09d4bc2d1f21e65ca732a79c04afafd6dddfd160d26a00c1",
+      "sliced_plates": 1
     }
   ],
   "browser": [
     {
       "layout": "desktop",
       "document": "readme",
-      "images": 6,
+      "images": 48,
       "overflow": false
     },
     {
       "layout": "desktop",
       "document": "part",
       "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "desktop",
+      "document": "kit",
+      "images": 5,
       "overflow": false
     },
     {
@@ -286,21 +297,28 @@
     {
       "layout": "desktop",
       "document": "offline viewer",
-      "pages": 8,
-      "parts_links": 3,
+      "pages": 12,
+      "parts_links": 24,
+      "step_links": 26,
       "navigation_and_zoom": "PASS",
       "console_errors": []
     },
     {
       "layout": "mobile",
       "document": "readme",
-      "images": 6,
+      "images": 48,
       "overflow": false
     },
     {
       "layout": "mobile",
       "document": "part",
       "images": 1,
+      "overflow": false
+    },
+    {
+      "layout": "mobile",
+      "document": "kit",
+      "images": 5,
       "overflow": false
     },
     {
@@ -336,8 +354,9 @@
     {
       "layout": "mobile",
       "document": "offline viewer",
-      "pages": 8,
-      "parts_links": 3,
+      "pages": 12,
+      "parts_links": 24,
+      "step_links": 26,
       "navigation_and_zoom": "PASS",
       "console_errors": []
     }

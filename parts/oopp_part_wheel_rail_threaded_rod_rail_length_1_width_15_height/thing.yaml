@@ -1,3 +1,4 @@
+assembly_required: false
 bip_39_2_word_array:
 - gallery
 - shed
@@ -37,9 +38,11 @@ bip_39_full_space: gallery shed approve resist exhaust raise ice stuff fall size
   ball
 bip_39_full_underscore: gallery_shed_approve_resist_exhaust_raise_ice_stuff_fall_size_pulse_ball
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -169,7 +172,9 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height
       end_keys: true
@@ -395,6 +400,7 @@ taxonomy_8_upper_length_4: 15_H
 taxonomy_8_upper_length_5: 15_HE
 taxonomy_9: ''
 thing:
+  assembly_required: false
   bip_39_2_word_array:
   - gallery
   - shed
@@ -1791,12 +1797,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail length 1x15x0
   description_extra: 19.5_depth
   description_main: 1_width_15_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -1847,7 +1855,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: true
     slice_profiles: true
     taxonomy_1: oopp
@@ -1930,7 +1938,9 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height
         end_keys: true

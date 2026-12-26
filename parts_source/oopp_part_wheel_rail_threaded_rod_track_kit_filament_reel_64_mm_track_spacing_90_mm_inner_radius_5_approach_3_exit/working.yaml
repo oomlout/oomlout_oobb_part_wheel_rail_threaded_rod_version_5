@@ -1,0 +1,127 @@
+assembly_required: true
+cut_stock: true
+display_name: 64 mm wheel rail kit with R90 bend
+guide:
+  end_allowance_mm: 6
+  steps:
+  - action: Lay out the eight straights and the tabbed corner. Prepare rods A1 and
+      A2 for the approach and B1 and B2 for the exit.
+    add:
+    - P1
+    - P2
+    - H1
+    - H2
+    id: prepare
+    image: step_1_prepare
+  - action: Slide four M6 nuts into the corner's outside-loading pockets, 15 mm behind
+      the join faces.
+    add:
+    - H3
+    id: nuts
+    image: step_2_nuts
+  - action: Seat the keys. Pass A1 and A2 through the five approach sections and B1
+      and B2 through the three exit sections. Engage the captive nuts.
+    add: []
+    id: join
+    image: step_3_join
+  - action: Fit the four retaining nuts at the free ends. Check the joints and try
+      the chosen reel or wheels by hand.
+    add:
+    - H3
+    id: retain
+    image: step_4_finished
+  subtitle: Five sections into the R90 bend and three out
+  title: 64 mm wheel rail
+hardware:
+  id: hardware_nut_m6
+  name: M6 hex nut
+  oomp_id: hardware_nut_m6
+  quantity: 8
+  ref: H3
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/
+  use: Four captive nuts in the corner and four retaining nuts at the free ends.
+oobb_details:
+  components:
+    corner: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
+    rail: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing
+  oobb_type: rail_kit
+  plate_gap_mm: 4
+  printed_pieces:
+  - component: rail
+    index: 1
+    name: Approach straight 1
+    plate: 1
+    role: approach_1
+  - component: rail
+    index: 2
+    name: Approach straight 2
+    plate: 1
+    role: approach_2
+  - component: rail
+    index: 3
+    name: Approach straight 3
+    plate: 1
+    role: approach_3
+  - component: rail
+    index: 4
+    name: Approach straight 4
+    plate: 1
+    role: approach_4
+  - component: rail
+    index: 5
+    name: Approach straight 5
+    plate: 1
+    role: approach_5
+  - component: rail
+    index: 6
+    name: Exit straight 1
+    plate: 1
+    role: exit_1
+  - component: rail
+    index: 7
+    name: Exit straight 2
+    plate: 1
+    role: exit_2
+  - component: rail
+    index: 8
+    name: Exit straight 3
+    plate: 1
+    role: exit_3
+  - component: corner
+    index: 9
+    name: R90 corner with tabs
+    plate: 1
+    role: corner
+  run_scad: false
+  run_solidcraft: false
+oobb_type: rail_kit
+stock:
+- hardware: hardware_threaded_rod_m6_1000_mm_length
+  label: A
+  length_mm: 400
+  material: M6 threaded steel rod
+  quantity: 2
+  run: approach
+  stock_mm: 1000
+- hardware: hardware_threaded_rod_m6_300_mm_length
+  label: B
+  length_mm: 250
+  material: M6 threaded steel rod
+  quantity: 2
+  run: exit
+  stock_mm: 300
+taxonomy_1: oopp
+taxonomy_10: 5_approach
+taxonomy_11: 3_exit
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: track_kit
+taxonomy_7: filament_reel
+taxonomy_8: 64_mm_track_spacing
+taxonomy_9: 90_mm_inner_radius

@@ -44,6 +44,7 @@
     "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree",
     "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing"
   ],
+  "kit_id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
   "turn_examples": {
     "reel_upturn_45": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing",
     "reel_upturn_90": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing"
@@ -54,7 +55,7 @@
       "id": "hardware_threaded_rod_m6_1000_mm_length",
       "name": "M6 \u00d7 1000 mm threaded rod stock",
       "quantity": 2,
-      "use": "Cut to 400 mm for the five-section straight approach.",
+      "use": "Cut A1 and A2 to 400 mm for the approach.",
       "ref": "H1",
       "oomp_id": "hardware_threaded_rod_m6_1000_mm_length",
       "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/"
@@ -63,7 +64,7 @@
       "id": "hardware_threaded_rod_m6_300_mm_length",
       "name": "M6 \u00d7 300 mm threaded rod stock",
       "quantity": 2,
-      "use": "Cut to 250 mm for the three-section exit and nut overrun.",
+      "use": "Cut B1 and B2 to 250 mm for the exit.",
       "ref": "H2",
       "oomp_id": "hardware_threaded_rod_m6_300_mm_length",
       "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/"
@@ -99,23 +100,36 @@
   "steps": [
     {
       "id": "prepare",
-      "action": "Print eight straight sections and one corner in their supplied orientations. Cut and deburr two rods to 400 mm and two to 250 mm.",
-      "image": "step_1_prepare"
+      "action": "Lay out the eight straights and the tabbed corner. Prepare rods A1 and A2 for the approach and B1 and B2 for the exit.",
+      "image": "step_1_prepare",
+      "add": [
+        "P1",
+        "P2",
+        "H1",
+        "H2"
+      ]
     },
     {
       "id": "nuts",
       "action": "Slide four M6 nuts into the corner's outside-loading pockets, 15 mm behind the join faces.",
-      "image": "step_2_nuts"
+      "image": "step_2_nuts",
+      "add": [
+        "H3"
+      ]
     },
     {
       "id": "join",
-      "action": "Seat the matching underside keys. Pass the rods through the straight bores and into the captive corner nuts.",
-      "image": "step_3_join"
+      "action": "Seat the keys. Pass A1 and A2 through the five approach sections and B1 and B2 through the three exit sections. Engage the captive nuts.",
+      "image": "step_3_join",
+      "add": []
     },
     {
       "id": "retain",
       "action": "Fit the four retaining nuts at the free ends. Check the joints and try the chosen reel or wheels by hand.",
-      "image": "step_4_finished"
+      "image": "step_4_finished",
+      "add": [
+        "H3"
+      ]
     }
   ],
   "geometry": {

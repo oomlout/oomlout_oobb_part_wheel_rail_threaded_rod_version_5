@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_width: 14
 bip_39_2_word_array:
@@ -39,11 +40,12 @@ bip_39_full_space: yard bring company cash notable strategy drop motion gain gai
   oblige unknown
 bip_39_full_underscore: yard_bring_company_cash_notable_strategy_drop_motion_gain_gain_oblige_unknown
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
 edge_radius: 1.5
 end_keys: true
-filter: rail_turn_up
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -70,7 +72,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -99,7 +101,7 @@ kwargs:
   overwrite: true
   print_orientation: flat_base_down
   side_holes: true
-  source_filter: rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_2: part
@@ -209,9 +211,11 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
       edge_radius: 1.5
@@ -336,6 +340,7 @@ project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 status: prototype
 taxonomy_1: oopp
 taxonomy_10: ''
@@ -479,6 +484,7 @@ taxonomy_9_upper_length_3: '90_'
 taxonomy_9_upper_length_4: 90_D
 taxonomy_9_upper_length_5: 90_DE
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_width: 14
   bip_39_2_word_array:
@@ -3353,15 +3359,15 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
-  description: C:\gh\oomlout oobb part wheel rail threaded rod version 5 rail turn
-    up 1x0x0
+  description: default rail turn up 1x0x0
   description_extra: 19.5_depth
   description_main: 1_width
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -3372,7 +3378,6 @@ thing:
   id_no_class: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
   id_no_size: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
   id_no_type: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
-  id_oobb: oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
   key_anchor: 2
   key_bottom: 0
   key_depth: 3.5
@@ -3388,7 +3393,7 @@ thing:
     depth: 19.5
     edge_radius: 1.5
     end_keys: true
-    filter: rail_turn_up
+    filter: ''
     groove_depth: 6
     groove_mouth: 12
     groove_radius: 3.5
@@ -3416,9 +3421,9 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: flat_base_down
-    save_type: all
+    save_type: none
     side_holes: true
-    source_filter: rail_turn_up
+    slice_profiles: true
     status: prototype
     taxonomy_1: oopp
     taxonomy_2: part
@@ -3463,11 +3468,10 @@ thing:
     90 Degree
   name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 1 Width 200 Mm Diameter
     90 Degree
-  name_short: C:\Gh\Oomlout Wheel Rail Threaded Rod
+  name_short: Default Rail Turn Up 1x19D5 Depth
   name_space: oopp part wheel rail threaded rod rail turn up 1 width 200 mm diameter
     90 degree
-  name_text: Oobb Part C:\Gh\Oomlout Oobb Part Wheel Rail Threaded Rod Version 5 Rail
-    Turn Up 1 Width 19D5 Depth
+  name_text: Oobb Part Default Rail Turn Up 1 Width 19D5 Depth
   name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 1 WIDTH 200 MM DIAMETER
     90 DEGREE
   native_export_status: scad_only_vertical_sweep
@@ -3533,9 +3537,11 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
         edge_radius: 1.5
@@ -3657,12 +3663,12 @@ thing:
   oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree
   part_number: ''
   print_orientation: flat_base_down
-  project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
   run_scad: true
   run_solidcraft: false
   short_name: ''
   side_holes: true
-  size: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5_rail_turn_up
+  size: default_rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_10: ''

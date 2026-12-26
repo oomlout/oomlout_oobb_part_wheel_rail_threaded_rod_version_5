@@ -1,0 +1,124 @@
+taxonomy_1: oopp
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: rail
+taxonomy_5: threaded_rod
+taxonomy_6: track_kit
+taxonomy_7: filament_reel
+taxonomy_8: 64_mm_track_spacing
+taxonomy_9: 90_mm_inner_radius
+taxonomy_10: 5_approach
+taxonomy_11: 3_exit
+catalogue_order: 42
+display_name: 64 mm wheel rail kit with R90 bend
+assembly_required: true
+cut_stock: true
+oobb_type: rail_kit
+oobb_details:
+  oobb_type: rail_kit
+  run_scad: false
+  run_solidcraft: false
+  components:
+    rail: oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing
+    corner: oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs
+  printed_pieces:
+  - index: 1
+    role: approach_1
+    name: Approach straight 1
+    component: rail
+    plate: 1
+  - index: 2
+    role: approach_2
+    name: Approach straight 2
+    component: rail
+    plate: 1
+  - index: 3
+    role: approach_3
+    name: Approach straight 3
+    component: rail
+    plate: 1
+  - index: 4
+    role: approach_4
+    name: Approach straight 4
+    component: rail
+    plate: 1
+  - index: 5
+    role: approach_5
+    name: Approach straight 5
+    component: rail
+    plate: 1
+  - index: 6
+    role: exit_1
+    name: Exit straight 1
+    component: rail
+    plate: 1
+  - index: 7
+    role: exit_2
+    name: Exit straight 2
+    component: rail
+    plate: 1
+  - index: 8
+    role: exit_3
+    name: Exit straight 3
+    component: rail
+    plate: 1
+  - index: 9
+    role: corner
+    name: R90 corner with tabs
+    component: corner
+    plate: 1
+  plate_gap_mm: 4
+stock:
+- label: A
+  run: approach
+  stock_mm: 1000
+  length_mm: 400
+  quantity: 2
+  material: M6 threaded steel rod
+  hardware: hardware_threaded_rod_m6_1000_mm_length
+- label: B
+  run: exit
+  stock_mm: 300
+  length_mm: 250
+  quantity: 2
+  material: M6 threaded steel rod
+  hardware: hardware_threaded_rod_m6_300_mm_length
+hardware:
+  id: hardware_nut_m6
+  name: M6 hex nut
+  quantity: 8
+  use: Four captive nuts in the corner and four retaining nuts at the free ends.
+  ref: H3
+  oomp_id: hardware_nut_m6
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/
+guide:
+  title: 64 mm wheel rail
+  subtitle: Five sections into the R90 bend and three out
+  steps:
+  - id: prepare
+    action: Lay out the eight straights and the tabbed corner. Prepare rods A1 and
+      A2 for the approach and B1 and B2 for the exit.
+    image: step_1_prepare
+    add:
+    - P1
+    - P2
+    - H1
+    - H2
+  - id: nuts
+    action: Slide four M6 nuts into the corner's outside-loading pockets, 15 mm behind
+      the join faces.
+    image: step_2_nuts
+    add:
+    - H3
+  - id: join
+    action: Seat the keys. Pass A1 and A2 through the five approach sections and B1
+      and B2 through the three exit sections. Engage the captive nuts.
+    image: step_3_join
+    add: []
+  - id: retain
+    action: Fit the four retaining nuts at the free ends. Check the joints and try
+      the chosen reel or wheels by hand.
+    image: step_4_finished
+    add:
+    - H3
+  end_allowance_mm: 6

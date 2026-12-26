@@ -3,6 +3,8 @@
 
 AI-generated CAD images and instructions. Errors possible.
 
+[64 mm track kit and assembly guide](../oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit) · [Build notes](README_AI.md)
+
 ## Summary
 
 [![CAD views of this printable part](../../presentation/images/thumbnails/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate.png)](corner_presentation.png)
@@ -33,6 +35,7 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](.)/ · [Taxonomy
 <summary>All original part metadata (YAML)</summary>
 
 ```yaml
+assembly_required: false
 base_depth: 3
 base_units: 10
 bip_39_2_word_array:
@@ -84,11 +87,12 @@ corner_radius_candidates: &id001
 - 120
 corner_radius_inner: 90
 corner_radius_reference: inner_groove_centreline
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate
 edge_radius: 1.5
 end_keys: true
-filter: corner_version_1
+filter: ''
 full_plate_pattern: 10x10_m6
 groove_depth: 6
 groove_mouth: 12
@@ -140,7 +144,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: corner_version_1
+  filter: ''
   full_plate_pattern: 10x10_m6
   groove_depth: 6
   groove_mouth: 12
@@ -198,6 +202,7 @@ kwargs:
   rear_bearing_depth: 5
   rear_face_clearance: 1
   side_holes: true
+  slice_profiles: true
   socket_depth: 90
   socket_depth_inner: 75
   status: prototype
@@ -364,6 +369,7 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       base_depth: 3
       base_units: 10
       corner_angle: 90
@@ -377,6 +383,7 @@ oomlout_ai_roboclick_1:
       - 120
       corner_radius_inner: 90
       corner_radius_reference: inner_groove_centreline
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate
       edge_radius: 1.5
@@ -577,6 +584,7 @@ rear_face_clearance: 1
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 socket_depth: 90
 socket_depth_inner: 75
 status: prototype
@@ -803,5 +811,5 @@ Slide four M6 nuts into the outside-loading corner pockets. Seat the adjacent st
 
 [Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
-Rebuild from the project root with `python action_make_all.py`. Declarations: `working_oomp_populate.py`; geometry: `working_scad.get_corner_version_1`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
+Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/working.yaml) to change the inputs for `working_scad.get_corner_version_1`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->

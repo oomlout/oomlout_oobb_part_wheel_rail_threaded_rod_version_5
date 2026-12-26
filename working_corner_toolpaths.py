@@ -25,44 +25,45 @@ def read_extrusions(path,**kwargs):
     layer=0.0
     feature=''
     ddict_segments=[]
-    for raw in Path(path).open(encoding='utf-8',errors='replace'):
-        if raw.startswith('; Z_HEIGHT:'):
-            layer=float(raw.split(':')[1])
-        if raw.startswith('; FEATURE:'):
-            feature=raw.split(':',1)[1].strip()
-        line=raw.split(';',1)[0].strip()
-        command=line.split(' ',1)[0]
-        if command in ('G90','G91'):
-            absolute_xyz=command=='G90'
-            continue
-        if command in ('M82','M83'):
-            relative_e=command=='M83'
-            continue
-        if command=='G92':
-            values={key:float(value) for key,value in re.findall(r'([XYZE])(-?(?:\d+(?:\.\d*)?|\.\d+))',line)}
-            x,y,z,e=(values.get(key,current) for key,current in zip('XYZE',(x,y,z,e)))
-            continue
-        if command not in ('G0','G1','G2','G3'): continue
-        values={key:float(value) for key,value in re.findall(r'([XYZEIFJ])(-?(?:\d+(?:\.\d*)?|\.\d+))',line)}
-        end=np.array([values.get(key,current) if absolute_xyz else current+values.get(key,0) for key,current in zip('XY',(x,y))])
-        start=np.array([x,y])
-        extrusion=values.get('E',0) if relative_e else values.get('E',e)-e
-        if z_min<=layer<=z_max and extrusion>0 and ('X' in values or 'Y' in values):
-            points=[start,end]
-            if command in ('G2','G3') and ('I' in values or 'J' in values):
-                centre=start+np.array([values.get('I',0),values.get('J',0)])
-                radius=float(np.linalg.norm(start-centre))
-                a=math.atan2(*(start-centre)[::-1])
-                b=math.atan2(*(end-centre)[::-1])
-                delta=(b-a)%(2*math.pi) if command=='G3' else -((a-b)%(2*math.pi))
-                count=max(1,math.ceil(abs(delta)*radius/arc_segment))
-                points=[centre+radius*np.array([math.cos(a+delta*i/count),math.sin(a+delta*i/count)]) for i in range(count+1)]
-            for p,q in zip(points,points[1:]):
-                if np.linalg.norm(q-p)>.005:
-                    ddict_segments.append({'start':p,'end':q,'z':layer,'feature':feature})
-        x,y=end
-        z=values.get('Z',z) if absolute_xyz else z+values.get('Z',0)
-        e=e+values.get('E',0) if relative_e else values.get('E',e)
+    with Path(path).open(encoding='utf-8',errors='replace') as stream:
+        for raw in stream:
+            if raw.startswith('; Z_HEIGHT:'):
+                layer=float(raw.split(':')[1])
+            if raw.startswith('; FEATURE:'):
+                feature=raw.split(':',1)[1].strip()
+            line=raw.split(';',1)[0].strip()
+            command=line.split(' ',1)[0]
+            if command in ('G90','G91'):
+                absolute_xyz=command=='G90'
+                continue
+            if command in ('M82','M83'):
+                relative_e=command=='M83'
+                continue
+            if command=='G92':
+                values={key:float(value) for key,value in re.findall(r'([XYZE])(-?(?:\d+(?:\.\d*)?|\.\d+))',line)}
+                x,y,z,e=(values.get(key,current) for key,current in zip('XYZE',(x,y,z,e)))
+                continue
+            if command not in ('G0','G1','G2','G3'): continue
+            values={key:float(value) for key,value in re.findall(r'([XYZEIFJ])(-?(?:\d+(?:\.\d*)?|\.\d+))',line)}
+            end=np.array([values.get(key,current) if absolute_xyz else current+values.get(key,0) for key,current in zip('XY',(x,y))])
+            start=np.array([x,y])
+            extrusion=values.get('E',0) if relative_e else values.get('E',e)-e
+            if z_min<=layer<=z_max and extrusion>0 and ('X' in values or 'Y' in values):
+                points=[start,end]
+                if command in ('G2','G3') and ('I' in values or 'J' in values):
+                    centre=start+np.array([values.get('I',0),values.get('J',0)])
+                    radius=float(np.linalg.norm(start-centre))
+                    a=math.atan2(*(start-centre)[::-1])
+                    b=math.atan2(*(end-centre)[::-1])
+                    delta=(b-a)%(2*math.pi) if command=='G3' else -((a-b)%(2*math.pi))
+                    count=max(1,math.ceil(abs(delta)*radius/arc_segment))
+                    points=[centre+radius*np.array([math.cos(a+delta*i/count),math.sin(a+delta*i/count)]) for i in range(count+1)]
+                for p,q in zip(points,points[1:]):
+                    if np.linalg.norm(q-p)>.005:
+                        ddict_segments.append({'start':p,'end':q,'z':layer,'feature':feature})
+            x,y=end
+            z=values.get('Z',z) if absolute_xyz else z+values.get('Z',0)
+            e=e+values.get('E',0) if relative_e else values.get('E',e)
     return ddict_segments
 
 
@@ -136,14 +137,15 @@ def smooth_reference(details,**kwargs):
 
 def nozzle_offset(gcode):
     """Bambu writes nozzle coordinates, offset from the model's bed coordinates."""
-    for line in Path(gcode).open(encoding='utf-8',errors='replace'):
-        if not line.startswith('; extruder_offset = '): continue
-        tools=line.split('=',1)[1].strip().split(',')
-        if len(tools)!=1:
-            raise ValueError('Corner toolpath inspection requires a single-nozzle profile')
-        value=np.array([float(n) for n in tools[0].split('x')])
-        if value.shape!=(2,): raise ValueError('Invalid extruder_offset in G-code')
-        return value
+    with Path(gcode).open(encoding='utf-8',errors='replace') as stream:
+        for line in stream:
+            if not line.startswith('; extruder_offset = '): continue
+            tools=line.split('=',1)[1].strip().split(',')
+            if len(tools)!=1:
+                raise ValueError('Corner toolpath inspection requires a single-nozzle profile')
+            value=np.array([float(n) for n in tools[0].split('x')])
+            if value.shape!=(2,): raise ValueError('Invalid extruder_offset in G-code')
+            return value
     raise ValueError('G-code is missing the printer extruder_offset')
 
 

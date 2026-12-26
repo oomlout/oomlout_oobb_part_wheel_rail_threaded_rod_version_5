@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -42,9 +43,11 @@ bip_39_full_space: theme rich festival behave myth arrest cave face rain cat rac
 bip_39_full_underscore: theme_rich_festival_behave_myth_arrest_cave_face_rain_cat_raccoon_yard
 corner_radius: 7
 cross_hole_centre_height: 7.5
+cut_stock: false
 depth: 34.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -206,12 +209,14 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
       cross_hole_centre_height: 7.5
+      cut_stock: false
       depth: 34.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
       end_keys: true
@@ -473,6 +478,7 @@ taxonomy_9_upper_length_3: 34D
 taxonomy_9_upper_length_4: 34D5
 taxonomy_9_upper_length_5: 34D5_
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -2694,12 +2700,14 @@ thing:
   components_string: []
   corner_radius: 7
   cross_hole_centre_height: 7.5
+  cut_stock: false
   depth: 34.5
   description: default rail length 4x3x0
   description_extra: 34.5_depth
   description_main: 4_width_3_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -2759,7 +2767,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_hole_layout: all
     side_holes: true
     slice_profiles: true
@@ -2865,12 +2873,14 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
         cross_hole_centre_height: 7.5
+        cut_stock: false
         depth: 34.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth
         end_keys: true

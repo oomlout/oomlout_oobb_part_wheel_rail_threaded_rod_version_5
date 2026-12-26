@@ -25,5 +25,8 @@ def main(**kwargs):
     working.run(**kwargs)
 
 if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--filter", default="")
+    parser.add_argument("--slice", action="store_true", dest="slice_profiles")
+    main(**vars(parser.parse_args()))

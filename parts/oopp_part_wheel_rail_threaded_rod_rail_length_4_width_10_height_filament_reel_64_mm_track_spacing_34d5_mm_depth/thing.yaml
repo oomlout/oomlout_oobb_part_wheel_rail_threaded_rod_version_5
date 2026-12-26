@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -42,9 +43,11 @@ bip_39_full_space: install vivid dolphin tired glance affair ugly item possible 
 bip_39_full_underscore: install_vivid_dolphin_tired_glance_affair_ugly_item_possible_hamster_dumb_list
 corner_radius: 7
 cross_hole_centre_height: 7.5
+cut_stock: false
 depth: 34.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -211,12 +214,14 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
       cross_hole_centre_height: 7.5
+      cut_stock: false
       depth: 34.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
       end_keys: true
@@ -508,6 +513,7 @@ taxonomy_9_upper_length_3: FIL
 taxonomy_9_upper_length_4: FILA
 taxonomy_9_upper_length_5: FILAM
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -3177,12 +3183,14 @@ thing:
   components_string: []
   corner_radius: 7
   cross_hole_centre_height: 7.5
+  cut_stock: false
   depth: 34.5
   description: default rail length 4x10x0
   description_extra: 34.5_depth
   description_main: 4_width_10_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -3242,7 +3250,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_hole_layout: all
     side_holes: true
     slice_profiles: true
@@ -3353,12 +3361,14 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
         cross_hole_centre_height: 7.5
+        cut_stock: false
         depth: 34.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth
         end_keys: true

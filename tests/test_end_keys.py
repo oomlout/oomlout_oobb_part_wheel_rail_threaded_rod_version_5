@@ -16,7 +16,11 @@ class EndKeyTests(unittest.TestCase):
         with TemporaryDirectory() as folder,chdir(folder):
             working_oomp_populate.main()
             paths=list(Path("parts_source").glob("*/working.yaml"))
-            self.assertEqual(len(paths),41)
+            self.assertEqual(len(paths),42)
+            kits = [path for path in paths if '_track_kit_' in path.parent.name]
+            self.assertEqual(len(kits), 1)
+            self.assertEqual(len(yaml.safe_load(kits[0].read_bytes())["oobb_details"]["printed_pieces"]), 9)
+            paths.remove(kits[0])
             for path in paths:
                 d=yaml.safe_load(path.read_text())["oobb_details"]
                 self.assertTrue(d["end_keys"])

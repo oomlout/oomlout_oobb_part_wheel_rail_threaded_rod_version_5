@@ -277,10 +277,11 @@ def make_scad_generic(part):
             start = 0.5
         
 
-        if oobb_name in ("rail_length", "corner_version_1", "rail_turn_up"):
+        if oobb_name in ("rail_length", "rail_end", "corner_version_1", "rail_turn_up"):
             # These are solids: STL is meaningful; 2D DXF/SVG exports are not.
             filename = f"{folder}/{mode}.scad"
-            oobb.opsc_make_object(filename, thing["components"], mode=mode, save_type="none", overwrite=overwrite, resolution=kwargs.get("resolution", 256 if oobb_name == "corner_version_1" else 128))
+            resolution = {"corner_version_1": 256, "rail_end": 50}.get(oobb_name, 128)
+            oobb.opsc_make_object(filename, thing["components"], mode=mode, save_type="none", overwrite=overwrite, resolution=kwargs.get("resolution", resolution))
             if save_type == "all":
                 import subprocess
                 subprocess.run(["openscad", "-o", f"{folder}/{mode}.stl", filename], check=True)

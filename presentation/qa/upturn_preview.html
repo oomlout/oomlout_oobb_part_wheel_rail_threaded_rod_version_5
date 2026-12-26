@@ -5,6 +5,7 @@
     details{margin:20px 0}summary{cursor:pointer}</style></head><body><main><!-- oobb-presentation:start -->
 <h1>Upturn 90° · Ø200 mm · 64 mm pair</h1>
 <p>AI-generated CAD images and instructions. Errors possible.</p>
+<p><a href="../oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit">64 mm track kit and assembly guide</a> · <a href="README_AI.md">Build notes</a></p>
 <h2>Summary</h2>
 <p><a href="rail_presentation.png"><img alt="CAD views of this printable part" src="../../presentation/images/thumbnails/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing.png" /></a></p>
 <p>Modular rail for M6 threaded-rod joins. <a href=".">Canonical part folder</a>/ · <a href="../../navigation_oobb/oopp/part/wheel/rail/threaded_rod/rail_turn_up/4_width/200_mm_diameter/90_degree/filament_reel/64_mm_track_spacing">Taxonomy navigation</a>/ · <a href="../../README.md">Project</a></p>
@@ -76,7 +77,8 @@
 <summary>All original part metadata (YAML)</summary>
 
 
-<pre><code class="language-yaml">beam_depth: 3
+<pre><code class="language-yaml">assembly_required: false
+beam_depth: 3
 beam_width: 14
 bip_39_2_word_array:
 - purity
@@ -117,11 +119,12 @@ bip_39_full_space: purity thank clump riot brief basic envelope bronze soon proc
   confirm tobacco
 bip_39_full_underscore: purity_thank_clump_riot_brief_basic_envelope_bronze_soon_process_confirm_tobacco
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing
 edge_radius: 1.5
 end_keys: true
-filter: rail_turn_up
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -148,7 +151,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -177,7 +180,7 @@ kwargs:
   overwrite: true
   print_orientation: flat_base_down
   side_holes: true
-  source_filter: rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_10: filament_reel
@@ -298,9 +301,11 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing
       edge_radius: 1.5
@@ -433,6 +438,7 @@ project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 status: prototype
 taxonomy_1: oopp
 taxonomy_10: filament_reel
@@ -649,5 +655,5 @@ width: 4
 <h2>Assembly</h2>
 <p>Seat the incoming tongue in the lower notch. Slide an M6 nut into the outside pocket and thread the approach rod into it. Alternatively, fit a nut through the side window against the flat face 60 mm from the join. Allow for the nut and a little protrusion, keeping insertion below 70 mm. To continue the track, fit another section to the raised tongue with a separate rod. The reel rests against the curve and can roll back. Trial-fit before relying on it as a stop.</p>
 <p><a href="../../presentation/assembly-guide.pdf">Illustrated example guide</a> · <a href="../../presentation/assembly_instructions.html">Offline page viewer</a>. Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.</p>
-<p>Rebuild from the project root with <code>python action_make_all.py</code>. Declarations: <code>working_oomp_populate.py</code>; geometry: <code>working_scad.get_rail_turn_up</code>. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.</p>
+<p>Rebuild from the project root with <code>python action_make_all.py</code>. Edit the <a href="../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/working.yaml">part declaration</a> to change the inputs for <code>working_scad.get_rail_turn_up</code>. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.</p>
 <!-- oobb-presentation:end --></main></body></html>

@@ -1,0 +1,274 @@
+[
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -7.0,
+        -7.0,
+        0.0
+      ],
+      [
+        172.0,
+        172.0,
+        19.5
+      ]
+    ],
+    "geometry_probes_passed": 894,
+    "nut_roof_mm": 0.9530334201637896,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 100,
+    "combined_mounting_plates": 8,
+    "m3_holes": 13,
+    "volume_mm3": 169941.0480955443,
+    "orientation": "true",
+    "groove_relief_enabled": false,
+    "groove_relief_min_web_mm": 3
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -7.0,
+        -172.0,
+        0.0
+      ],
+      [
+        172.0,
+        7.0,
+        19.75
+      ]
+    ],
+    "geometry_probes_passed": 943,
+    "nut_roof_mm": 1.0781092556678846,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 100,
+    "combined_mounting_plates": 8,
+    "m3_holes": 13,
+    "volume_mm3": 168066.78902442646,
+    "orientation": "3dpr",
+    "groove_relief_enabled": true,
+    "groove_relief_min_web_mm": 2.6
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -3.5,
+        0.0,
+        0.0
+      ],
+      [
+        172.0,
+        172.0,
+        19.5
+      ]
+    ],
+    "geometry_probes_passed": 886,
+    "nut_roof_mm": 0.9530334201637896,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 0,
+    "combined_mounting_plates": 8,
+    "m3_holes": 13,
+    "volume_mm3": 141458.26636098776,
+    "orientation": "true",
+    "groove_relief_enabled": false,
+    "groove_relief_min_web_mm": 3
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -3.5,
+        -172.0,
+        0.0
+      ],
+      [
+        172.0,
+        0.0,
+        19.75
+      ]
+    ],
+    "geometry_probes_passed": 935,
+    "nut_roof_mm": 1.0781092556678846,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 0,
+    "combined_mounting_plates": 8,
+    "m3_holes": 13,
+    "volume_mm3": 140568.91666533405,
+    "orientation": "3dpr",
+    "groove_relief_enabled": true,
+    "groove_relief_min_web_mm": 2.6
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -7.0,
+        -7.0,
+        0.0
+      ],
+      [
+        172.0,
+        172.0,
+        19.5
+      ]
+    ],
+    "geometry_probes_passed": 889,
+    "nut_roof_mm": 0.9530334201637896,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 100,
+    "combined_mounting_plates": 10,
+    "m3_holes": 12,
+    "volume_mm3": 166309.3969502839,
+    "orientation": "true",
+    "groove_relief_enabled": false,
+    "groove_relief_min_web_mm": 3
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -7.0,
+        -172.0,
+        0.0
+      ],
+      [
+        172.0,
+        7.0,
+        19.75
+      ]
+    ],
+    "geometry_probes_passed": 943,
+    "nut_roof_mm": 1.0781092556678846,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 100,
+    "combined_mounting_plates": 10,
+    "m3_holes": 12,
+    "volume_mm3": 164525.11012746912,
+    "orientation": "3dpr",
+    "groove_relief_enabled": true,
+    "groove_relief_min_web_mm": 2.6
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -3.5,
+        0.0,
+        0.0
+      ],
+      [
+        172.0,
+        172.0,
+        19.5
+      ]
+    ],
+    "geometry_probes_passed": 881,
+    "nut_roof_mm": 0.9530334201637896,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 0,
+    "combined_mounting_plates": 10,
+    "m3_holes": 12,
+    "volume_mm3": 139607.62778067644,
+    "orientation": "true",
+    "groove_relief_enabled": false,
+    "groove_relief_min_web_mm": 3
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "bounds_mm": [
+      [
+        -3.5,
+        -172.0,
+        0.0
+      ],
+      [
+        172.0,
+        0.0,
+        19.75
+      ]
+    ],
+    "geometry_probes_passed": 935,
+    "nut_roof_mm": 1.0781092556678846,
+    "nut_front_mm": 15,
+    "join_boss_length_mm": 75,
+    "rear_bearing_face_mm": 80,
+    "rear_bearing_face_inner_mm": 65,
+    "edge_radius_mm": 1.5,
+    "plate_corner_radius_mm": 7,
+    "rod_passage_mm": 90,
+    "mounting_holes": 23,
+    "plate_grid_positions": 0,
+    "combined_mounting_plates": 10,
+    "m3_holes": 12,
+    "volume_mm3": 138765.9873012743,
+    "orientation": "3dpr",
+    "groove_relief_enabled": true,
+    "groove_relief_min_web_mm": 2.6
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree",
+    "file": "true.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        134.07010254368126,
+        68.29711074753942
+      ]
+    ],
+    "volume_mm3": 47335.51957241854,
+    "probes": 650,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "a5c2398f066121e739e7e53aa0e8efce02706358a0695e2889abe2c5fe0f588c"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree",
+    "file": "3dpr.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        134.2468792389779,
+        68.54711074771896
+      ]
+    ],
+    "volume_mm3": 46885.09958029673,
+    "probes": 650,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "7013571e0e9e71e244afa5ff7b7e0c1c8f5aa304300080badd730be8b3b3c486"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree",
+    "file": "true.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        143.67735045483278,
+        147.17735045483278
+      ]
+    ],
+    "volume_mm3": 76113.46666006453,
+    "probes": 701,
+    "tread_section_radii_mm": [
+      99.9989466641272,
+      99.9989466641272
+    ],
+    "sha256": "8a6de6acfbe5ec110e65355024a59d305ae95ea3c552cbee8d647fa13b6f3672"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree",
+    "file": "3dpr.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.0,
+        143.92735045483278,
+        147.42735045483278
+      ]
+    ],
+    "volume_mm3": 75132.25241912977,
+    "probes": 701,
+    "tread_section_radii_mm": [
+      99.9989466641272,
+      99.9989466641272
+    ],
+    "sha256": "b2aa57288e5e7f1a88532965e834a05cf792384ac32cddfa038e6c4c36aecc2f"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing",
+    "file": "true.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -39.0,
+        0.0,
+        0.0
+      ],
+      [
+        39.0,
+        134.07010254368126,
+        68.29711074753942
+      ]
+    ],
+    "volume_mm3": 98107.82543155043,
+    "probes": 1312,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722,
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "42e1c75b576f703f97dfd6e682ea5180a7d64c9a076aa054220f769c96353b09"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing",
+    "file": "3dpr.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -39.0,
+        0.0,
+        0.0
+      ],
+      [
+        39.0,
+        134.2468792389779,
+        68.54711074771896
+      ]
+    ],
+    "volume_mm3": 97081.35649937287,
+    "probes": 1312,
+    "tread_section_radii_mm": [
+      99.99894666412722,
+      99.99894666412722,
+      99.99894666412722,
+      99.99894666412722
+    ],
+    "sha256": "eb2fc073bee0c05ecfd27fe0276318491db5e4bfe1198e2971005032f2dcc85c"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing",
+    "file": "true.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -39.0,
+        0.0,
+        0.0
+      ],
+      [
+        39.0,
+        143.67735045483278,
+        147.17735045483278
+      ]
+    ],
+    "volume_mm3": 155663.71960685655,
+    "probes": 1414,
+    "tread_section_radii_mm": [
+      99.9989466641272,
+      99.9989466641272,
+      99.9989466641272,
+      99.9989466641272
+    ],
+    "sha256": "633ca2c19c1e5b6960a6805ddd496dc9df57e5181f7596459e838aeb0bf40fcb"
+  },
+  {
+    "id": "oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing",
+    "file": "3dpr.stl",
+    "solid": true,
+    "bounds": [
+      [
+        -39.0,
+        0.0,
+        0.0
+      ],
+      [
+        39.0,
+        143.92735045483278,
+        147.42735045483278
+      ]
+    ],
+    "volume_mm3": 153575.66217705663,
+    "probes": 1414,
+    "tread_section_radii_mm": [
+      99.9989466641272,
+      99.9989466641272,
+      99.9989466641272,
+      99.9989466641272
+    ],
+    "sha256": "823efb6b8fa0dd9e271bc6d83375f65d22bae376ebdae8e0648b893a36e60348"
+  }
+]

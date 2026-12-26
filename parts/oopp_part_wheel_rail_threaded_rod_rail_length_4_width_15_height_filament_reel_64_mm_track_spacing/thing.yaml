@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -41,9 +42,11 @@ bip_39_full_space: ticket nature pass code company shrug wing odor edit dune pro
   thank
 bip_39_full_underscore: ticket_nature_pass_code_company_shrug_wing_odor_edit_dune_promote_thank
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -198,11 +201,13 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing
       end_keys: true
@@ -471,6 +476,7 @@ taxonomy_9_upper_length_3: FIL
 taxonomy_9_upper_length_4: FILA
 taxonomy_9_upper_length_5: FILAM
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -3331,12 +3337,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail length 4x15x0
   description_extra: 19.5_depth
   description_main: 4_width_15_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -3391,7 +3399,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: true
     slice_profiles: true
     taxonomy_1: oopp
@@ -3495,11 +3503,13 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing
         end_keys: true

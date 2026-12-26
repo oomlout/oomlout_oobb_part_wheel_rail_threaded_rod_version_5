@@ -1,3 +1,4 @@
+assembly_required: false
 base_depth: 3
 base_units: 10
 corner_angle: 90
@@ -11,6 +12,7 @@ corner_radius_candidates: &id001
 - 120
 corner_radius_inner: 90
 corner_radius_reference: inner_groove_centreline
+cut_stock: false
 depth: 19.5
 edge_radius: 1.5
 end_keys: true

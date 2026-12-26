@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 64 mm straight-and-bend example
 
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Complete kit](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/) · [Print all nine pieces](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf) · [Assembly PDF](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.pdf) · [Offline guide](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Cutting PDF](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cutting.pdf) · [Cut list CSV](../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cut_list.csv)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -21,9 +23,9 @@ The reel is on the straight approach. Cornering, physical fit and load capacity 
 
 ## Assembly
 
-[Offline page viewer](assembly_instructions.html) · [Printable eight-page PDF](assembly-guide.pdf) · [Page overview](contact_sheet.png).
+[Offline page viewer](assembly_instructions.html) · [Printable 12-page PDF](assembly-guide.pdf) · [Page overview](contact_sheet.png).
 
-1. Print eight straight sections and one corner in their supplied orientations. Cut and deburr two rods to 400 mm and two to 250 mm.
+1. Lay out the eight straights and the tabbed corner. Prepare rods A1 and A2 for the approach and B1 and B2 for the exit.
 
    [![Step 1](images/thumbnails/step_1_prepare.png)](images/step_1_prepare.png)
 
@@ -31,7 +33,7 @@ The reel is on the straight approach. Cornering, physical fit and load capacity 
 
    [![Step 2](images/thumbnails/step_2_nuts.png)](images/step_2_nuts.png)
 
-3. Seat the matching underside keys. Pass the rods through the straight bores and into the captive corner nuts.
+3. Seat the keys. Pass A1 and A2 through the five approach sections and B1 and B2 through the three exit sections. Engage the captive nuts.
 
    [![Step 3](images/thumbnails/step_3_join.png)](images/step_3_join.png)
 

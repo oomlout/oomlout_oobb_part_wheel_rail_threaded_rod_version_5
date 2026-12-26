@@ -15,9 +15,9 @@ SCENES=ROOT/'presentation/scenes'
 RAW.mkdir(parents=True,exist_ok=True)
 SCENES.mkdir(parents=True,exist_ok=True)
 PREFIX='oopp_part_wheel_rail_threaded_rod_'
-STRAIGHT64=PREFIX+'rail_length_4_width_5_height_filament_reel_64_mm_track_spacing'
+STRAIGHT64=DATA['printed_parts'][0]['oomp_id']
 STRAIGHT60=PREFIX+'rail_length_4_width_5_height'
-CORNER=PREFIX+'corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs'
+CORNER=DATA['printed_parts'][1]['oomp_id']
 OBJECTS=[]
 
 

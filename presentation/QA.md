@@ -1,6 +1,6 @@
 # Digital validation and review
 
-The catalogue contains 41 printable designs. The illustrated 64 mm example uses eight paired straight pieces and one tabbed R90 corner, with four M6 rods and eight nuts. Four nuts are captive in the corner; four retain the free ends.
+The catalogue contains 42 printable designs. The illustrated 64 mm example uses eight paired straight pieces and one tabbed R90 corner, with four M6 rods and eight nuts. Four nuts are captive in the corner; four retain the free ends.
 
 - [Scene inventory and contact positions](qa/scene_validation.json)
 - [Guide page order, text bounds and BOM totals](qa/guide_validation.json)
@@ -9,10 +9,10 @@ The catalogue contains 41 printable designs. The illustrated 64 mm example uses 
 - [Public OOMP hardware identities](qa/hardware_sources.json)
 - [Desktop/mobile review and delivered-file hashes](qa/delivery_review.json)
 - [Printer profiles, production source hashes and per-file slicing results](../output/main/plates.yaml)
-- [Nominal and printable straight mesh probes](../build/rail_validation.json)
-- [Mixed-height key mating checks in both directions](../build/key_alignment_validation.json)
-- [Nominal and printable corner mesh probes](../build/corner_validation.json)
-- [Upturn reel contact, key, nut and grid checks](../build/turn_validation.json)
+- [Nominal and printable straight mesh probes](qa/rail_validation.json)
+- [Mixed-height key mating checks in both directions](qa/key_alignment_validation.json)
+- [Nominal and printable corner mesh probes](qa/corner_validation.json)
+- [Upturn reel contact, key, nut and grid checks](qa/turn_validation.json)
 
 Run `python -m unittest discover -s tests`, then `python action_make_all.py`. After changing geometry or print profiles, repeat `python working_3mf.py --slice`. Run `python working_review.py` for file/hash checks and desktop/mobile browser review captures.
 
@@ -22,6 +22,6 @@ The images use production rail meshes restored from their print poses, soft OOBB
 
 Corner print files use permanent cross-path, two-step roof relief. Mesh probes verify the slots, transverse ribs, retained web and protected joins. The make-all toolpath stage reads G1/G2/G3 extrusion paths and checks early radial extrusion coverage for all four corners, then compares one against a smooth model built from the same recipe and printer profile. See [actual paths](qa/corner_bridge_comparison.png) and [toolpath report](qa/corner_bridge_toolpaths.json). These checks do not establish physical surface quality; validate that with a trial print. Nominal models retain the smooth groove.
 
-No hosted viewer or MakerWorld listing has been published. The offline viewer contains the same eight pages as the PDF. The README links thumbnails to full-size renders; editable Blender scenes are in `scenes/`.
+The hosted and offline viewers contain the same 12 pages as the PDF. The MakerWorld listing remains a draft. The README links thumbnails to full-size renders; editable Blender scenes are in `scenes/`.
 
 AI-generated CAD images and instructions. Errors possible.

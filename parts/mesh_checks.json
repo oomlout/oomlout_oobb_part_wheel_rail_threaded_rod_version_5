@@ -1,0 +1,740 @@
+{
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl": {
+    "extent_mm": [
+      179.0,
+      179.0,
+      19.75
+    ],
+    "mesh": "5b458f2441be95145f0f02c1dd57dfc6ed4ae27a4514c8a85de0f563b38ac66a",
+    "source": "a406ba6e05fdd4611d9471ca0832325c868feb7399f1f0fc76e9103f9dfec92d"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/true.stl": {
+    "extent_mm": [
+      179.0,
+      179.0,
+      19.5
+    ],
+    "mesh": "a907c18a56a9d5514fade3716d27b600d2834f10c2cd10884dd373aa70533cea",
+    "source": "d05ccc1fdb3556ba5108e86e1ffd43a2757f63b2974211e0b08df9c8ee70d183"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl": {
+    "extent_mm": [
+      175.5,
+      172.0,
+      19.75
+    ],
+    "mesh": "4401dd7a6a582ac53dd82456366ef443d60de3b166b24790a769bbe630a2d14c",
+    "source": "e02ac4f60dddc9a95b0da8200e6b3accc023317ee930cb4ec8041c3f5cd52584"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/true.stl": {
+    "extent_mm": [
+      175.5,
+      172.0,
+      19.5
+    ],
+    "mesh": "65d91a743610d27013ab09d280cc64555b6049530374da6898061184ccb6bb9a",
+    "source": "19612a42b09188a23c1e03fe7b6c92257684cf4980f5612e2a3d1729e61cbe50"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/3dpr.stl": {
+    "extent_mm": [
+      179.0,
+      179.0,
+      19.75
+    ],
+    "mesh": "719f031f0cc6fb930bbae2f7d1f92a07fc631881a6fb0ff611f2838c998d2fa7",
+    "source": "d9bd5d9a5eaa7dfa203a0e684317675658e4b006f9d36c935da5dd76a06983c8"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/true.stl": {
+    "extent_mm": [
+      179.0,
+      179.0,
+      19.5
+    ],
+    "mesh": "f4630d39573e6cc6403c02574aabd43997647740069331a51b1cb8bfe4c03e91",
+    "source": "05150b42d722aed80c5ee2482dc28c31122ac79776c4fd8eff8dcd510a2198c4"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl": {
+    "extent_mm": [
+      175.5,
+      172.0,
+      19.75
+    ],
+    "mesh": "809c7b3e4a13cdef239a856e028e984f085853517bc18970541d4d89711c13bd",
+    "source": "9150de006dd3226444b1765b3e62dcb826baa9ae01f189305a6631a1dcf12234"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_oobb_60_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/true.stl": {
+    "extent_mm": [
+      175.5,
+      172.0,
+      19.5
+    ],
+    "mesh": "6d70732ee13225a356e5ac6d2b74d8dc5c7781c091da89d352179c8fd756f4d7",
+    "source": "a809f28588cd97e91c1a9c59c057f17658ae411b993ea0d14bce4333f8249c43"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "cc930e181c8b435974d35c23f9a48608f572c3015fcad8e73f30e54a5a4bb21c",
+    "source": "9c9ba936646bbd1b2b03707d9295ebb44d959bdb8c1ba47850cc66c3f0c9feee"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "2680f3244e085a09dffbac773657f559dd2bd8e3587a559cd13fbf5ed274fe53",
+    "source": "cf0224490c27399884c54892d0ffa2da725a140f0a764955aefea898b60843d4"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "fecc088ce0dfaaf590baae0a15504c1010254d4220f7adf691d9aaff7952e709",
+    "source": "255d0aec2a8f10ff2be2b85f2df6706ffaa8a4cc9fc201a25267b27ccbb3cc79"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "cf7aec5f03a5c2ea44062dbd5fbb2e663d4cd87e3de4401d53be12ec2c45cf06",
+    "source": "762c4c4d66a783dd69db4b6df05336e01c10673f31ae36fbc5d9fd9229d9a2d6"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "3751c2960bab1a32f60bb7b313682611b264f89fa066be496a9f0ee9f77d0b43",
+    "source": "45498201587777ba2ec2a2f644a88ffa9c71086923fd6a4ebea356f3318f97c3"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "ab9c90cd8cdca4fb6df925e6bb1a1e8e2d525b0d7ab127a73ad0d02b1e1c4203",
+    "source": "0403a481537e33b19ad5c89a740970285fd9febc7dd04ad28b589876676f4a57"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      152.5
+    ],
+    "mesh": "1d4dacf1215b17f6e99b8730a134edf262a9fbd385ff5f9227c147c841b3fa8b",
+    "source": "d50ee4541d0f87dadb42626696cbf2c33dda9665b0d8532166fb5ddfea743931"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      152.5,
+      19.5
+    ],
+    "mesh": "e1497d93bc1f19b03658c1d34920b00fe9162dbcc568c011555c489e16c79a2c",
+    "source": "e56a5490fd9cc41d056cf4a5e4f9dd20b695044d30983253400dcdb14b8b4203"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      34.75,
+      152.5
+    ],
+    "mesh": "e2d44a762575d473fa0948e7debfa9b26d0c3a4df8161c51af52caba859498e2",
+    "source": "ee49c304d5c68b0c47aad47b10bc4814634a7eee77de4d8783d41b5b8274688e"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      14.0,
+      152.5,
+      34.5
+    ],
+    "mesh": "7421f72e979aeb799bbd17e65e02c061447ca958e45d738590e26dec00533bfe",
+    "source": "56415ff10dbc26e142869ffb25ecb06a54ad96d16fbb4b57163d07e2c50103a4"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      227.5
+    ],
+    "mesh": "14cc953387cf3fbf97f8abf3773c45e56efc862af6384bd4f5798b23353b92a3",
+    "source": "66455414f9aa9ceed205e8447ec9ee6bc4b8266a65995972c86d3b472d0d3fea"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      227.5,
+      19.5
+    ],
+    "mesh": "2f7a44b20f3d436eae63a6056684deddc6369adff76410d944ef4659cc5b6d93",
+    "source": "db1646ee058a152247817837088b79da8853a87a1632306a8fdc72fd811cb5ba"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      34.75,
+      227.5
+    ],
+    "mesh": "1a99bdba43c2900a7cdfb30336e4c39b8dd00a150475954710d42f1d4b46257c",
+    "source": "57685d46e4a3a5f7b52b7c11d8fa37e2b3547f22d0237f1b77ce23edf89cba8e"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      14.0,
+      227.5,
+      34.5
+    ],
+    "mesh": "ff23074737bd73050c531d0c69d3117e8269ebd71a0d7d50c350473bdce35814",
+    "source": "4d5ab81770a5d839adebd8d8a236608a28ac0bd395c8c0a2b3384c679c754d8b"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "f15822b1dd9aeeaf61c4cae4d78ea01176795707a31f10f2e436b43e4f026633",
+    "source": "c2e826da539779d228dbdcd9db1b80d0e382e1d22b2c3037a50b0f0c5e509c9d"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "e0d9603f405754b2540df14fef69fe6beebcb25455ea48586846d35e74801f5d",
+    "source": "20319b2ba1f72210135365a0c31489e1316c56c8cac774d476c0ec669e38e9db"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      34.75,
+      17.5
+    ],
+    "mesh": "00662dced8891bbf5279b8fea127a1ed0948aada69403e30685b714b1a9c7e43",
+    "source": "383129b90375ad683de9c669e2d985d8b98a89fc1657267cf1c8976ba560a4d8"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      14.0,
+      17.5,
+      34.5
+    ],
+    "mesh": "cd4cd6c721916a3d7a22448a512830a3ab08a3e8ac20faf375312e9d07422e07",
+    "source": "18197875895eb5a2b9480c9e1bcde2972337fce18be515988519ed1b03b2a771"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      47.5
+    ],
+    "mesh": "3af86f83c621e586816254d65459c7207fb6578ec554192ff0961a80a2ddef95",
+    "source": "5a1eb0102391d9acb924af477aae861f95d79eff45b0a7010023fabcd54e5e40"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      47.5,
+      19.5
+    ],
+    "mesh": "513220707473289cd6886eda27f5401a30ed504eabdf09a5cfb8c3e4825ee338",
+    "source": "61afa5a39aca8a67c3d0c30b0febe8cb3f135b071d0b1aa73bcae9050630cf06"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      34.75,
+      47.5
+    ],
+    "mesh": "48c2506b436746422a7d7eb920c6ff5eb550093ca9fc26a0fcf92cb21b545fd6",
+    "source": "d29b22961f2f7893df203120abfacbde23091481d18bec36a1d7dc5eb2737297"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      14.0,
+      47.5,
+      34.5
+    ],
+    "mesh": "63fcf95634e0f231782653b02c9cf1e4435879f516ed7d62f7ba5eb1a3eae5bb",
+    "source": "cc18ddf19dc85e83f4f540710d025ec4e9abdeb44abeffa91e7e68063619a054"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      19.75,
+      77.5
+    ],
+    "mesh": "8d2e6f616e2840c01db370026b1861fb0b0104aae103e5d87808f2350cc672a8",
+    "source": "e579bfa67e6778b977cdb02cec70e2a41cf507e18b1f544e31a60e16eb50b0da"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height/true.stl": {
+    "extent_mm": [
+      14.0,
+      77.5,
+      19.5
+    ],
+    "mesh": "3f3a51fde5cb68c5bc868da4e924a98a1ac4e18cec73ad6c23f252afd1032f0b",
+    "source": "016eaf306be1fe80147af0ff8ac5f312efcf609257d867f822884cf8dc875e45"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      34.75,
+      77.5
+    ],
+    "mesh": "09388adf6b5c104469ed1e25263dd59196a5cec2f4f06dade7bf67acac2a8576",
+    "source": "71df736fcba6c24ed2f7de1f8e3d91d4ad2e889aa69eaf843b30ece4aece8525"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      14.0,
+      77.5,
+      34.5
+    ],
+    "mesh": "03fb0c6d8433ff458a1d16dc0235d3b5b6b963d73aff3e1da4fe6dee3e577173",
+    "source": "c9ec305c63a5268d91100211aaee52313148dde05663d7d9b8ac2df5e90ca287"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      152.5
+    ],
+    "mesh": "c1d83f719bd7b43bd3fc761d8633137f319287927ab36a01d8bd9034e2dd5557",
+    "source": "4581c72d71ace5aeff4833ff703316683f29b07b2b7a6bbe6046ad6b234899e1"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      152.5,
+      19.5
+    ],
+    "mesh": "b9d2e85d916fc56105070b3d33dcc3ce84ea38f99923d7ca29cd99ecadba89ed",
+    "source": "ad72c7e1c291cd8600141a1c6ad8d771c1d1b0b55204421e5afe3af78451837d"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      34.75,
+      152.5
+    ],
+    "mesh": "2e39de3cd658397690c3a8f08c4aafedb50a605dfb1caa456635e01c8f331c8e",
+    "source": "d4404d4ed4322124948a786ea3b754bfa23846f75dde2da0eb58ad4eb2c14c31"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      74.0,
+      152.5,
+      34.5
+    ],
+    "mesh": "82c3964b35137a164f4f5b8ef0bb08283446cddafea3058fd2b78cbd99411cb0",
+    "source": "d78955b5443aca921a4f5c9abf9d22dfc64820842370a41015038d5b31ede6c9"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      152.5
+    ],
+    "mesh": "2406492c6f1eaef0c3c19dd4a9da5ac9d432c928b913773f2b087b177435b3e4",
+    "source": "d4c4db2189fc363ad2c3519f5005a181e01dc3be1d6a3a07667df8a4c5f4717e"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      152.5,
+      19.5
+    ],
+    "mesh": "4fb1c4023b214afa83eb133669c202ff713542351e1a5549a193a67d7eb61096",
+    "source": "1af0db77e9b35b259fd71c382a9ef0947b876872620e495932500b348993b978"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      34.75,
+      152.5
+    ],
+    "mesh": "d1dd5ea3e85d5f7567f48eda12c48acd4b9262a51c044326c0eb26932b0f2933",
+    "source": "f8ca3244a4bc3a46a0a28a5302a9d6c44baf784dd2919f127b653eb7ff03188c"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      78.0,
+      152.5,
+      34.5
+    ],
+    "mesh": "bd4813bb505edf1e4c928dcf41de91fc3fc0e4bec7c9ab447d7b0891d166710f",
+    "source": "82f6f41bdc4cd070f474143bfc963b774f1340d92e5045f4a974bfdb6fd17eba"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      227.5
+    ],
+    "mesh": "89cf5c39e37b947e43cd87f6a49d40fbeb080a7bd415f24c84390880c25694d4",
+    "source": "791131689739924e7f4d039bbc94bcd5db449669d561599416ba988af6a814ac"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      227.5,
+      19.5
+    ],
+    "mesh": "e43aff3358ed9d6ec96bc4319e0823a93823878e7ae9f8a2cb2adb0c642d5465",
+    "source": "43105235fbaea55f0aa7425ae8eda80566c826f51628177878164c6a1358af97"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      34.75,
+      227.5
+    ],
+    "mesh": "be04f890c68b83b688a080ebd379db9d381455e380b0f0ee1e789bc94d7bc19d",
+    "source": "1bca239235ef7dbbcdb9684b8b363c6fc0acea404aedc4847565279e060aebec"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      74.0,
+      227.5,
+      34.5
+    ],
+    "mesh": "09d80f7f3ff34deea9e4f05eb82e8d33929c045b15e6401fbee88f939314185d",
+    "source": "372cf4fed65f93b7b0161e346d20a0c24e5994bd5335bb6cc6ea85317aa7e8f8"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      227.5
+    ],
+    "mesh": "9a9dc8894dee6526dc5f70abf3ecc13365f5b5c1ec19ca65cf68403761be394f",
+    "source": "0fd6c8e33267159bbc8a73025066c2aa2f13e0c3854e9a98cd5b42662f32b65c"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      227.5,
+      19.5
+    ],
+    "mesh": "9ef3180c0a6f85bf5da2426528bbc2980d5530442a21a1f92f1dc9fd1988ece5",
+    "source": "7e1094a40c41d90af0d3c417c68a8538217ea5e0ca8bd8cc6c74f425a1e82c9d"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      34.75,
+      227.5
+    ],
+    "mesh": "cf225d0ffb05aece2c03a148664a883653269f20b18578e382f1de28fc86a079",
+    "source": "bbe0d4424950da946f18d8da982fc24627325d5f89a53638cdbc43a8ccaa7590"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      78.0,
+      227.5,
+      34.5
+    ],
+    "mesh": "530007fcbe711748a5ad00add799428d6e0870ef35ca50b78d5a273c3b9b36eb",
+    "source": "83f3f1399fbd7c71a3ebd2f3e43de074421ae9e8fd3ff0c015d0787816515856"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "a8ea4e24f4e34efca61fec08f8bb008c75b3870e8d79f665275b33208b5731b0",
+    "source": "e3e8992345e45190f6855b92bc2c08c1bbef48165777df336fbed3a159043468"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "6a1fcf33198117c2ea483313fa712df69c742414ee673962e305e81786771ef9",
+    "source": "e6d8d2bd0a5b705115477350ed74617797066b79bb590cc136aa4d29973832a8"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      34.75,
+      17.5
+    ],
+    "mesh": "a0c30dea64df2d52d78c0163458288e1a32ba279170f92ab4a7b3516736ec7cb",
+    "source": "a13325c173b0d92ab770b60f74cedfd85156306e444b04011a7ae6250a5f4844"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      74.0,
+      17.5,
+      34.5
+    ],
+    "mesh": "33104407b86f965b19100311e718570d68d9cbe37972b08ff940231a08231f79",
+    "source": "e69d4da4f986793ccc791d56e59a1f72f792cc00bc8939f5227646998c137785"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      17.5
+    ],
+    "mesh": "2bb08349227cf54d825af62c6980a051c9832fd70b85c2c00f876cad890bebfa",
+    "source": "abf9ff9149fc19a16064a7158e5d203b757588419c637f8da06459ea2241d016"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      17.5,
+      19.5
+    ],
+    "mesh": "3a6df75dd36b73e29b2ad9e5873b3bbb7ba020a85289b10e5add9d210a6495d1",
+    "source": "16a096574617936eb17edf1d17748e9ad005b1ec54dd5a7629c77e6e6d96adb1"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      34.75,
+      17.5
+    ],
+    "mesh": "f22f339377f3725731b7a259ac6726f2902c3ed0c3381600244c376a85b197e2",
+    "source": "fbdbdaaf52701014104ca990b028a2030a3ca2ced7a4db2077fc413165cd99d7"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      78.0,
+      17.5,
+      34.5
+    ],
+    "mesh": "be14d03a5b9c49036cb73cb10f1944c4163e616743d630517a8af24e0d97fbed",
+    "source": "de419e07579998b86c619eccd9b5e50a2c200c51b5f70fda4ab1bd71b99518b0"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      47.5
+    ],
+    "mesh": "aed6024ba5a3913bc22ac146f115ed79003ae0f5414432a7bf7f6ae264e543ca",
+    "source": "6a193fb809406536cff9c498f579298cb96fc01b009921b33b7204becd8290c4"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      47.5,
+      19.5
+    ],
+    "mesh": "97e7f6af38f8446962c2e0f460cc0dfb114b4f4be78067a7245cddba9f87bd33",
+    "source": "373a44e78d84101bc061182d36e351affb6f7ff9305bd9855c2f589e4190c3eb"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      34.75,
+      47.5
+    ],
+    "mesh": "7dbf213d7bacadfd7729ae1fe99ceb223d89c19acd22ca2d61d0cacce9d1596a",
+    "source": "711bd4b78d2e73a82893e3e2433bea53492b5b6e78d14eee28cd4db5a8ee89b5"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      74.0,
+      47.5,
+      34.5
+    ],
+    "mesh": "1998da3782567bb65c033d4a9e293264471bd0f2d1979c1dda8d2e3030b1e54e",
+    "source": "9ae4abb33295a865a9b624d13e54a9eb30fe70650d93a16261d6bb1ba18be311"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      47.5
+    ],
+    "mesh": "e06a1b4c7394672c552a315eda08c3e12116e04fe762581ebea168ca03cb6db1",
+    "source": "c7d1b8693908926c7fe2d18c97094d5c6ccf14c3894b4260338ed23043d5e90e"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      47.5,
+      19.5
+    ],
+    "mesh": "7b573b50af20a68b2f6905a46f4670542a2023095893a768da077ff6392cf6cc",
+    "source": "cb3504975b6d67cc74970e48610d8fef96f221e49c4c531e1bcb17af5b979cc3"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      34.75,
+      47.5
+    ],
+    "mesh": "891e78e51f028362fcafb92f0d5ae49e0b57e69f7aa6de915aeb022932944f9d",
+    "source": "ef3d949374ef5345fabfc08abb4083a511bccda0ee256a912b28ff90297e1610"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      78.0,
+      47.5,
+      34.5
+    ],
+    "mesh": "1f37e2d2dbeb13b81c0354c4a586cde83f7215a19ad453fe785a8f5ca44bdc03",
+    "source": "78522114b1838ca9bb4b1a1584c77775c2e1e04a4463e2efced4d23c6cb4ce8c"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      19.75,
+      77.5
+    ],
+    "mesh": "59704398bd7de4ae137a97473c0ce3bf3b0ce663e78fe1025b8d012c5e33136e",
+    "source": "cdd2286a24a368db1038f276a64f0a057a47a4ed3e4fa508e6377bfe735b41bb"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height/true.stl": {
+    "extent_mm": [
+      74.0,
+      77.5,
+      19.5
+    ],
+    "mesh": "e64dcb508c0461ae5725d7e95d096006c6dc17bf523eccd0275d64e32f86d61c",
+    "source": "db19d4bc4b35bb5e73217f9b3639dd1bc5832353a64e7679feb532cac8a5eadf"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      74.0,
+      34.75,
+      77.5
+    ],
+    "mesh": "8329943421794aea2c2df7fb95a8f56350e44a534d2ce2d4aa37835a3c058702",
+    "source": "928b8bb823ae4fc4f0c54fd34be367734a837f98d39d2aa1a14934360fea7f94"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      74.0,
+      77.5,
+      34.5
+    ],
+    "mesh": "005a6efc6e571be0785e8bfec3ad306c70eac6e4b0709ebef064c25dea81f6c1",
+    "source": "d8ce9f93c689fab774f763dbf67708799c0338c59943520b45a92e4da2ecb782"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      19.75,
+      77.5
+    ],
+    "mesh": "6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c",
+    "source": "305029c34ee0ad5122860a42bfa2f4ef077e4b5aec4f114b694fcaf32348440a"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      77.5,
+      19.5
+    ],
+    "mesh": "44dcec217335a08e50c2962faa068b590a5b67c4e82f9d8a8f46523e835cc47f",
+    "source": "60411c0d0f50bb9b252c049ca9ba95be196ce0927d74045c8cf84477afb331b9"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      34.75,
+      77.5
+    ],
+    "mesh": "ebc341f1df1d115da74ee0bbef925dfbd9261b1ede465c684e2dac940d3ec8b3",
+    "source": "5a86d65711d358f3f0d1bbd2ea4ded48a3e0fc095b878bbd7c98bafcb40db260"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/true.stl": {
+    "extent_mm": [
+      78.0,
+      77.5,
+      34.5
+    ],
+    "mesh": "a11b20827ea5603f0e950c9b1840cab42563e65b9da1a344db07156a6ecde24a",
+    "source": "822c0c00af68d01f1296d88ad8324fc735320cf04da6b12b96c20dd1ec838043"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      134.2468792389779,
+      68.54711074771896
+    ],
+    "mesh": "7013571e0e9e71e244afa5ff7b7e0c1c8f5aa304300080badd730be8b3b3c486",
+    "source": "6419aa53cbec5c5c0062389565fa8f35fa81d73ce531cffee26a69011fb22e8c"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_45_degree/true.stl": {
+    "extent_mm": [
+      14.0,
+      134.07010254368126,
+      68.29711074753942
+    ],
+    "mesh": "a5c2398f066121e739e7e53aa0e8efce02706358a0695e2889abe2c5fe0f588c",
+    "source": "e17214bc64dcc9c116fb1780f21328ca59006f9aa716b0e064ef172d5778daf8"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree/3dpr.stl": {
+    "extent_mm": [
+      14.0,
+      143.92735045483278,
+      147.42735045483278
+    ],
+    "mesh": "b2aa57288e5e7f1a88532965e834a05cf792384ac32cddfa038e6c4c36aecc2f",
+    "source": "831ac6828d3e43fb9fd4cc5d76c6d69e71581d3697f7c0d70daa22f96965ae16"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree/true.stl": {
+    "extent_mm": [
+      14.0,
+      143.67735045483278,
+      147.17735045483278
+    ],
+    "mesh": "8a6de6acfbe5ec110e65355024a59d305ae95ea3c552cbee8d647fa13b6f3672",
+    "source": "2d762a5f6b6424402f0a36e20a1735cacee63043e26d72951410b70f8346890b"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      134.2468792389779,
+      68.54711074771896
+    ],
+    "mesh": "eb2fc073bee0c05ecfd27fe0276318491db5e4bfe1198e2971005032f2dcc85c",
+    "source": "9db5aa03cef75f004a9686ada244638e2e762a466c9b2202eff0b33b5364c88b"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      134.07010254368126,
+      68.29711074753942
+    ],
+    "mesh": "42e1c75b576f703f97dfd6e682ea5180a7d64c9a076aa054220f769c96353b09",
+    "source": "fc4b8a8b9388a6717338317eb2b729079c40155b45da2ef7acddecf42c959137"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/3dpr.stl": {
+    "extent_mm": [
+      78.0,
+      143.92735045483278,
+      147.42735045483278
+    ],
+    "mesh": "823efb6b8fa0dd9e271bc6d83375f65d22bae376ebdae8e0648b893a36e60348",
+    "source": "562b70f4e23009fa3ffeaf0e6868e42b1c599fca4b04442006ef89eefe3b71a1"
+  },
+  "parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/true.stl": {
+    "extent_mm": [
+      78.0,
+      143.67735045483278,
+      147.17735045483278
+    ],
+    "mesh": "633ca2c19c1e5b6960a6805ddd496dc9df57e5181f7596459e838aeb0bf40fcb",
+    "source": "366b4a7ae5a44db8eef82be7a9cb839deb1ef7055e0e3d1c054b7b25092bd253"
+  }
+}

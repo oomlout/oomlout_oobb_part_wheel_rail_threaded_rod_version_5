@@ -436,11 +436,17 @@ def make_scad(**kwargs):
         kwargs.setdefault("modes", ["true", "3dpr"])
         kwargs["oomp_mode"] = oomp_mode
         kwargs["oomp_run"] = build_variables["oomp_run"]
+    export_stl = kwargs["save_type"] == "all"
+    if export_stl:
+        kwargs["save_type"] = "none"
     parts = get_parts(kwargs, oomp_mode)
     
     kwargs["parts"] = parts
 
     scad_help.make_parts(**kwargs)
+    if export_stl:
+        from working_mesh import export
+        export(**kwargs)
 
     # Full-depth taxonomy navigation is published after print projects and docs.
     # The inherited nine-field copier truncates the corner mounting variants.

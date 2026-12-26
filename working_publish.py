@@ -433,7 +433,7 @@ Regenerate from the project root with `python action_make_all.py`. Edit dimensio
         if kwargs.get("write_legacy_readmes", False):
             (folder / "README.md").write_text(text, encoding="utf-8")
         manifest = {"id": part["id"], "nominal": true, "printable": printed,
-                    "style_source": str(scripts / "render_catalogue.py"),
+                    "style_source": str(Path(style.__file__).with_name("render_catalogue.py")),
                     "source_sha256": hashlib.sha256((folder / "true.stl").read_bytes()).hexdigest()}
         (folder / "rail_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
         rel = folder.relative_to(PROJECT).as_posix()

@@ -45,7 +45,7 @@ print_profiles:
   description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
     infill.
 - file: working_5.3mf
-  name: oomlout oobb part wheel rail threaded rod version 5 · 37–41
-  description: Catalogue plates 37–41. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+  name: oomlout oobb part wheel rail threaded rod version 5 · 37–42
+  description: Catalogue plates 37–42. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
     infill.
 status: Draft - not published

@@ -1,0 +1,11 @@
+parent: oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit
+index: 5
+role: approach_5
+name: Approach straight 5
+folder: part_5
+plate: 1
+links:
+  a: https://oom.lt/a/965etg_5
+  bip: https://oom.lt/bip/twelve_execute_fade_taste_5
+  md5: https://oom.lt/md5/eb09e5_5
+  oomp: https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_5

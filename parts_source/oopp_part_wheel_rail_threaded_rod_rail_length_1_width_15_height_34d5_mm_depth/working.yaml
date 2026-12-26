@@ -1,5 +1,7 @@
+assembly_required: false
 corner_radius: 7
 cross_hole_centre_height: 7.5
+cut_stock: false
 depth: 34.5
 end_keys: true
 groove_depth: 6

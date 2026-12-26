@@ -14,7 +14,7 @@ def load_parts(**kwargs):
     create_generic(**kwargs)
 
 def create_generic(**kwargs):
-    source_filter = kwargs.pop("source_filter", "")
+    source_filter = kwargs.pop("source_filter", kwargs.get("filter", ""))
     print(f"  loading parts from part_source")
     things = {}    
     

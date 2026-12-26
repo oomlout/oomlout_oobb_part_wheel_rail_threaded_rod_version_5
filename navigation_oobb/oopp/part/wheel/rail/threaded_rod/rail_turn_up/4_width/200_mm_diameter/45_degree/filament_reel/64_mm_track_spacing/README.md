@@ -2,6 +2,8 @@
 
 AI-generated CAD images and instructions. Errors possible.
 
+[64 mm track kit and assembly guide](../../../../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit) · [Build notes](../../../../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/README_AI.md)
+
 ## Summary
 
 [![CAD views of this printable part](../../../../../../../../../../../../presentation/images/thumbnails/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing.png)](../../../../../../../../../../../../parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/rail_presentation.png)
@@ -32,6 +34,7 @@ Modular rail for M6 threaded-rod joins. [Canonical part folder](../../../../../.
 <summary>All original part metadata (YAML)</summary>
 
 ```yaml
+assembly_required: false
 beam_depth: 3
 beam_width: 14
 bip_39_2_word_array:
@@ -73,11 +76,12 @@ bip_39_full_space: blood kitten carbon photo curve energy border forum frost ali
   shove prevent
 bip_39_full_underscore: blood_kitten_carbon_photo_curve_energy_border_forum_frost_alien_shove_prevent
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
 edge_radius: 1.5
 end_keys: true
-filter: rail_turn_up
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -104,7 +108,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -133,7 +137,7 @@ kwargs:
   overwrite: true
   print_orientation: flat_base_down
   side_holes: true
-  source_filter: rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_10: filament_reel
@@ -254,9 +258,11 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
       edge_radius: 1.5
@@ -389,6 +395,7 @@ project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 status: prototype
 taxonomy_1: oopp
 taxonomy_10: filament_reel
@@ -600,4 +607,4 @@ Seat the incoming tongue in the lower notch. Slide an M6 nut into the outside po
 
 [Illustrated example guide](../../../../../../../../../../../../presentation/assembly-guide.pdf) · [Offline page viewer](../../../../../../../../../../../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
-Rebuild from the project root with `python action_make_all.py`. Declarations: `working_oomp_populate.py`; geometry: `working_scad.get_rail_turn_up`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
+Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../../../../../../../../../../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing/working.yaml) to change the inputs for `working_scad.get_rail_turn_up`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.

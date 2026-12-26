@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 import re
 import sys
@@ -9,6 +10,7 @@ from datetime import datetime,timezone
 from urllib.parse import unquote,urlsplit
 
 import yaml
+from working_track_docs import actions, kit_readme, build_notes
 from PIL import Image
 
 ROOT=Path(__file__).resolve().parent
@@ -62,11 +64,22 @@ def collect(**kwargs):
         ddict_records.append({'id':part_id,'label':label,'part':part,'corner':corner,'dimensions':d,
             'navigation':leaf_path(part).as_posix(),
             'stl_sha256':hashlib.sha256((folder/'3dpr.stl').read_bytes()).hexdigest()})
+    from working_track import design
+    folder,kit=design()
+    ddict_records.append(dict(id=folder.name,label=kit['display_name'],part=kit,corner=False,dimensions={},
+                              navigation=leaf_path(kit).as_posix(),
+                              stl_sha256=hashlib.sha256((folder/'3dpr.stl').read_bytes()).hexdigest()))
     return ddict_records
+
+
+def kit_name():
+    return json.loads((ROOT/'presentation/project.json').read_bytes())['kit_id']
 
 
 def part_readme(record,folder):
     part=record['part']
+    if part['oobb_type']=='rail_kit':
+        return kit_readme(record,folder)
     d=record['dimensions']
     details=part['oobb_details']
     turn=details['oobb_type']=='rail_turn_up'
@@ -149,6 +162,8 @@ def part_readme(record,folder):
 
 {NOTICE}
 
+{link('64 mm track kit and assembly guide',ROOT/'parts'/kit_name())} · {link('Build notes',canonical/'README_AI.md')}
+
 ## Summary
 
 [{image('CAD views of this printable part',thumb)}]({relative(render,folder)})
@@ -184,7 +199,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 {link('Illustrated example guide',ROOT/'presentation/assembly-guide.pdf')} · {link('Offline page viewer',ROOT/'presentation/assembly_instructions.html')}. Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
-Rebuild from the project root with `python action_make_all.py`. Declarations: `working_oomp_populate.py`; geometry: `working_scad.get_{details['oobb_type']}`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
+Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration]({relative(ROOT/'config/part_details'/record['id']/'working.yaml',folder)}) to change the inputs for `working_scad.get_{details['oobb_type']}`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 '''
 
 
@@ -225,9 +240,16 @@ def root_readme(data,records):
     hardware='| Hardware | Quantity | Preparation |\n| --- | --- | --- |\n'
     for item in data['hardware']:
         hardware+=f"| [{item['name']}]({item['url']}) | {item['quantity']} | {item['use']} |\n"
+    catalogue=['| Design | Preview | Print |','| --- | --- | --- |']
+    for record in records:
+        name=record['id']
+        catalogue.append(f"| [{record['label']}](parts/{name}/) | [<img src=\"{p}/thumbnails/{name}.png\" alt=\"{record['label']}\" width=\"135\">](parts/{name}/) | [3MF](parts/{name}/working.3mf) · [STL](parts/{name}/3dpr.stl) |")
+    catalogue_table='\n'.join(catalogue)
     return f'''# {data['title']}
 
 {data['description']}
+
+{actions(ROOT)}
 
 {ORIGIN}
 
@@ -267,7 +289,9 @@ Design brief: **Martin McDoozle**. CAD foundations, palette and presentation gui
 
 ## Parts
 
-[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). {len(records)} designs, each with its full taxonomy ID, printable and nominal files, drawings, metadata and its own printer project.
+[**Browse the printable rail catalogue**](navigation_oobb/oopp/part/wheel/rail/threaded_rod/). {len(records)-1} components and one complete track kit. Each has its own taxonomy folder and printer project.
+
+{catalogue_table}
 
 ### Upward turns for the Bambu Lab reel
 
@@ -279,13 +303,13 @@ The groove rises to cradle a Ø{turn['turn_diameter']:g} mm reel. Its {turn['tur
 | --- | --- | --- |
 {turn_table}
 
-Print flat base down. Both ends have {turn['turn_tangent']:g} mm of straight track. Each takes a separate M6 rod with a side-loaded captive nut {turn['nut_front']:g} mm inside, or a nut against the flat seat {turn['turn_bearing']:g} mm inside. Keep insertion below {turn['turn_bearing']+turn['turn_window']:g} mm. Tune `turn_angles`, `turn_diameter`, `turn_tread` and `turn_clearance` in [populate](working_oomp_populate.py) for other rolling surfaces. The generator checks that the rear nut windows fit.
+Print flat base down. Both ends have {turn['turn_tangent']:g} mm of straight track. Each takes a separate M6 rod with a side-loaded captive nut {turn['nut_front']:g} mm inside, or a nut against the flat seat {turn['turn_bearing']:g} mm inside. Keep insertion below {turn['turn_bearing']+turn['turn_window']:g} mm. Tune `turn_angle`, `turn_diameter`, `turn_tread` and `turn_clearance` in the [part declarations](config/part_details/) for other rolling surfaces. The generator checks that the rear nut windows fit.
 
 ### Example track
 
 [![Paired straight rail, length 5]({p}/thumbnails/{representative['id']}.png)]({part}/)
 
-For the pictured **64 mm example**, print **eight [length-5 paired straights]({part}/)** and **one [tabbed R90 corner](parts/{data['printed_parts'][1]['oomp_id']}/)**. These are existing printable designs repeated into longer runs.
+For the pictured **64 mm example**, print **eight [length-5 paired straights]({part}/)** and **one [tabbed R90 corner](parts/{data['printed_parts'][1]['oomp_id']}/)**. The [complete plate](parts/{data['kit_id']}/working.3mf) includes all nine pieces.
 
 {hardware}
 
@@ -293,19 +317,19 @@ Hardware links point to **[oomp_hardware_bolt](https://github.com/oomlout/oomp_h
 
 ## 3D Print
 
-[**Open the printer-project catalogue**](output/main/). All {len(records)} designs have individual `working.3mf` files; the combined catalogue has **{len(index['files'])} files with {plate_split} plates**. Each plate contains one selectable physical printed piece; print the example quantities above separately.
+[**Open the printer-project catalogue**](output/main/). All {len(records)} designs have individual `working.3mf` files; the combined catalogue has **{len(index['files'])} files with {plate_split} plates**. The component plates contain one piece each. The kit plate contains nine selectable pieces. Print the kit once for the pictured track.
 
 Bambu Lab P1S · 0.4 mm nozzle · teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. The supplied STL orientation is retained. {slice_note} Inspect bridge quality and trial-fit the rod, nut pockets and keys.
 
 [Plate/source/slicing records](output/main/plates.yaml) · [MakerWorld draft metadata](output/main/makerworld.yaml). Individual STL, SCAD, SVG and 3MF files are published in the part folders. Native STEP exports are currently disabled for the keyed geometry; prior native exports are historical.
 
-Rebuild everything with:
+Run the full build from the repository root.
 
 ```powershell
-python action_make_all.py
+python action_make_all.py --slice
 ```
 
-Edit `working_oomp_populate.py` declarations, then rebuild through `working_oomp` → `working_scad` / `working_svg` → print projects → renders → documentation and taxonomy navigation. Dimensions, example quantities and render-run lengths are source-controlled inputs. Blender renders are cached by input hashes; editable scenes are in `presentation/scenes/`.
+Edit the [part declarations](config/part_details/), then rebuild through `working_oomp` → `working_scad` / `working_svg` → print projects → renders → documentation and taxonomy navigation. Dimensions, example quantities and render-run lengths are source-controlled inputs. Blender renders are cached by input hashes; editable scenes are in `presentation/scenes/`.
 
 To repeat printer slicing after changing geometry or profiles, run `python working_3mf.py --slice`. [Build dependencies and stages](presentation/BUILDING.md) · [Digital validation and review](presentation/QA.md).
 
@@ -315,7 +339,7 @@ Build the pictured 64 mm track using the illustrated example guide.
 
 | Layout and files | Browser guide | Printable PDF |
 | --- | --- | --- |
-| [64 mm straight-and-bend example](presentation/) | [Offline page viewer](presentation/assembly_instructions.html) | [Eight-page guide](presentation/assembly-guide.pdf) |
+| [64 mm straight-and-bend example](presentation/) | [Offline page viewer](presentation/assembly_instructions.html) | [12-page guide](presentation/assembly-guide.pdf) |
 '''
 
 
@@ -323,6 +347,10 @@ def validate(records):
     errors=[]
     readmes=[ROOT/'README.md',ROOT/'presentation/README.md']+[ROOT/'parts'/r['id']/'README.md' for r in records]
     readmes.extend((ROOT/'navigation_oobb').rglob('README.md'))
+    readmes.append(ROOT/'presentation/QA.md')
+    readmes.extend(ROOT.glob('parts/*/part_*/README.md'))
+    readmes.extend(ROOT.glob('parts/*/README_AI.md'))
+    readmes.append(ROOT/'README_AI.md')
     checked=0
     for path in readmes:
         text=path.read_text(encoding='utf-8')
@@ -361,6 +389,8 @@ def main(**kwargs):
         step_text.append(f"{index}. {step['action']}\n\n   [![Step {index}](images/thumbnails/{step['image']}.png)](images/{step['image']}.png)")
     example=f'''# 64 mm straight-and-bend example
 
+{actions(root/'presentation')}
+
 {NOTICE}
 
 ## Summary
@@ -381,11 +411,16 @@ The reel is on the straight approach. Cornering, physical fit and load capacity 
 
 ## Assembly
 
-[Offline page viewer](assembly_instructions.html) · [Printable eight-page PDF](assembly-guide.pdf) · [Page overview](contact_sheet.png).
+[Offline page viewer](assembly_instructions.html) · [Printable 12-page PDF](assembly-guide.pdf) · [Page overview](contact_sheet.png).
 
 '''+ '\n\n'.join(step_text)+'\n'
     write_generated(root/'presentation/README.md',example,root=root)
-    catalogue_count=len(data['part_ids'])
+    for stem in ('rail','key_alignment','corner','turn'):
+        report=stem+'_validation.json'
+        source=root/'build'/report
+        if source.is_file():
+            shutil.copyfile(source,root/'presentation/qa'/report)
+    catalogue_count=len(data['part_ids'])+1
     (root/'presentation/QA.md').write_text(f'''# Digital validation and review
 
 The catalogue contains {catalogue_count} printable designs. The illustrated 64 mm example uses eight paired straight pieces and one tabbed R90 corner, with four M6 rods and eight nuts. Four nuts are captive in the corner; four retain the free ends.
@@ -397,10 +432,10 @@ The catalogue contains {catalogue_count} printable designs. The illustrated 64 m
 - [Public OOMP hardware identities](qa/hardware_sources.json)
 - [Desktop/mobile review and delivered-file hashes](qa/delivery_review.json)
 - [Printer profiles, production source hashes and per-file slicing results](../output/main/plates.yaml)
-- [Nominal and printable straight mesh probes](../build/rail_validation.json)
-- [Mixed-height key mating checks in both directions](../build/key_alignment_validation.json)
-- [Nominal and printable corner mesh probes](../build/corner_validation.json)
-- [Upturn reel contact, key, nut and grid checks](../build/turn_validation.json)
+- [Nominal and printable straight mesh probes](qa/rail_validation.json)
+- [Mixed-height key mating checks in both directions](qa/key_alignment_validation.json)
+- [Nominal and printable corner mesh probes](qa/corner_validation.json)
+- [Upturn reel contact, key, nut and grid checks](qa/turn_validation.json)
 
 Run `python -m unittest discover -s tests`, then `python action_make_all.py`. After changing geometry or print profiles, repeat `python working_3mf.py --slice`. Run `python working_review.py` for file/hash checks and desktop/mobile browser review captures.
 
@@ -410,13 +445,15 @@ The images use production rail meshes restored from their print poses, soft OOBB
 
 Corner print files use permanent cross-path, two-step roof relief. Mesh probes verify the slots, transverse ribs, retained web and protected joins. The make-all toolpath stage reads G1/G2/G3 extrusion paths and checks early radial extrusion coverage for all four corners, then compares one against a smooth model built from the same recipe and printer profile. See [actual paths](qa/corner_bridge_comparison.png) and [toolpath report](qa/corner_bridge_toolpaths.json). These checks do not establish physical surface quality; validate that with a trial print. Nominal models retain the smooth groove.
 
-No hosted viewer or MakerWorld listing has been published. The offline viewer contains the same eight pages as the PDF. The README links thumbnails to full-size renders; editable Blender scenes are in `scenes/`.
+The hosted and offline viewers contain the same 12 pages as the PDF. The MakerWorld listing remains a draft. The README links thumbnails to full-size renders; editable Blender scenes are in `scenes/`.
 
 AI-generated CAD images and instructions. Errors possible.
 ''',encoding='utf-8')
     records=collect(root=root)
+    build_notes(root)
     for record in records:
         folder=root/'parts'/record['id']
+        build_notes(folder,record)
         write_generated(folder/'README.md',part_readme(record,folder),root=root)
     navigation(root=root,records=records,render_leaf=part_readme)
     ddict_catalogue=[]

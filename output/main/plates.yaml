@@ -1,7 +1,7 @@
 project: oomlout oobb part wheel rail threaded rod version 5
 source_paths_relative_to: repository root
 max_plates_per_file: 9
-total_plates: 41
+total_plates: 42
 files:
 - file: working.3mf
   sha256: dc2a9f833cd0d4553dce8fc34532a8613b381a59a9ebe687df2d95e2cf6b33c0
@@ -487,7 +487,7 @@ files:
     notes: Track face down, as supplied. Outside-load M6 nuts; inspect bridges before
       use. Permanent cross-path trough relief 0.4 mm deep; smooth end arcs retained.
 - file: working_5.3mf
-  sha256: 5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63
+  sha256: f7f4be2fb881fc194d05cfd940eefd4f160a92085d66e9188e8a62a3ed5c04e6
   plates:
   - plate: 1
     catalogue_plate: 37
@@ -559,6 +559,51 @@ files:
     printed_pieces: 1
     notes: Flat foot down. Inspect the two nut windows per rail and the rising outlet
       key.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit
+    name: 64 mm wheel rail kit with R90 bend
+    source_stls:
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_1/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_2/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_3/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_4/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_5/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_6/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_7/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_8/3dpr.stl
+    - parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_9/3dpr.stl
+    source_sha256:
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 6a3f26a75db9b012061beb24524d07e3d7e0f7b6d5ee10f80330a5edb9916e4c
+    - 4401dd7a6a582ac53dd82456366ef443d60de3b166b24790a769bbe630a2d14c
+    objects:
+    - name: Approach straight 1
+      filament: 2
+    - name: Approach straight 2
+      filament: 2
+    - name: Approach straight 3
+      filament: 2
+    - name: Approach straight 4
+      filament: 2
+    - name: Approach straight 5
+      filament: 2
+    - name: Exit straight 1
+      filament: 2
+    - name: Exit straight 2
+      filament: 2
+    - name: Exit straight 3
+      filament: 2
+    - name: R90 corner with tabs
+      filament: 2
+    printed_pieces: 9
+    notes: Print all nine pieces once. Use two pairs of cut M6 rods and eight M6 nuts.
 makerworld:
   design_type: Original
   description: A modular 3D-printable two-track system for O-ring wheels, filament
@@ -607,8 +652,8 @@ makerworld:
     description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
   - file: working_5.3mf
-    name: oomlout oobb part wheel rail threaded rod version 5 · 37–41
-    description: Catalogue plates 37–41. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+    name: oomlout oobb part wheel rail threaded rod version 5 · 37–42
+    description: Catalogue plates 37–42. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
@@ -673,14 +718,14 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3925641
+    gcode_bytes: 3925411
     warnings: ''
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 7718035
+    gcode_bytes: 7718746
     warnings: ''
 - file: working_2.3mf
   sha256: 643f17f5f63e8066dd9d6699eeafbcc364588af5b3770d91b3d422a201a88361
@@ -691,7 +736,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 11679432
+    gcode_bytes: 11679410
     warnings: ''
   - plate: 2
     objects: 1
@@ -705,28 +750,28 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2422858
+    gcode_bytes: 2422881
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3907639
+    gcode_bytes: 3907990
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 7776915
+    gcode_bytes: 7776805
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 11736266
+    gcode_bytes: 11736588
     warnings: ''
   - plate: 7
     objects: 1
@@ -779,7 +824,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2686981
+    gcode_bytes: 2686985
     warnings: ''
   - plate: 5
     objects: 1
@@ -793,14 +838,14 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8477566
+    gcode_bytes: 8477570
     warnings: ''
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12802641
+    gcode_bytes: 12802599
     warnings: ''
   - plate: 8
     objects: 1
@@ -814,7 +859,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2827496
+    gcode_bytes: 2827552
     warnings: ''
 - file: working_4.3mf
   sha256: 537206897f89e5b1c978f929056267bd49c82bbf719237a6cdf0d4e64819b0b4
@@ -825,21 +870,21 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 4439856
+    gcode_bytes: 4439843
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8635819
+    gcode_bytes: 8635777
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12947874
+    gcode_bytes: 12947955
     warnings: ''
   - plate: 4
     objects: 1
@@ -867,24 +912,24 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 7262900
+    gcode_bytes: 7262890
     warnings: ''
   - plate: 8
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5965743
+    gcode_bytes: 5965740
     warnings: ''
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6982917
+    gcode_bytes: 6982322
     warnings: ''
 - file: working_5.3mf
-  sha256: 5894f3483065999a9977b3952e5b4668e4f56d236a557ee61e7efae846cddf63
+  sha256: f7f4be2fb881fc194d05cfd940eefd4f160a92085d66e9188e8a62a3ed5c04e6
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -892,21 +937,21 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5825497
+    gcode_bytes: 5825494
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3306079
+    gcode_bytes: 3306080
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6596519
+    gcode_bytes: 6596403
     warnings: ''
   - plate: 4
     objects: 1
@@ -920,5 +965,12 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 10186946
+    gcode_bytes: 10188416
+    warnings: ''
+  - plate: 6
+    objects: 9
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 35355325
     warnings: ''

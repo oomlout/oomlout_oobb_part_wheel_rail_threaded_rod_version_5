@@ -26,5 +26,5 @@
       "method": "GitHub connected source fetch"
     }
   ],
-  "note": "Canonical record links are used in the documentation. Short redirects are omitted because their target verification was not completed."
+  "note": "The full IDs and legacy labels were checked again on 2026-12-26 against the GitHub contents API. Names link directly to the source records. The adjacent six-character codes use the OOMP label algorithm and depend on the external redirect service."
 }

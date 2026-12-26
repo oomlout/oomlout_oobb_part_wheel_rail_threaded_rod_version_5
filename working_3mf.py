@@ -1,4 +1,4 @@
-"""Project adapter for catalogues with one print-ready solid per design."""
+"""Publish the component plates and the editable nine-piece track kit."""
 import argparse
 from pathlib import Path
 import sys
@@ -20,7 +20,6 @@ def main(**kwargs):
     kwargs.setdefault("slice_profiles", False)
     update_readmes = kwargs.get("update_readmes", False)
     plates = []
-    # Replace this list reader with the project's active populate definitions if needed.
     for part_id in (ROOT / "parts_source/catalogue.txt").read_text(encoding="utf-8").splitlines():
         if not part_id or kwargs["filter"] not in part_id:
             continue
@@ -52,8 +51,15 @@ def main(**kwargs):
             notes=note,
             filaments=[2],
         ))
+    from working_track import REPO
+    project = json.loads((ROOT / "presentation/project.json").read_bytes())
+    if kwargs["filter"] in project["kit_id"]:
+        from working_track import make_plate
+        plates.append(make_plate())
+    if not plates:
+        raise ValueError(f"No print design matches {kwargs['filter']!r}")
     indexes = publish_print_projects(
-        repo_root=ROOT, title=ROOT.name.replace("_", " "), plates=plates,
+        repo_root=ROOT, title=REPO.replace("_", " "), plates=plates,
         template=rail_template(), full_catalogue=not kwargs["filter"],
     )
     if kwargs["slice_profiles"]:

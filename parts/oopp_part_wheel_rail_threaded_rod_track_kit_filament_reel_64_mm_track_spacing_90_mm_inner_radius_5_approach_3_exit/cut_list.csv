@@ -1,0 +1,5 @@
+piece,run,quantity,material,diameter_mm,stock_mm,finished_length_mm,sections,assembled_run_mm,end_allowance_mm,insertion_mm,datum,preparation,stock_id
+A1,approach,1,M6 threaded steel rod,6,1000,400,5,370,6,24,original square end,"Square cut on waste side, deburr both ends, check M6 thread. No holes.",hardware_threaded_rod_m6_1000_mm_length
+A2,approach,1,M6 threaded steel rod,6,1000,400,5,370,6,24,original square end,"Square cut on waste side, deburr both ends, check M6 thread. No holes.",hardware_threaded_rod_m6_1000_mm_length
+B1,exit,1,M6 threaded steel rod,6,300,250,3,222,6,22,original square end,"Square cut on waste side, deburr both ends, check M6 thread. No holes.",hardware_threaded_rod_m6_300_mm_length
+B2,exit,1,M6 threaded steel rod,6,300,250,3,222,6,22,original square end,"Square cut on waste side, deburr both ends, check M6 thread. No holes.",hardware_threaded_rod_m6_300_mm_length

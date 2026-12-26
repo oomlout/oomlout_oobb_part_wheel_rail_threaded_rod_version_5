@@ -37,7 +37,7 @@ def main(**kwargs):
             ddict_files.append({'path':(index.parent/volume['file']).relative_to(root).as_posix(),
                 'sha256':volume['sha256'],'sliced_plates':len(volume['plates'])})
     catalogue=yaml.safe_load((root/'output/main/plates.yaml').read_text(encoding='utf-8'))
-    expected=len((root/'parts_source/catalogue.txt').read_text().splitlines())+len(catalogue['files'])
+    expected=len(list((root/'config/part_details').glob('*/working.yaml')))+len(catalogue['files'])
     assert len(ddict_files)==expected
     for asset in json.loads((root/'source_file/presentation/provenance.json').read_text()):
         assert sha(root/'source_file/presentation'/asset['file'])==asset.get('asset_sha256',asset['source_sha256'])
@@ -51,7 +51,7 @@ def main(**kwargs):
     records=json.loads((root/'presentation/catalogue.json').read_text())
     part=records[8]['id']
     previews=[('readme',root/'README.md','../../'),('part',root/'parts'/part/'README.md',f'../../parts/{part}/')]
-    for name,token in (('tall_rail','_34d5_mm_depth'),('end_stop','_rail_end_'),('corner','_corner_version_1_'),
+    for name,token in (('kit','_track_kit_'),('tall_rail','_34d5_mm_depth'),('end_stop','_rail_end_'),('corner','_corner_version_1_'),
         ('upturn','_rail_turn_up_4_width_200_mm_diameter_90_degree'),
         ('long_rail','_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth')):
         match=next((item for item in records if token in item['id']),None)
@@ -64,7 +64,9 @@ def main(**kwargs):
             f'<base href="{base}"><style>{css}</style></head><body><main>{html}</main></body></html>',encoding='utf-8')
     class QuietHandler(SimpleHTTPRequestHandler):
         def log_message(self,*args): pass
-    server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(root)))
+    class CatalogueServer(ThreadingHTTPServer):
+        request_queue_size=128
+    server=CatalogueServer(('127.0.0.1',0),partial(QuietHandler,directory=str(root)))
     thread=Thread(target=server.serve_forever,daemon=True)
     thread.start()
     base=f'http://127.0.0.1:{server.server_port}'
@@ -75,14 +77,15 @@ def main(**kwargs):
                 page=browser.new_page(viewport={'width':width,'height':height},device_scale_factor=1)
                 failures=[]
                 page.on('pageerror',lambda error:failures.append(str(error)))
+                page.on('requestfailed',lambda req:failures.append(f'{req.url} {req.failure}'))
                 for name,_,_ in previews:
                     response=page.goto(base+'/presentation/qa/'+name+'_preview.html',wait_until='networkidle')
                     assert response.status==200
                     assert page.evaluate('document.characterSet')=='UTF-8'
                     broken=page.locator('img').evaluate_all('(images)=>images.filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src)')
-                    assert not broken,broken
+                    assert not broken,(broken,failures)
                     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'{name} overflows {label}'
-                    if name!='readme':
+                    if name not in ('kit','readme'):
                         page.locator('summary').click()
                         assert page.locator('details').get_attribute('open') is not None
                         page.locator('summary').click()
@@ -123,22 +126,24 @@ def main(**kwargs):
                         page.goto(base+'/'+key.relative_to(root).as_posix(),wait_until='networkidle')
                         page.locator('svg').screenshot(path=str(qa/'end_key_detail.png'))
                 page.goto(base+'/presentation/assembly_instructions.html',wait_until='networkidle')
-                assert page.locator('#status').inner_text()=='Page 1 / 8'
+                assert page.locator('#status').inner_text()=='Page 1 / 12'
                 page.screenshot(path=str(qa/f'viewer_cover_{label}.png'))
-                page.locator('#jump').select_option('page-3')
-                assert page.locator('#status').inner_text()=='Page 3 / 8'
-                assert page.locator('#links a').count()==3
+                page.locator('#jump').select_option('page-03')
+                assert page.locator('#status').inner_text()=='Page 3 / 12'
+                assert page.locator('#links a').count()==24
                 page.screenshot(path=str(qa/f'viewer_parts_{label}.png'))
                 page.locator('#next').click()
-                assert page.locator('#status').inner_text()=='Page 4 / 8'
+                assert page.locator('#status').inner_text()=='Page 4 / 12'
+                page.locator('#jump').select_option('page-07')
+                assert page.locator('#links a').count()==26
                 page.locator('#zoom').click()
                 assert page.locator('#zoom').get_attribute('aria-pressed')=='true'
                 page.screenshot(path=str(qa/f'viewer_steps_zoom_{label}.png'))
-                for index in range(1,9):
-                    page.locator('#jump').select_option(f'page-{index}')
+                for index in range(1,13):
+                    page.locator('#jump').select_option(f'page-{index:02d}')
                     assert page.locator('#page').evaluate('(i)=>i.complete&&i.naturalWidth>0')
                 assert not failures,failures
-                report['browser'].append({'layout':label,'document':'offline viewer','pages':8,'parts_links':3,
+                report['browser'].append({'layout':label,'document':'offline viewer','pages':12,'parts_links':24,'step_links':26,
                     'navigation_and_zoom':'PASS','console_errors':failures})
                 page.close()
             browser.close()
@@ -146,7 +151,12 @@ def main(**kwargs):
         server.shutdown()
         server.server_close()
     (qa/'delivery_review.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
-    print(f'PASS: {len(ddict_files)} sliced 3MFs match production sources; desktop/mobile README and eight-page viewer checks passed.')
+    from presentation.scripts.lib.verify_offline import verify
+    from working_track import design
+    kit,_=design()
+    guide=kit/'assembly/assembly_instructions.pdf'
+    verify(guide.with_suffix('.html'),guide,kit/'cutting.pdf',kit/'cut_list.csv')
+    print(f'PASS: {len(ddict_files)} sliced 3MFs match production sources; desktop/mobile README and 12-page viewer checks passed.')
 
 
 if __name__=='__main__': main()

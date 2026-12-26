@@ -1,5 +1,5 @@
 {
-  "configuration_title": "64 mm example track",
+  "configuration_title": "64 mm track   /   R90",
   "page_plan": [
     {
       "kind": "cover"
@@ -9,6 +9,17 @@
     },
     {
       "kind": "parts"
+    },
+    {
+      "kind": "cut_list"
+    },
+    {
+      "kind": "cut_sheet",
+      "number": 1
+    },
+    {
+      "kind": "cut_sheet",
+      "number": 2
     },
     {
       "kind": "instructions",
@@ -29,26 +40,187 @@
       "ruling": "dots"
     },
     {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
       "kind": "back"
     }
   ],
+  "kit_id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
   "summary_inventory": {
     "printed": [
       {
+        "key": "approach_1",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_1",
+        "name": "Approach straight 1",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "965etg_1",
+        "short_url": "https://oom.lt/a/965etg_1",
+        "short_label": "oom.lt/a/965etg_1",
+        "links": {
+          "a": "https://oom.lt/a/965etg_1",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_1",
+          "md5": "https://oom.lt/md5/eb09e5_1",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_1",
         "ref": "P1",
-        "name": "64 mm straight, length 5",
-        "quantity": 8,
-        "key": "rail",
-        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing",
-        "stl": "parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing/3dpr.stl"
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
       },
       {
-        "ref": "P2",
-        "name": "64 mm R90 corner, mounting tabs",
+        "key": "approach_2",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_2",
+        "name": "Approach straight 2",
         "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "965etg_2",
+        "short_url": "https://oom.lt/a/965etg_2",
+        "short_label": "oom.lt/a/965etg_2",
+        "links": {
+          "a": "https://oom.lt/a/965etg_2",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_2",
+          "md5": "https://oom.lt/md5/eb09e5_2",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_2",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "approach_3",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_3",
+        "name": "Approach straight 3",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "965etg_3",
+        "short_url": "https://oom.lt/a/965etg_3",
+        "short_label": "oom.lt/a/965etg_3",
+        "links": {
+          "a": "https://oom.lt/a/965etg_3",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_3",
+          "md5": "https://oom.lt/md5/eb09e5_3",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_3",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "approach_4",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_4",
+        "name": "Approach straight 4",
+        "quantity": 1,
+        "index": 4,
+        "md5_6_alpha": "965etg_4",
+        "short_url": "https://oom.lt/a/965etg_4",
+        "short_label": "oom.lt/a/965etg_4",
+        "links": {
+          "a": "https://oom.lt/a/965etg_4",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_4",
+          "md5": "https://oom.lt/md5/eb09e5_4",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_4",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "approach_5",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_5",
+        "name": "Approach straight 5",
+        "quantity": 1,
+        "index": 5,
+        "md5_6_alpha": "965etg_5",
+        "short_url": "https://oom.lt/a/965etg_5",
+        "short_label": "oom.lt/a/965etg_5",
+        "links": {
+          "a": "https://oom.lt/a/965etg_5",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_5",
+          "md5": "https://oom.lt/md5/eb09e5_5",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_5"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_5",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "exit_1",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_6",
+        "name": "Exit straight 1",
+        "quantity": 1,
+        "index": 6,
+        "md5_6_alpha": "965etg_6",
+        "short_url": "https://oom.lt/a/965etg_6",
+        "short_label": "oom.lt/a/965etg_6",
+        "links": {
+          "a": "https://oom.lt/a/965etg_6",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_6",
+          "md5": "https://oom.lt/md5/eb09e5_6",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_6"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_6",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "exit_2",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_7",
+        "name": "Exit straight 2",
+        "quantity": 1,
+        "index": 7,
+        "md5_6_alpha": "965etg_7",
+        "short_url": "https://oom.lt/a/965etg_7",
+        "short_label": "oom.lt/a/965etg_7",
+        "links": {
+          "a": "https://oom.lt/a/965etg_7",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_7",
+          "md5": "https://oom.lt/md5/eb09e5_7",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_7"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_7",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
+        "key": "exit_3",
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_8",
+        "name": "Exit straight 3",
+        "quantity": 1,
+        "index": 8,
+        "md5_6_alpha": "965etg_8",
+        "short_url": "https://oom.lt/a/965etg_8",
+        "short_label": "oom.lt/a/965etg_8",
+        "links": {
+          "a": "https://oom.lt/a/965etg_8",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_8",
+          "md5": "https://oom.lt/md5/eb09e5_8",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_8"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_8",
+        "ref": "P1",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing"
+      },
+      {
         "key": "corner",
-        "oomp_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs",
-        "stl": "parts/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs/3dpr.stl"
+        "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_9",
+        "name": "R90 corner with tabs",
+        "quantity": 1,
+        "index": 9,
+        "md5_6_alpha": "965etg_9",
+        "short_url": "https://oom.lt/a/965etg_9",
+        "short_label": "oom.lt/a/965etg_9",
+        "links": {
+          "a": "https://oom.lt/a/965etg_9",
+          "bip": "https://oom.lt/bip/twelve_execute_fade_taste_9",
+          "md5": "https://oom.lt/md5/eb09e5_9",
+          "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_9"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/tree/main/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_9",
+        "ref": "P2",
+        "oomp_id": "oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_mounting_tabs"
       }
     ],
     "hardware": [
@@ -56,21 +228,27 @@
         "id": "hardware_threaded_rod_m6_1000_mm_length",
         "name": "M6 \u00d7 1000 mm threaded rod stock",
         "quantity": 2,
-        "use": "Cut to 400 mm for the five-section straight approach.",
+        "use": "Cut A1 and A2 to 400 mm for the approach.",
         "ref": "H1",
         "oomp_id": "hardware_threaded_rod_m6_1000_mm_length",
         "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/",
-        "key": "rod1000"
+        "key": "rod1000",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_1000_mm_length/",
+        "md5_6_alpha": "3clhtn",
+        "short_url": "https://oom.lt/a/3clhtn"
       },
       {
         "id": "hardware_threaded_rod_m6_300_mm_length",
         "name": "M6 \u00d7 300 mm threaded rod stock",
         "quantity": 2,
-        "use": "Cut to 250 mm for the three-section exit and nut overrun.",
+        "use": "Cut B1 and B2 to 250 mm for the exit.",
         "ref": "H2",
         "oomp_id": "hardware_threaded_rod_m6_300_mm_length",
         "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/",
-        "key": "rod300"
+        "key": "rod300",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_threaded_rod_m6_300_mm_length/",
+        "md5_6_alpha": "4c6jtk",
+        "short_url": "https://oom.lt/a/4c6jtk"
       },
       {
         "id": "hardware_nut_m6",
@@ -80,36 +258,48 @@
         "ref": "H3",
         "oomp_id": "hardware_nut_m6",
         "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/",
-        "key": "nut"
+        "key": "nut",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6/",
+        "md5_6_alpha": "hcpsye",
+        "short_url": "https://oom.lt/a/hcpsye"
       }
     ]
   },
   "steps": [
     {
       "id": "prepare",
-      "action": "Print eight straight sections and one corner in their supplied orientations. Cut and deburr two rods to 400 mm and two to 250 mm.",
-      "image": "step_1_prepare"
+      "action": "Lay out the eight straights and the tabbed corner. Prepare rods A1 and A2 for the approach and B1 and B2 for the exit.",
+      "image": "step_1_prepare",
+      "add": [
+        "P1",
+        "P2",
+        "H1",
+        "H2"
+      ]
     },
     {
       "id": "nuts",
       "action": "Slide four M6 nuts into the corner's outside-loading pockets, 15 mm behind the join faces.",
-      "image": "step_2_nuts"
+      "image": "step_2_nuts",
+      "add": [
+        "H3"
+      ]
     },
     {
       "id": "join",
-      "action": "Seat the matching underside keys. Pass the rods through the straight bores and into the captive corner nuts.",
-      "image": "step_3_join"
+      "action": "Seat the keys. Pass A1 and A2 through the five approach sections and B1 and B2 through the three exit sections. Engage the captive nuts.",
+      "image": "step_3_join",
+      "add": []
     },
     {
       "id": "retain",
       "action": "Fit the four retaining nuts at the free ends. Check the joints and try the chosen reel or wheels by hand.",
-      "image": "step_4_finished"
+      "image": "step_4_finished",
+      "add": [
+        "H3"
+      ]
     }
   ],
-  "physical_printed_pieces": 9,
-  "physical_hardware_pieces": 12,
-  "revision": "2026-12-09",
-  "scope": "Example track only. The illustrative reel and car are excluded from the printable BOM.",
   "step_inventory": [
     {
       "P1": 8,
@@ -124,5 +314,74 @@
     {
       "H3": 4
     }
-  ]
+  ],
+  "cut_list": [
+    {
+      "piece": "A1",
+      "run": "approach",
+      "quantity": 1,
+      "material": "M6 threaded steel rod",
+      "diameter_mm": 6,
+      "stock_mm": 1000,
+      "finished_length_mm": 400,
+      "sections": 5,
+      "assembled_run_mm": 370,
+      "end_allowance_mm": 6,
+      "insertion_mm": 24,
+      "datum": "original square end",
+      "preparation": "Square cut on waste side, deburr both ends, check M6 thread. No holes.",
+      "stock_id": "hardware_threaded_rod_m6_1000_mm_length"
+    },
+    {
+      "piece": "A2",
+      "run": "approach",
+      "quantity": 1,
+      "material": "M6 threaded steel rod",
+      "diameter_mm": 6,
+      "stock_mm": 1000,
+      "finished_length_mm": 400,
+      "sections": 5,
+      "assembled_run_mm": 370,
+      "end_allowance_mm": 6,
+      "insertion_mm": 24,
+      "datum": "original square end",
+      "preparation": "Square cut on waste side, deburr both ends, check M6 thread. No holes.",
+      "stock_id": "hardware_threaded_rod_m6_1000_mm_length"
+    },
+    {
+      "piece": "B1",
+      "run": "exit",
+      "quantity": 1,
+      "material": "M6 threaded steel rod",
+      "diameter_mm": 6,
+      "stock_mm": 300,
+      "finished_length_mm": 250,
+      "sections": 3,
+      "assembled_run_mm": 222,
+      "end_allowance_mm": 6,
+      "insertion_mm": 22,
+      "datum": "original square end",
+      "preparation": "Square cut on waste side, deburr both ends, check M6 thread. No holes.",
+      "stock_id": "hardware_threaded_rod_m6_300_mm_length"
+    },
+    {
+      "piece": "B2",
+      "run": "exit",
+      "quantity": 1,
+      "material": "M6 threaded steel rod",
+      "diameter_mm": 6,
+      "stock_mm": 300,
+      "finished_length_mm": 250,
+      "sections": 3,
+      "assembled_run_mm": 222,
+      "end_allowance_mm": 6,
+      "insertion_mm": 22,
+      "datum": "original square end",
+      "preparation": "Square cut on waste side, deburr both ends, check M6 thread. No holes.",
+      "stock_id": "hardware_threaded_rod_m6_300_mm_length"
+    }
+  ],
+  "physical_printed_pieces": 9,
+  "physical_hardware_pieces": 12,
+  "scope": "The illustrative reel and car are excluded from the track kit."
 }

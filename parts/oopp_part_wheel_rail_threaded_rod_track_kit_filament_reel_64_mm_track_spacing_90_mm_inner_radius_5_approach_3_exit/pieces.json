@@ -1,0 +1,128 @@
+[
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 1,
+    "role": "approach_1",
+    "name": "Approach straight 1",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_1",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_1",
+      "md5": "https://oom.lt/md5/eb09e5_1",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_1"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 2,
+    "role": "approach_2",
+    "name": "Approach straight 2",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_2",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_2",
+      "md5": "https://oom.lt/md5/eb09e5_2",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_2"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 3,
+    "role": "approach_3",
+    "name": "Approach straight 3",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_3",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_3",
+      "md5": "https://oom.lt/md5/eb09e5_3",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_3"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 4,
+    "role": "approach_4",
+    "name": "Approach straight 4",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_4",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_4",
+      "md5": "https://oom.lt/md5/eb09e5_4",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_4"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 5,
+    "role": "approach_5",
+    "name": "Approach straight 5",
+    "folder": "part_5",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_5",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_5",
+      "md5": "https://oom.lt/md5/eb09e5_5",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_5"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 6,
+    "role": "exit_1",
+    "name": "Exit straight 1",
+    "folder": "part_6",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_6",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_6",
+      "md5": "https://oom.lt/md5/eb09e5_6",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_6"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 7,
+    "role": "exit_2",
+    "name": "Exit straight 2",
+    "folder": "part_7",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_7",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_7",
+      "md5": "https://oom.lt/md5/eb09e5_7",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_7"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 8,
+    "role": "exit_3",
+    "name": "Exit straight 3",
+    "folder": "part_8",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_8",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_8",
+      "md5": "https://oom.lt/md5/eb09e5_8",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_8"
+    }
+  },
+  {
+    "parent": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+    "index": 9,
+    "role": "corner",
+    "name": "R90 corner with tabs",
+    "folder": "part_9",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/965etg_9",
+      "bip": "https://oom.lt/bip/twelve_execute_fade_taste_9",
+      "md5": "https://oom.lt/md5/eb09e5_9",
+      "oomp": "https://oom.lt/oomp/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit_9"
+    }
+  }
+]

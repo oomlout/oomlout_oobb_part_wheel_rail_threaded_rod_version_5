@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_width: 14
 bip_39_2_word_array:
@@ -39,11 +40,12 @@ bip_39_full_space: blood kitten carbon photo curve energy border forum frost ali
   shove prevent
 bip_39_full_underscore: blood_kitten_carbon_photo_curve_energy_border_forum_frost_alien_shove_prevent
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
 edge_radius: 1.5
 end_keys: true
-filter: rail_turn_up
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -70,7 +72,7 @@ kwargs:
   depth: 19.5
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -99,7 +101,7 @@ kwargs:
   overwrite: true
   print_orientation: flat_base_down
   side_holes: true
-  source_filter: rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_10: filament_reel
@@ -220,9 +222,11 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
       edge_radius: 1.5
@@ -355,6 +359,7 @@ project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
 run_scad: true
 run_solidcraft: false
 side_holes: true
+slice_profiles: true
 status: prototype
 taxonomy_1: oopp
 taxonomy_10: filament_reel
@@ -526,6 +531,7 @@ taxonomy_9_upper_length_3: '45_'
 taxonomy_9_upper_length_4: 45_D
 taxonomy_9_upper_length_5: 45_DE
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_width: 14
   bip_39_2_word_array:
@@ -5720,15 +5726,15 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
-  description: C:\gh\oomlout oobb part wheel rail threaded rod version 5 rail turn
-    up 4x0x0
+  description: default rail turn up 4x0x0
   description_extra: 19.5_depth
   description_main: 4_width
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
   edge_radius: 1.5
   end_keys: true
-  filter: rail_turn_up
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -5739,7 +5745,6 @@ thing:
   id_no_class: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
   id_no_size: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
   id_no_type: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
-  id_oobb: oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
   key_anchor: 2
   key_bottom: 0
   key_depth: 3.5
@@ -5755,7 +5760,7 @@ thing:
     depth: 19.5
     edge_radius: 1.5
     end_keys: true
-    filter: rail_turn_up
+    filter: ''
     groove_depth: 6
     groove_mouth: 12
     groove_radius: 3.5
@@ -5783,9 +5788,9 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: flat_base_down
-    save_type: all
+    save_type: none
     side_holes: true
-    source_filter: rail_turn_up
+    slice_profiles: true
     status: prototype
     taxonomy_1: oopp
     taxonomy_10: filament_reel
@@ -5835,11 +5840,10 @@ thing:
     45 Degree Filament Reel 64 Mm Track Spacing
   name_proper: Oopp Part Wheel Rail Threaded Rod Rail Turn Up 4 Width 200 Mm Diameter
     45 Degree Filament Reel 64 Mm Track Spacing
-  name_short: C:\Gh\Oomlout Wheel Rail Threaded Rod
+  name_short: Default Rail Turn Up 4x19D5 Depth
   name_space: oopp part wheel rail threaded rod rail turn up 4 width 200 mm diameter
     45 degree filament reel 64 mm track spacing
-  name_text: Oobb Part C:\Gh\Oomlout Oobb Part Wheel Rail Threaded Rod Version 5 Rail
-    Turn Up 4 Width 19D5 Depth
+  name_text: Oobb Part Default Rail Turn Up 4 Width 19D5 Depth
   name_upper: OOPP PART WHEEL RAIL THREADED ROD RAIL TURN UP 4 WIDTH 200 MM DIAMETER
     45 DEGREE FILAMENT REEL 64 MM TRACK SPACING
   native_export_status: scad_only_vertical_sweep
@@ -5910,9 +5914,11 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
         edge_radius: 1.5
@@ -6042,12 +6048,12 @@ thing:
   oomp_key: oomp_oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing
   part_number: ''
   print_orientation: flat_base_down
-  project_name: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5
   run_scad: true
   run_solidcraft: false
   short_name: ''
   side_holes: true
-  size: C:\gh\oomlout_oobb_part_wheel_rail_threaded_rod_version_5_rail_turn_up
+  size: default_rail_turn_up
+  slice_profiles: true
   status: prototype
   taxonomy_1: oopp
   taxonomy_10: filament_reel

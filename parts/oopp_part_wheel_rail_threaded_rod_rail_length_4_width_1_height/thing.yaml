@@ -1,3 +1,4 @@
+assembly_required: false
 beam_depth: 3
 beam_end: negative_y
 beam_layout: single_end
@@ -41,9 +42,11 @@ bip_39_full_space: bacon model capital topple fuel want outdoor payment stereo t
   ordinary deal
 bip_39_full_underscore: bacon_model_capital_topple_fuel_want_outdoor_payment_stereo_trial_ordinary_deal
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
 end_keys: true
+filter: ''
 groove_depth: 6
 groove_mouth: 12
 groove_radius: 3.5
@@ -187,11 +190,13 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_required: false
       beam_depth: 3
       beam_end: negative_y
       beam_layout: single_end
       beam_width: 14
       corner_radius: 7
+      cut_stock: false
       depth: 19.5
       directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
       end_keys: true
@@ -427,6 +432,7 @@ taxonomy_8_upper_length_4: 1_HE
 taxonomy_8_upper_length_5: 1_HEI
 taxonomy_9: ''
 thing:
+  assembly_required: false
   beam_depth: 3
   beam_end: negative_y
   beam_layout: single_end
@@ -2455,12 +2461,14 @@ thing:
   components_objects: []
   components_string: []
   corner_radius: 7
+  cut_stock: false
   depth: 19.5
   description: default rail length 4x1x0
   description_extra: 19.5_depth
   description_main: 4_width_1_height
   directory: parts/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
   end_keys: true
+  filter: ''
   groove_depth: 6
   groove_mouth: 12
   groove_radius: 3.5
@@ -2515,7 +2523,7 @@ thing:
     oomp_run: true
     overwrite: true
     print_orientation: end_on_bed
-    save_type: all
+    save_type: none
     side_holes: true
     slice_profiles: true
     taxonomy_1: oopp
@@ -2608,11 +2616,13 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_required: false
         beam_depth: 3
         beam_end: negative_y
         beam_layout: single_end
         beam_width: 14
         corner_radius: 7
+        cut_stock: false
         depth: 19.5
         directory: parts\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height
         end_keys: true

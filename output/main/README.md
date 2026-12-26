@@ -72,6 +72,7 @@ Open a 3MF in Bambu Studio and select the listed plate.
 | 3 | [Upturn 45 deg - 200 mm - 64 mm pair](../../parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_45_degree_filament_reel_64_mm_track_spacing) | 1 | Flat foot down. Inspect the two nut windows per rail and the rising outlet key. |
 | 4 | [Upturn 90 deg - 200 mm - single](../../parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_1_width_200_mm_diameter_90_degree) | 1 | Flat foot down. Inspect the two nut windows per rail and the rising outlet key. |
 | 5 | [Upturn 90 deg - 200 mm - 64 mm pair](../../parts/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing) | 1 | Flat foot down. Inspect the two nut windows per rail and the rising outlet key. |
+| 6 | [64 mm wheel rail kit with R90 bend](../../parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit) | 9 | Print all nine pieces once. Use two pairs of cut M6 rods and eight M6 nuts. |
 
 [Plate details (YAML)](plates.yaml) · [Project README](../../README.md)
 <!-- oobb-print-projects:end -->

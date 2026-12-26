@@ -1,6 +1,8 @@
+assembly_required: false
 beam_depth: 3
 beam_width: 14
 corner_radius: 7
+cut_stock: false
 depth: 19.5
 edge_radius: 1.5
 end_keys: true

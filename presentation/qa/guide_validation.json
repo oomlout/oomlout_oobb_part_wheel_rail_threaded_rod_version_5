@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "pages": 8,
+  "pages": 12,
   "printed_pieces": 9,
   "hardware_pieces": 12,
   "steps": 4,
@@ -8,8 +8,12 @@
     "cover",
     "details",
     "parts",
+    "cut_list",
+    "cut_sheet",
+    "cut_sheet",
     "instructions",
     "summary",
+    "spacer",
     "spacer",
     "spacer",
     "back"

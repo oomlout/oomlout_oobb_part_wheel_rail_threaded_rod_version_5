@@ -217,18 +217,18 @@
       },
       "6.00": {
         "radial": 0.0,
-        "tangent": 1205.7401748847285,
+        "tangent": 1205.7402273196212,
         "diagonal": 0.0
       },
       "6.20": {
-        "radial": 454.16198781036695,
-        "tangent": 628.1640138432255,
-        "diagonal": 629.7362035818965
+        "radial": 454.161987810367,
+        "tangent": 628.1640138432256,
+        "diagonal": 629.7362035818962
       },
       "6.40": {
-        "radial": 454.16321253195355,
-        "tangent": 628.1640138432255,
-        "diagonal": 629.7374282921588
+        "radial": 454.1632125319536,
+        "tangent": 628.1640138432256,
+        "diagonal": 629.7374282921586
       },
       "6.60": {
         "radial": 454.1632125319536,
@@ -236,21 +236,21 @@
         "diagonal": 629.73936014453
       },
       "6.80": {
-        "radial": 454.1632125319536,
-        "tangent": 628.1640138432256,
-        "diagonal": 629.7381353756922
+        "radial": 454.16321253195355,
+        "tangent": 628.1640138432255,
+        "diagonal": 629.7381353756924
       }
     },
     "early_crosswise_mm": 0.0,
-    "early_total_mm": 2675.386067540822,
+    "early_total_mm": 2675.3861199757143,
     "early_crosswise_fraction": 0.0,
     "gcode_origin_mm": [
       43.75,
       212.0,
       0.0
     ],
-    "project_sha256": "5e39a7b87881769a1ec918f6625b7d4b3b4ff96a306fd91195c98765bb4430e4",
-    "gcode_sha256": "261c0568f392bb133fb95a6a475e6f348e02f591ff87d88bf75002059d3222a5"
+    "project_sha256": "c23066efecf1ee9e514fc695b00b3be612b7db5362f75acbbf795f35bbb89f39",
+    "gcode_sha256": "be04a49cf40ae2993df35e2595e419c3a25ee0da0d7389dd0ff7d584cadcfb13"
   },
   "scope": "Actual extrusion direction and source-hash checks. This does not prove physical surface quality."
 }

@@ -36,7 +36,7 @@ The tongue continues the rail's **R7 rounded underside** and projects **3.5 mm**
 
 ## Editable source
 
-Defaults live at the tops of `working_oomp_populate.main`, `working_corner.dimensions`, and `working_scad.get_corner_version_1`. Declarations use named empty lists with explicit `append` entries. The project primitive `components/corner_revolve/working.py` registers a 90° profile revolution with OOBB/OPSC; it does not alter the shared library checkout. Generated YAML and STL files are outputs, not the source of truth.
+Edit each corner in `config/part_details/<id>/working.yaml`. Geometry defaults live in `working_corner.dimensions` and `working_scad.get_corner_version_1`. The project primitive `components/corner_revolve/working.py` registers a 90° profile revolution with OOBB/OPSC; it does not alter the shared library checkout. Generated YAML and STL files are outputs, not the source of truth.
 
 The old two planning-only records were moved to `archive/corner_plan/`. The four current records include mounting style and selected radius in their full taxonomy IDs, and have `run_scad=True`.
 

@@ -1,0 +1,2236 @@
+[
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 3130.515307314566,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 85
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_1_width_1_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000001,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 3102.8269583973447,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 85
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 7939.230816661416,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000001,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 7839.791653902023,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 8107.230816661414,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000001,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 8007.791653902023,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": false,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      152.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 24484.50923181995,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 133
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5000000000000036,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 24038.75139638039,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 133
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      152.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 53787.19584131406,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 157
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_10_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      34.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 52878.50109992199,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 157
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      227.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 36566.319817229,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 163
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 35872.57020026066,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 163
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      227.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 80899.44006248927,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 192
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_15_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      34.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 79547.45456686836,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 192
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 2487.9933668417198,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 85
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 2460.123893339327,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 85
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      17.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 4985.156243198733,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 94
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_1_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      34.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 4874.384859418545,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 94
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      47.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 7569.974412247287,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 91
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000002,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 7471.405070948011,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 91
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      47.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 15830.053931668808,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 108
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_3_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      34.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000004,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 15541.966246197093,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 108
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      77.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 12402.698646410907,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 103
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      19.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000003,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 12204.932592500123,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 103
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      77.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26674.95162013888,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 122
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_1_width_5_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      14.0,
+      34.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26209.547632975635,
+    "rail_centres_x_mm": [
+      0
+    ],
+    "track_spacing_mm": null,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 122
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      152.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 50646.65163992657,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 273
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5000000000000036,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 49710.97506215277,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 273
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      152.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 109252.02485891483,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 321
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      34.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 107390.47446923597,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 321
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      152.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 50814.65163992657,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 273
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5000000000000036,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 49878.97506215277,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5
+    ],
+    "side_holes_per_rail": 8,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 273
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      152.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 109420.0248589148,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 321
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_10_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      34.75,
+      152.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 107558.474469236,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -67.5,
+      -52.5,
+      -37.5,
+      -22.5,
+      -7.5,
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "side_holes_per_rail": 10,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 321
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      227.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 74810.27281074469,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 333
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 73378.61266991335,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 333
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      227.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 163476.51330126516,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 391
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      34.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 160728.3814031287,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 391
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      227.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 74978.27281074469,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 333
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 73546.6126699133,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "side_holes_per_rail": 13,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 333
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      227.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 163644.51330126516,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 391
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_15_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      34.75,
+      227.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000007,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 160896.3814031287,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -105.0,
+      -90.0,
+      -75.0,
+      -60.0,
+      -45.0,
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0
+    ],
+    "side_holes_per_rail": 15,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 391
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 6653.619909970104,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 6553.720056070643,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      17.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 11647.94566268413,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 193
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      34.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 11382.241988229078,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 193
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      17.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 6821.619909970104,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 6721.720056070643,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [],
+    "side_holes_per_rail": 0,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 175
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      17.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 11815.945662684133,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 193
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      34.75,
+      17.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 11550.241988229083,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 193
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      47.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 16817.58200078124,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 189
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000002,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 16576.282411288015,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 189
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      47.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 33337.741039624285,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 223
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      34.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000004,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 32717.404761786165,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 223
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      47.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 16985.58200078124,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 189
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000002,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 16744.28241128801,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      0.0
+    ],
+    "side_holes_per_rail": 1,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 189
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      47.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 33505.741039624285,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 223
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_3_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      34.75,
+      47.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.500000000000004,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 32885.40476178618,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 223
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      77.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26483.03046910847,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 213
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      19.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000003,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26043.337454392225,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 213
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      77.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 55027.536416564435,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 251
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      74.0,
+      34.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 54052.56753534325,
+    "rail_centres_x_mm": [
+      -30.0,
+      30.0
+    ],
+    "track_spacing_mm": 60,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 251
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      77.5,
+      19.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 7.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26651.030469108486,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 213
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      19.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 7.500000000000003,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 26211.337454392225,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "side_holes_per_rail": 3,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 0,
+    "key_tongue_bottom_mm": 0,
+    "geometry_probes_passed": 213
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\true.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      77.5,
+      34.5
+    ],
+    "hole_diameter_mm": 6.0,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 55195.53641656446,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 251
+  },
+  {
+    "file": "parts\\oopp_part_wheel_rail_threaded_rod_rail_length_4_width_5_height_filament_reel_64_mm_track_spacing_34d5_mm_depth\\3dpr.stl",
+    "watertight": true,
+    "single_solid": true,
+    "dimensions_mm": [
+      78.0,
+      34.75,
+      77.5
+    ],
+    "hole_diameter_mm": 6.5,
+    "hole_centre_height_mm": 22.5,
+    "web_mm": 3,
+    "groove_depth_mm": 6,
+    "volume_mm3": 54220.56753534325,
+    "rail_centres_x_mm": [
+      -32.0,
+      32.0
+    ],
+    "track_spacing_mm": 64,
+    "side_hole_rows_y_mm": [
+      -30.0,
+      -15.0,
+      0.0,
+      15.0,
+      30.0
+    ],
+    "side_holes_per_rail": 5,
+    "cross_hole_centre_height_mm": 7.5,
+    "groove_enabled": true,
+    "key_projection_mm": 3.5,
+    "key_z_offset_mm": 15,
+    "key_tongue_bottom_mm": 15,
+    "geometry_probes_passed": 251
+  }
+]
