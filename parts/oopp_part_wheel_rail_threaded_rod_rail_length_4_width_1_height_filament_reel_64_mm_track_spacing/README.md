@@ -546,7 +546,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 Seat the male underside key in the next female pocket. Pass M6 threaded rod through each plain longitudinal bore. At a corner, screw the rod into its captive nut and fit a retaining nut at the free end.
 
-[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
 Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing/working.yaml) to change the inputs for `working_scad.get_rail_length`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->

@@ -612,7 +612,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 Seat the incoming tongue in the lower notch. Slide an M6 nut into the outside pocket and thread the approach rod into it. Alternatively, fit a nut through the side window against the flat face 60 mm from the join. Allow for the nut and a little protrusion, keeping insertion below 70 mm. To continue the track, fit another section to the raised tongue with a separate rod. The reel rests against the curve and can roll back. Trial-fit before relying on it as a stop.
 
-[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
 Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_turn_up_4_width_200_mm_diameter_90_degree_filament_reel_64_mm_track_spacing/working.yaml) to change the inputs for `working_scad.get_rail_turn_up`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->

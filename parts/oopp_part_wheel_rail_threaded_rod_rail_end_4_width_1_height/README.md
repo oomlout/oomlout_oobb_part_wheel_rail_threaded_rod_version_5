@@ -507,7 +507,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 Fit the stop at the end of a standard-height rail, seat the underside keys and secure it on the M6 threaded rod. The filled-in groove provides the wheel stop.
 
-[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
 Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_end_4_width_1_height/working.yaml) to change the inputs for `working_scad.get_rail_end`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->

@@ -815,7 +815,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 Slide four M6 nuts into the outside-loading corner pockets. Seat the adjacent straight rails on the underside keys, pass the rods through their bores and screw them into the captive nuts. Retain the free rod ends with nuts. Alternatively, pass longer rods through the corner and tighten nuts against the flat rear faces 65 mm behind inner joins or 80 mm behind outer joins. Allow for nut thickness and rod protrusion. A mounting bolt cannot occupy a passage crossing an installed longitudinal rod.
 
-[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
 Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_corner_version_1_filament_reel_64_mm_track_spacing_90_mm_inner_radius_90_degree_10x10_base_plate/working.yaml) to change the inputs for `working_scad.get_corner_version_1`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->

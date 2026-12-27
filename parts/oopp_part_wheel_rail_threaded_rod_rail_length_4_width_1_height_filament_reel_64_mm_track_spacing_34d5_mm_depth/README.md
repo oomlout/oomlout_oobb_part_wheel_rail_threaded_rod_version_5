@@ -583,7 +583,7 @@ Teal PLA · 0.2 mm layers · 2 walls · 30% tri-hexagon infill · supports off. 
 
 The taller keys are raised 15 mm from their standard positions. Lift a standard-height rail, corner or stop by 15 mm to align its running groove, M6 passage and keys with this part. Either male/female mating direction is compatible. The lower cross-holes remain at Z=7.5 mm; the sole longitudinal passage remains at Z=22.5 mm.
 
-[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Offline page viewer](../../presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
+[Illustrated example guide](../../presentation/assembly-guide.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/presentation/assembly_instructions.html). Trial-fit the rod, nut pockets and keys before a full run. Rolling and R90 cornering have not been physically tested.
 
 Rebuild from the project root with `python action_make_all.py`. Edit the [part declaration](../../config/part_details/oopp_part_wheel_rail_threaded_rod_rail_length_4_width_1_height_filament_reel_64_mm_track_spacing_34d5_mm_depth/working.yaml) to change the inputs for `working_scad.get_rail_length`. Current outputs are SCAD/STL; native STEP exports are disabled for the keyed geometry.
 <!-- oobb-presentation:end -->
