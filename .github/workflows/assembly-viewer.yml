@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'parts/*/assembly/assembly_instructions.html'
+      - 'presentation/assembly_instructions.html'
       - 'output/*/assembly/assembly_instructions.html'
       - '.github/workflows/assembly-viewer.yml'
   workflow_dispatch:
@@ -36,7 +37,9 @@ jobs:
           viewers = []
           for entry in tracked:
               path = Path(entry)
-              if (len(path.parts) == 4 and path.parts[0] in {"parts", "output"}
+              if entry == "presentation/assembly_instructions.html":
+                  viewers.append(path)
+              elif (len(path.parts) == 4 and path.parts[0] in {"parts", "output"}
                       and path.parts[2:] == ("assembly", "assembly_instructions.html")):
                   viewers.append(path)
           if not viewers:
