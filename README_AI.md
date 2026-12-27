@@ -55,13 +55,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare the inner and outer tracks, rod lengths and nut locations against the selected bend. Check the whole route for clearance.
+**Check the result** — Compare the inner and outer tracks, rod lengths and nut locations against the selected bend. Check the whole route for clearance. Measure the reel rim spacing. The example kit uses five approach sections and three on the exit side.
 
 [Layout SCAD](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/3dpr.scad) · [Layout STL](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/3dpr.stl) · [Printer project](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf) · [Plate assignments](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/plates.yaml) · [Cut sheet](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cutting.pdf) · [Assembly PDF](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.pdf) · [First of 9 indexed pieces](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](presentation/scenes/hero_reel.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](presentation/scenes/hero_reel.blend).
 <!-- workshop:end -->
 
 Start with the [editable declarations](config/part_details) and the [environment notes](presentation/BUILDING.md).

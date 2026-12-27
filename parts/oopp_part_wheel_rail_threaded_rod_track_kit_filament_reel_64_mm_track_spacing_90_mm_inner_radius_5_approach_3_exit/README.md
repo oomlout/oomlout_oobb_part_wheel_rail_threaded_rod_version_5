@@ -2,6 +2,10 @@
 # 64 mm wheel rail kit with R90 bend
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Cut sheet (PDF)](cutting.pdf) · [Cut list (CSV)](cut_list.csv) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Measure the reel rim spacing. The example kit uses five approach sections and three on the exit side.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

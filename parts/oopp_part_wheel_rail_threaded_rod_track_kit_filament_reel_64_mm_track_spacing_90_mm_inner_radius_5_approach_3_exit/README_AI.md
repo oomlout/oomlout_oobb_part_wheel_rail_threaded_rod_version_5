@@ -55,7 +55,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare the inner and outer tracks, rod lengths and nut locations against the selected bend. Check the whole route for clearance.
+**Check the result** — Compare the inner and outer tracks, rod lengths and nut locations against the selected bend. Check the whole route for clearance. Measure the reel rim spacing. The example kit uses five approach sections and three on the exit side.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Cut sheet](cutting.pdf) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 9 indexed pieces](part_1/)
 <!-- workshop:end -->
