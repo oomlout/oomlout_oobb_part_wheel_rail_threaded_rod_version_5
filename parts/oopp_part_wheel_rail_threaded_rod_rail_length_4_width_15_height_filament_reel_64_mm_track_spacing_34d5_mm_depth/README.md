@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Straight rail · 4 × 15 · 64 mm · 34.75 mm depth
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 [64 mm track kit and assembly guide](../oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit) · [Build notes](README_AI.md)

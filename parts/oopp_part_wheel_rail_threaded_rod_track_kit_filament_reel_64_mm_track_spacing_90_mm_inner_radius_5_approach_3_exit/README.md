@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # 64 mm wheel rail kit with R90 bend
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Complete kit](./) · [Print all nine pieces](working.3mf) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Offline guide](assembly/assembly_instructions.html) · [Cutting PDF](cutting.pdf) · [Cut list CSV](cut_list.csv)
 
 [![Assembled 64 mm track](../../presentation/images/thumbnails/hero_reel.png)](../../presentation/images/hero_reel.png)

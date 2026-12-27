@@ -1,0 +1,17 @@
+{
+  "scene": "presentation/scenes/hero_reel.blend",
+  "image": "showcase/in-use.jpg",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "presentation/scenes/hero_reel.blend",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/render.py"
+  ]
+}

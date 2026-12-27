@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB wheel rail for M6 threaded rod
 
+<!-- workshop:start -->
+Build two parallel rails from cut M6 threaded rod and printed supports. Choose the spacing to suit the reel and the bend radius to suit its travel.
+
+[Example design](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/) · [Print project](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf) · [Print layout](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/3dpr.stl) · [Offline guide](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Assembly PDF](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.pdf) · [Cut sheet](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cutting.pdf) · [Cut list](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cut_list.csv) · [Browse sizes](navigation_oobb/)
+
+[![a reel running on threaded rod](showcase/in-use.jpg)](presentation/scenes/hero_reel.blend)
+
+*A filament reel rides around a 90 mm inner-radius bend on rails 64 mm apart. The straight sections show how to extend either end.* [Open the Blender scene](presentation/scenes/hero_reel.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the reel rim spacing. The example kit uses five approach sections and three on the exit side.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 A modular 3D-printable two-track system for O-ring wheels, filament reels and small OOBB vehicles, joined with M6 threaded rod.
 
 [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_rail_threaded_rod_version_5/parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Complete kit](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/) · [Print all nine pieces](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf) · [Assembly PDF](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.pdf) · [Offline guide](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html) · [Cutting PDF](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cutting.pdf) · [Cut list CSV](parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cut_list.csv)

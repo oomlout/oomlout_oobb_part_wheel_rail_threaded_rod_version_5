@@ -1,0 +1,66 @@
+{
+  "home": "README.md",
+  "id": "oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit",
+  "example": "a reel running on threaded rod",
+  "purpose": "Build two parallel rails from cut M6 threaded rod and printed supports. Choose the spacing to suit the reel and the bend radius to suit its travel.",
+  "caption": "A filament reel rides around a 90 mm inner-radius bend on rails 64 mm apart. The straight sections show how to extend either end.",
+  "check": "Measure the reel rim spacing. The example kit uses five approach sections and three on the exit side.",
+  "verify": "Compare the inner and outer tracks, rod lengths and nut locations against the selected bend. Check the whole route for clearance.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/",
+      "Example design"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cutting.pdf",
+      "Cut sheet"
+    ],
+    [
+      "parts/oopp_part_wheel_rail_threaded_rod_track_kit_filament_reel_64_mm_track_spacing_90_mm_inner_radius_5_approach_3_exit/cut_list.csv",
+      "Cut list"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "presentation/scenes/hero_reel.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "presentation/scenes/hero_reel.blend",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/render.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}
